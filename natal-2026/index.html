@@ -23,7 +23,7 @@
     --branco:#ffffff;
     --script:"Lobster Two",Georgia,serif;
     --texto:"CMPV","Segoe UI",sans-serif;
-    --nav-h:58px;
+    --nav-h:96px;
   }
   *{box-sizing:border-box;}
   html{-webkit-text-size-adjust:100%;scrollbar-color:#3a3a3a #1c1c1c;}
@@ -171,6 +171,7 @@
   .regras li.nota{color:rgba(255,255,255,.92);font-style:italic;}
   .tag-hoje{display:inline-block;margin-left:6px;font-size:13px;font-weight:700;color:var(--vermelho-fundo);background:var(--dourado);border-radius:999px;padding:1px 8px;font-style:normal;}
   .linha.hoje{background:rgba(238,214,126,.18);box-shadow:inset 3px 0 0 var(--dourado);border-radius:8px;padding:5px 8px;margin-left:-8px;margin-right:-8px;}
+  .linha.hoje .rot{color:#fff;font-weight:700;}
 
   /* ---------- Programa, organizado por dias ---------- */
   .dia{margin:0 0 28px;}
@@ -185,7 +186,8 @@
   .local-nome::before{content:"";flex:0 0 auto;width:13px;height:13px;margin-top:3px;background:currentColor;
     -webkit-mask:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>') center/contain no-repeat;
     mask:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>') center/contain no-repeat;}
-  .item{margin:0 0 10px;padding-left:19px;scroll-margin-top:calc(var(--nav-h) + 8px);}
+  .item,.dia{scroll-margin-top:calc(var(--nav-h) + 8px);}
+  .item{margin:0 0 10px;padding-left:19px;}
   .item:last-child{margin-bottom:0;}
   .local-grupo .item + .item{margin-top:14px;padding-top:10px;border-top:1px dashed rgba(238,214,126,.25);}
   .item .hora{font-family:var(--script);font-weight:700;color:var(--dourado);font-size:19px;line-height:1.15;margin:0 0 1px;display:flex;align-items:center;gap:6px;}
@@ -195,7 +197,10 @@
   .item .titulo{font-family:var(--script);font-weight:700;color:var(--branco);font-size:20px;line-height:1.2;margin:1px 0 1px;}
   .item .titulo .resto{font-family:var(--texto);font-weight:400;font-style:italic;font-size:16.5px;}
   .item .desc{margin:2px 0 0;font-size:15.5px;line-height:1.25;text-align:justify;}
-  .passado-p{opacity:.5;}
+  /* Já passou: cor mais apagada mas com contraste suficiente, hora riscada e etiqueta */
+  .passado-p .hora{color:#e8bc72;}
+  .passado-p .hora::after{content:"já passou";font-family:var(--texto);font-weight:400;font-size:13px;padding:1px 7px;border-radius:9px;border:1px solid rgba(248,230,231,.55);margin-left:2px;color:#f8e6e7;}
+  .passado-p .titulo,.passado-p .desc{color:#f8e6e7;}
   .destaque{animation:destaque 1.6s ease-out 1;}
   @keyframes destaque{0%{background:rgba(238,214,126,.35);}100%{background:transparent;}}
   .encerramento{font-size:17.5px;line-height:1.3;color:var(--dourado-claro);text-align:justify;margin:6px 0 0;}
@@ -337,12 +342,42 @@
           <p class="local-nome">Parque da Cidade</p>
           <div class="item" id="p-circo" data-id="circo">
             <h3 class="titulo">Circo Golden Show</h3>
+            <p class="desc">Primeira sessão às 16h00. Até 3 de janeiro: sextas-feiras e sábados às 16h00 e 21h00; domingos e feriados às 16h00</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
+        <p class="data-dia">1 dezembro - Terça-feira, feriado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261201" data-id="circo-20261201" data-d="2026-12-01">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
+        <p class="data-dia">4 dezembro - Sexta-feira</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261204" data-id="circo-20261204" data-d="2026-12-04">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
           </div>
         </div>
       </article>
 
       <article class="dia">
         <p class="data-dia">5 dezembro - Sábado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261205" data-id="circo-20261205" data-d="2026-12-05">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
         <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1205" data-id="e1205">
@@ -355,6 +390,13 @@
       <article class="dia">
         <p class="data-dia">6 dezembro - Domingo</p>
         <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261206" data-id="circo-20261206" data-d="2026-12-06">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+        <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1206" data-id="e1206">
             <p class="hora">17h30</p>
@@ -364,7 +406,36 @@
       </article>
 
       <article class="dia">
+        <p class="data-dia">8 dezembro - Terça-feira, feriado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261208" data-id="circo-20261208" data-d="2026-12-08">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
+        <p class="data-dia">11 dezembro - Sexta-feira</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261211" data-id="circo-20261211" data-d="2026-12-11">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
         <p class="data-dia">12 dezembro - Sábado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261212" data-id="circo-20261212" data-d="2026-12-12">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
         <div class="local-grupo">
           <p class="local-nome"><span class="txt">Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></p>
           <div class="item" id="p-drones" data-id="drones">
@@ -391,6 +462,13 @@
           </div>
         </div>
         <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261213" data-id="circo-20261213" data-d="2026-12-13">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+        <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1213" data-id="e1213">
             <p class="hora">17h30</p>
@@ -400,7 +478,25 @@
       </article>
 
       <article class="dia">
+        <p class="data-dia">18 dezembro - Sexta-feira</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261218" data-id="circo-20261218" data-d="2026-12-18">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
         <p class="data-dia">19 dezembro - Sábado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261219" data-id="circo-20261219" data-d="2026-12-19">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
         <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1219" data-id="e1219">
@@ -413,6 +509,13 @@
       <article class="dia">
         <p class="data-dia">20 dezembro - Domingo</p>
         <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261220" data-id="circo-20261220" data-d="2026-12-20">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+        <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1220" data-id="e1220">
             <p class="hora">17h30</p>
@@ -422,7 +525,26 @@
       </article>
 
       <article class="dia">
+        <p class="data-dia">25 dezembro - Sexta-feira, feriado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261225" data-id="circo-20261225" data-d="2026-12-25">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+            <p class="desc">Sessão das 21h00 por confirmar (sexta-feira e feriado)</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
         <p class="data-dia">26 dezembro - Sábado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261226" data-id="circo-20261226" data-d="2026-12-26">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
         <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1226" data-id="e1226">
@@ -435,6 +557,13 @@
       <article class="dia">
         <p class="data-dia">27 dezembro - Domingo</p>
         <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20261227" data-id="circo-20261227" data-d="2026-12-27">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
+        <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1227" data-id="e1227">
             <p class="hora">17h30</p>
@@ -444,12 +573,42 @@
       </article>
 
       <article class="dia">
+        <p class="data-dia">1 janeiro - Sexta-feira, feriado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20270101" data-id="circo-20270101" data-d="2027-01-01">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+            <p class="desc">Sessão das 21h00 por confirmar (sexta-feira e feriado)</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
         <p class="data-dia">2 janeiro - Sábado</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20270102" data-id="circo-20270102" data-d="2027-01-02">
+            <p class="hora">16h00 e 21h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
+          </div>
+        </div>
         <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e0102" data-id="e0102">
             <p class="hora">17h30</p>
             <h3 class="titulo">Medley <span class="resto">A Magia de Natal</span></h3>
+          </div>
+        </div>
+      </article>
+
+      <article class="dia">
+        <p class="data-dia">3 janeiro - Domingo</p>
+        <div class="local-grupo">
+          <p class="local-nome">Parque da Cidade</p>
+          <div class="item" id="p-circo-20270103" data-id="circo-20270103" data-d="2027-01-03">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Circo Golden Show</h3>
           </div>
         </div>
       </article>
@@ -515,11 +674,12 @@
       ]
     },
     { id:"circo", nome:"Circo Golden Show", titulo:"Circo Golden Show", local:"Parque da Cidade", periodo:[P0,"2027-01-03"], sessoes:true, alvo:"circo",
-      periodoTxt:"29 novembro a 3 janeiro",
+      periodoTxt:"29 de novembro a 3 de janeiro",
       regras:[
-        { txt:"Sexta-feira e sábado | 16h00 e 21h00", s:[960,1260], ap:function(dk,ds){ return ds===5 || ds===6; } },
-        { txt:"Domingos e feriados às 16h00.", s:[960], ap:function(dk,ds){ return ds===0 || fer(dk); } }
-      ]
+        { txt:"Sextas-feiras e sábados | 16h00 e 21h00", s:[960,1260], ap:function(dk,ds){ return ds===5 || ds===6; } },
+        { txt:"Domingos e feriados | 16h00", s:[960], ap:function(dk,ds){ return ds===0 || fer(dk); } }
+      ],
+      desc:"Feriados: 1, 8 e 25 de dezembro e 1 de janeiro. Nos dias 25 de dezembro e 1 de janeiro (sexta-feira e feriado), a sessão das 21h00 está por confirmar."
     }
   ];
   function espaco(id){ for(var i=0;i<ESPACOS.length;i++) if(ESPACOS[i].id===id) return ESPACOS[i]; }
@@ -556,7 +716,7 @@
     var n = difDias(hoje, dk);
     if(n===0) return "hoje";
     if(n===1) return "amanhã";
-    if(n>1 && n<7) return DIAS[dow(dk)]+", "+fmtDia(dk,false);
+    if(n>1 && n<7) return DIAS[dow(dk)]+", "+fmtDia(dk,false)+",";
     return "a "+fmtDia(dk,false);
   }
   function falta(min){
@@ -708,10 +868,19 @@
   });
 
   function irPara(id){
-    var el = document.getElementById("p-"+id); if(!el) return;
+    var el = document.getElementById("p-"+id) || document.getElementById("p-"+id.split("-")[0]); if(!el) return;
     mostrar("programa", { semScroll:true, semAnimacao:true });
-    el.scrollIntoView({ behavior:"smooth", block:"start" });
+    medirNav();
+    // Se for o primeiro item do dia, mostra também a data do dia
+    var dia = el.closest("article"), ver = (dia && dia.querySelector(".item")===el) ? dia : el;
+    ver.scrollIntoView({ behavior:"smooth", block:"start" });
     el.classList.remove("destaque"); void el.offsetWidth; el.classList.add("destaque");
+  }
+
+  // Altura real da barra fixa (separadores + ligações), para os saltos não ficarem por baixo dela
+  function medirNav(){
+    var n = document.getElementById("nav");
+    if(n && n.offsetHeight) document.documentElement.style.setProperty("--nav-h", n.offsetHeight+"px");
   }
 
   /* ---------- Selos no programa ---------- */
@@ -720,6 +889,9 @@
     EVENTOS.forEach(function(e){
       var el = document.querySelector('#v-programa [data-id="'+e.id+'"]');
       if(el) el.classList.toggle("passado-p", e.d < now.dk);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#v-programa [data-d]'), function(el){
+      el.classList.toggle("passado-p", el.getAttribute("data-d") < now.dk);
     });
   }
 
@@ -770,7 +942,8 @@
   function itensDoDia(dk){
     var it = EVENTOS.filter(function(e){ return e.d===dk; }).map(function(e){ return { m:e.m, tit:e.tit, loc:e.loc, alvo:e.id }; });
     var ci = diaEspaco(espaco("circo"), dk);
-    if(ci.tipo==="sessoes") ci.s.forEach(function(m){ it.push({ m:m, tit:"Circo Golden Show", loc:"Parque da Cidade", alvo:"circo" }); });
+    var alvoCirco = dk===P0 ? "circo" : "circo-"+dk.replace(/-/g,"");
+    if(ci.tipo==="sessoes") ci.s.forEach(function(m){ it.push({ m:m, tit:"Circo Golden Show", loc:"Parque da Cidade", alvo:alvoCirco }); });
     return it.sort(function(a,b){ return a.m-b.m; });
   }
   function proximoItem(now){
@@ -789,7 +962,7 @@
     var dd = difDias(now.dk, dk);
     if(dd===0){ var f = m-now.m; return "hoje às "+fmtH(m)+" ("+falta(f)+")"; }
     if(dd===1) return "amanhã às "+fmtH(m);
-    if(dd>1 && dd<7) return DIAS[dow(dk)]+" às "+fmtH(m);
+    if(dd>1 && dd<7) return DIAS[dow(dk)]+", "+fmtDia(dk,false)+", às "+fmtH(m);
     return DIAS[dow(dk)]+", "+fmtDia(dk,false)+", às "+fmtH(m);
   }
   function desenharFaixa(){
@@ -879,8 +1052,9 @@
   }
   atualizar();
   mostrar(vistaDoHash() || "programa", { semAnimacao:true, semHash:true, semScroll:true });
-  window.addEventListener("load", function(){ decorar(); avisarAltura(); });
-  var rt; window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(decorar, 200); });
+  medirNav();
+  window.addEventListener("load", function(){ medirNav(); decorar(); avisarAltura(); });
+  var rt; window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(function(){ medirNav(); decorar(); }, 200); });
   window.addEventListener("hashchange", function(){
     var v = vistaDoHash();
     if(v){ mostrar(v, { semHash:true }); return; }
