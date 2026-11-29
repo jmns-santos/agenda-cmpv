@@ -295,7 +295,7 @@
         <div class="local-grupo">
           <p class="local-nome">Largo David Alves</p>
           <div class="item" id="p-carrossel" data-id="carrossel">
-            <h3 class="titulo">Carrossel de Natal</h3>
+            <h3 class="titulo">Carrossel</h3>
             <p class="desc">Clássico carrossel e uma peça especial iluminada</p>
           </div>
         </div>
@@ -303,7 +303,8 @@
         <div class="local-grupo">
           <p class="local-nome">Avenida Mouzinho de Albuquerque</p>
           <div class="item" id="p-casa" data-id="casa">
-            <h3 class="titulo">Casa do Pai Natal <span class="resto">- Palacete Villa Georgette</span></h3>
+            <h3 class="titulo">Casa de Natal <span class="resto">- Palacete Villa Georgette</span></h3>
+            <p class="desc">A casa do Pai Natal, para miúdos e graúdos</p>
           </div>
         </div>
 
@@ -448,10 +449,16 @@
       <article class="dia">
         <p class="data-dia">13 dezembro - Domingo</p>
         <div class="local-grupo">
-          <p class="local-nome">Posto de Turismo</p>
+          <p class="local-nome"><span class="txt">Posto de Turismo <span class="resto">(Torreões)</span></span></p>
           <div class="item" id="p-rabanada" data-id="rabanada">
-            <p class="hora">15h00</p>
+            <p class="hora">15h00 às 19h00</p>
             <h3 class="titulo">Festa da Rabanada</h3>
+            <p class="desc">2.ª edição, com animação musical</p>
+          </div>
+          <div class="item" id="p-workshop" data-id="workshop">
+            <p class="hora">16h00</p>
+            <h3 class="titulo">Workshop <span class="resto">O pinheiro de Natal mais doce</span></h3>
+            <p class="desc">Com a chefe de cozinha e pastelaria Arminda Campos</p>
           </div>
         </div>
         <div class="local-grupo">
@@ -472,7 +479,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1213" data-id="e1213">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Medley <span class="resto">A Grande Festa do Pai Natal</span></h3>
+            <h3 class="titulo">Teatro Musical <span class="resto">A Grande Festa do Pai Natal</span></h3>
           </div>
         </div>
       </article>
@@ -501,7 +508,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1219" data-id="e1219">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Medley <span class="resto">Rodolfo e o Ritmo de Natal</span></h3>
+            <h3 class="titulo">Teatro Musical <span class="resto">Rodolfo e o Ritmo de Natal</span></h3>
           </div>
         </div>
       </article>
@@ -651,21 +658,21 @@
   var ESPACOS = [
     { id:"mercados", nome:"Mercados de Natal", titulo:"Mercados de Natal’2026", periodo:[P0,P1], alvo:null,
       regras:[
-        { txt:"segunda a sexta-feira, das 12h00 às 20h00", h:[720,1200], ap:function(dk,ds){ return util(ds) && !fer(dk) && !esp(dk); } },
-        { txt:"sábados, das 10h00 às 22h00", h:[600,1320], ap:function(dk,ds){ return ds===6 && !esp(dk); } },
-        { txt:"domingos e feriados, das 11h00 às 20h00", h:[660,1200], ap:function(dk,ds){ return (ds===0 || fer(dk)) && !esp(dk); } },
-        { rot:"Dias Especiais", txt:"dias 24 e 31 de dezembro, das 11h00 às 16h00", h:[660,960], ap:function(dk){ return e2431(dk); } },
-        { rot:"Encerrado", txt:"dias 25 de dezembro e 1 de janeiro", fecha:true, ap:function(dk){ return e251(dk); } }
+        { txt:"Segunda a sexta-feira | 12h00 às 20h00", h:[720,1200], ap:function(dk,ds){ return util(ds) && !esp(dk); } },
+        { txt:"Sábados | 10h00 às 22h00", h:[600,1320], ap:function(dk,ds){ return ds===6 && !esp(dk); } },
+        { txt:"Domingos | 11h00 às 20h00", h:[660,1200], ap:function(dk,ds){ return ds===0 && !esp(dk); } },
+        { rot:"Dias especiais", txt:"24 e 31 dezembro | 11h00 às 16h00", h:[660,960], ap:function(dk){ return e2431(dk); } },
+        { rot:"Encerrado", txt:"25 dezembro e 1 janeiro", fecha:true, ap:function(dk){ return e251(dk); } }
       ],
       linhas:[
-        { rot:"Locais", txt:"Praça do Almada, Largo Rua Sra. do Monte e Praça Exterior do Póvoa Arena" },
-        { rot:"Período de Atividade", txt:"de 29 de novembro de 2026 a 9 janeiro de 2027" },
+        { rot:"Locais", txt:"Praça do Almada, Traseiras da Igreja da Senhora das Dores e Exterior do Póvoa Arena" },
+        { rot:"Período", txt:"29 novembro a 9 janeiro" },
         { rot:"Horários", lista:[0,1,2] },
         { regra:3 },
         { regra:4 }
       ]
     },
-    { id:"casa", nome:"Casa do Pai Natal", titulo:"Casa do Pai Natal", resto:" - Palacete Villa Georgette", local:"Avenida Mouzinho de Albuquerque", periodo:[P0,P1], alvo:"casa",
+    { id:"casa", nome:"Casa de Natal", titulo:"Casa de Natal", resto:" - Palacete Villa Georgette", local:"Avenida Mouzinho de Albuquerque", periodo:[P0,P1], alvo:"casa",
       // O cartaz não indica horário próprio para 24, 25 e 31 de dezembro e 1 de janeiro.
       indef:esp,
       regras:[
@@ -674,10 +681,10 @@
       ]
     },
     { id:"circo", nome:"Circo Golden Show", titulo:"Circo Golden Show", local:"Parque da Cidade", periodo:[P0,"2027-01-03"], sessoes:true, alvo:"circo",
-      periodoTxt:"29 de novembro a 3 de janeiro",
+      periodoTxt:"29 novembro a 3 janeiro",
       regras:[
-        { txt:"Sextas-feiras e sábados | 16h00 e 21h00", s:[960,1260], ap:function(dk,ds){ return ds===5 || ds===6; } },
-        { txt:"Domingos e feriados | 16h00", s:[960], ap:function(dk,ds){ return ds===0 || fer(dk); } }
+        { txt:"Sexta-feira e sábado | 16h00 e 21h00", s:[960,1260], ap:function(dk,ds){ return ds===5 || ds===6; } },
+        { txt:"Domingos e feriados às 16h00", s:[960], ap:function(dk,ds){ return ds===0 || fer(dk); } }
       ],
       desc:"Feriados: 1, 8 e 25 de dezembro e 1 de janeiro. Nos dias 25 de dezembro e 1 de janeiro (sexta-feira e feriado), a sessão das 21h00 está por confirmar."
     }
@@ -690,10 +697,11 @@
     { id:"e1205", d:"2026-12-05", m:1050, tit:"Teatro Musical <i>Príncipe Procura-se!</i>", loc:ALDEIA },
     { id:"e1206", d:"2026-12-06", m:1050, tit:"Medley <i>Bluey e Bingo: aventura de Natal</i>", loc:ALDEIA },
     { id:"drones", d:"2026-12-12", m:1110, tit:"Espetáculo de drones", loc:"Alto Martim Vaz, frente ao Clube Desportivo da Póvoa" },
-    { id:"rabanada", d:"2026-12-13", m:900, tit:"Festa da Rabanada", loc:"Posto de Turismo" },
+    { id:"rabanada", d:"2026-12-13", m:900, fim:1140, tit:"Festa da Rabanada", loc:"Posto de Turismo (Torreões)" },
+    { id:"workshop", d:"2026-12-13", m:960, tit:"Workshop <i>O pinheiro de Natal mais doce</i>", loc:"Posto de Turismo (Torreões)" },
     { id:"desfile", d:"2026-12-13", m:930, tit:"Desfile de Pais Natal", loc:"Concentração e saída do Alto Martim Vaz, frente ao Clube Desportivo da Póvoa" },
-    { id:"e1213", d:"2026-12-13", m:1050, tit:"Medley <i>A Grande Festa do Pai Natal</i>", loc:ALDEIA },
-    { id:"e1219", d:"2026-12-19", m:1050, tit:"Medley <i>Rodolfo e o Ritmo de Natal</i>", loc:ALDEIA },
+    { id:"e1213", d:"2026-12-13", m:1050, tit:"Teatro Musical <i>A Grande Festa do Pai Natal</i>", loc:ALDEIA },
+    { id:"e1219", d:"2026-12-19", m:1050, tit:"Teatro Musical <i>Rodolfo e o Ritmo de Natal</i>", loc:ALDEIA },
     { id:"e1220", d:"2026-12-20", m:1050, tit:"Medley <i>Christmas Dance Party</i>", loc:ALDEIA },
     { id:"e1226", d:"2026-12-26", m:1050, tit:"Medley <i>Patrulha Pata: Missão de Natal</i>", loc:ALDEIA },
     { id:"e1227", d:"2026-12-27", m:1050, tit:"Teatro Musical <i>Embrulhados</i>", loc:ALDEIA },
@@ -842,7 +850,7 @@
         if(l.lista){ h += '<p class="linha"><span class="rot">'+esc(l.rot)+':</span></p><ul class="regras">'+l.lista.map(li).join("")+'</ul>'; }
         else if(l.regra!==undefined){
           var r = e.regras[l.regra], on = hojeIdx.indexOf(l.regra)>=0;
-          h += '<p class="linha'+(on?" hoje":"")+'"><span class="rot">'+esc(r.rot)+':</span> '+esc(r.txt)+(on?'<span class="tag-hoje">hoje</span>':'')+'</p>';
+          h += '<p class="linha'+(on?" hoje":"")+'"><span class="rot">'+esc(r.rot)+':</span> '+txtRegra(r.txt)+(on?'<span class="tag-hoje">hoje</span>':'')+'</p>';
         }
         else h += '<p class="linha"><span class="rot">'+esc(l.rot)+':</span> '+esc(l.txt)+'</p>';
       });
@@ -931,16 +939,16 @@
   /* ---------- Faixa no topo do programa: "A decorrer" e "A seguir", em tempo real ----------
      Atividade = acontecimento com hora marcada de início (espetáculo, desfile, festa, sessão
      de circo): quem chega depois dessa hora perde parte dele. Entra em "A decorrer" e em "A seguir".
-     Espaço com horário = lugar aberto durante um período (Mercados de Natal, Casa do Pai Natal):
+     Espaço com horário = lugar aberto durante um período (Mercados de Natal, Casa de Natal):
      visita-se a qualquer hora dentro do horário e abre todos os dias, por isso não é "a seguir".
      Entra só em "A decorrer", com a barra de progresso até ao fecho. */
   // O cartaz só indica a hora de início dos espetáculos. Depois de começar, cada um
-  // aparece em "A decorrer" durante este número de minutos.
+  // aparece em "A decorrer" durante este número de minutos (quando há hora de fim, até ela).
   var JANELA_EM_CURSO = 60;
-  var ESPACOS_COM_HORARIO = [ ["mercados","Mercados de Natal"], ["casa","Casa do Pai Natal"] ];
+  var ESPACOS_COM_HORARIO = [ ["mercados","Mercados de Natal"], ["casa","Casa de Natal"] ];
 
   function itensDoDia(dk){
-    var it = EVENTOS.filter(function(e){ return e.d===dk; }).map(function(e){ return { m:e.m, tit:e.tit, loc:e.loc, alvo:e.id }; });
+    var it = EVENTOS.filter(function(e){ return e.d===dk; }).map(function(e){ return { m:e.m, fim:e.fim, tit:e.tit, loc:e.loc, alvo:e.id }; });
     var ci = diaEspaco(espaco("circo"), dk);
     var alvoCirco = dk===P0 ? "circo" : "circo-"+dk.replace(/-/g,"");
     if(ci.tipo==="sessoes") ci.s.forEach(function(m){ it.push({ m:m, tit:"Circo Golden Show", loc:"Parque da Cidade", alvo:alvoCirco }); });
@@ -962,7 +970,6 @@
     var dd = difDias(now.dk, dk);
     if(dd===0){ var f = m-now.m; return "hoje às "+fmtH(m)+" ("+falta(f)+")"; }
     if(dd===1) return "amanhã às "+fmtH(m);
-    if(dd>1 && dd<7) return DIAS[dow(dk)]+", "+fmtDia(dk,false)+", às "+fmtH(m);
     return DIAS[dow(dk)]+", "+fmtDia(dk,false)+", às "+fmtH(m);
   }
   function desenharFaixa(){
@@ -977,7 +984,8 @@
       // Primeiro as atividades (têm hora e acabam), depois os espaços abertos.
       var curso = [];
       itensDoDia(now.dk).forEach(function(i){
-        if(now.m>=i.m && now.m<i.m+JANELA_EM_CURSO) curso.push({ tit:i.tit, det:"começou às "+fmtH(i.m)+", "+i.loc, alvo:i.alvo });
+        if(i.fim){ if(now.m>=i.m && now.m<i.fim) curso.push({ tit:i.tit, det:"até às "+fmtH(i.fim)+", "+i.loc, alvo:i.alvo, ini:i.m, fim:i.fim }); }
+        else if(now.m>=i.m && now.m<i.m+JANELA_EM_CURSO) curso.push({ tit:i.tit, det:"começou às "+fmtH(i.m)+", "+i.loc, alvo:i.alvo });
       });
       ESPACOS_COM_HORARIO.forEach(function(c){
         var d = diaEspaco(espaco(c[0]), now.dk);
@@ -999,7 +1007,7 @@
         var oque = nomes.join(" e ")+", "+quandoTxt(px.dk, px.m, now);
         h += '<p class="seguir" data-ir="'+px.itens[0].alvo+'"><span class="rot">A seguir:</span> '+oque+'.</p>';
       } else {
-        h += '<p class="seguir-fim">Já não há mais atividades no programa. Os Mercados de Natal e a Casa do Pai Natal continuam até 9 de janeiro.</p>';
+        h += '<p class="seguir-fim">Já não há mais atividades no programa. Os Mercados de Natal e a Casa de Natal continuam até 9 de janeiro.</p>';
       }
     }
     var box = document.getElementById("faixa");
