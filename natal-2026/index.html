@@ -112,6 +112,16 @@
   .curso .c-det{display:block;font-size:15px;line-height:1.25;}
   #faixa.ativa .seguir{padding-top:8px;border-top:1px solid rgba(143,22,34,.35);}
 
+  /* Barra de progresso (início → fim), usada na faixa "A decorrer" e no estado de um espaço */
+  .prog{display:block;margin-top:6px;}
+  .prog-barra{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden;}
+  .prog-fill{display:block;height:100%;border-radius:4px;background:var(--dourado);}
+  .prog-horas{display:flex;justify-content:space-between;margin-top:3px;font-size:12.5px;font-weight:400;color:var(--dourado-claro);}
+  #faixa.ativa .curso .prog-barra{background:rgba(143,22,34,.22);}
+  #faixa.ativa .curso .prog-fill{background:var(--vermelho-fundo);}
+  #faixa.ativa .curso .prog-horas{color:var(--vermelho-fundo);opacity:.8;}
+  @media (prefers-reduced-motion:no-preference){.prog-fill{transition:width .4s ease;}}
+
   /* ---------- Horários de Funcionamento ---------- */
   .espacos{display:grid;grid-template-columns:1fr;gap:8px;margin:2px 0 0;}
   .espaco{
@@ -630,6 +640,16 @@
   var NOW = agoraLisboa();
 
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+
+  // Barra de progresso entre uma hora de início e de fim conhecidas, para perceber
+  // num relance se algo está no início, a meio ou perto do fim.
+  function barraProgresso(agora, ini, fim){
+    var pc = Math.max(0, Math.min(100, Math.round((agora-ini)/(fim-ini)*100)));
+    return '<span class="prog" role="img" aria-label="A decorrer, '+pc+'%, de '+fmtH(ini)+' a '+fmtH(fim)+'">'
+         + '<span class="prog-barra"><span class="prog-fill" style="width:'+pc+'%"></span></span>'
+         + '<span class="prog-horas"><span>'+fmtH(ini)+'</span><span>'+fmtH(fim)+'</span></span>'
+         + '</span>';
+  }
   function txtRegra(t){ return esc(t).replace(/ \| /g,' <span class="sep">|</span> '); }
 
   /* ---------- Horários de Funcionamento ---------- */
@@ -655,6 +675,7 @@
     }
     var st = estado(e, now);
     var h = '<p class="estado-agora '+st.cls+'"><span class="luz '+st.cls+'"></span><span>'+esc(st.txt)+'</span></p>';
+    if(st.cls==="aberto" && d.tipo==="aberto") h += barraProgresso(now.m, d.h[0], d.h[1]);
     if(e.local) h += '<p class="local">'+esc(e.resto ? e.resto.replace(/^ - /,"")+", "+e.local : e.local)+'</p>';
     if(e.linhas){
       e.linhas.forEach(function(l){
@@ -783,15 +804,19 @@
       var curso = [];
       COM_HORARIO.forEach(function(c){
         var d = diaEspaco(espaco(c[0]), now.dk);
-        if(d.tipo==="aberto" && now.m>=d.h[0] && now.m<d.h[1]) curso.push({ tit:c[1], det:"até às "+fmtH(d.h[1]), alvo:c[0] });
+        if(d.tipo==="aberto" && now.m>=d.h[0] && now.m<d.h[1]) curso.push({ tit:c[1], det:"até às "+fmtH(d.h[1]), alvo:c[0], ini:d.h[0], fim:d.h[1] });
       });
       itensDoDia(now.dk).forEach(function(i){
         if(now.m>=i.m && now.m<i.m+JANELA_EM_CURSO) curso.push({ tit:i.tit, det:"começou às "+fmtH(i.m)+", "+i.loc, alvo:i.alvo });
       });
       if(curso.length){
         ativa = true;
-        h += '<p class="faixa-tit"><span class="pulso"></span>Em curso<span class="hora">'+fmtH(now.m)+'</span></p><ul class="curso">'
-          +  curso.map(function(c){ return '<li data-ir="'+c.alvo+'"><span class="c-tit">'+c.tit+'</span><span class="c-det">'+esc(c.det)+'</span></li>'; }).join("")
+        h += '<p class="faixa-tit"><span class="pulso"></span>A decorrer<span class="hora">'+fmtH(now.m)+'</span></p><ul class="curso">'
+          +  curso.map(function(c){
+               return '<li data-ir="'+c.alvo+'"><span class="c-tit">'+c.tit+'</span><span class="c-det">'+esc(c.det)+'</span>'
+                    + (c.ini!=null ? barraProgresso(now.m, c.ini, c.fim) : '')
+                    + '</li>';
+             }).join("")
           +  '</ul>';
       }
       var px = proximoItem(now);
