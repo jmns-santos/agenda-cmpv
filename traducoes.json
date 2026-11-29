@@ -140,7 +140,11 @@
    "cal_sem_eventos": "Nenhum evento começa neste dia.",
    "calendario_titulo": "Calendário",
    "cal_ver_curso": "Ver também os eventos em curso ({n})",
-   "tipos_n": "{n} tipos"
+   "tipos_n": "{n} tipos",
+   "redes_rotulo": "Redes e aplicação",
+   "redes_site": "Site da Câmara Municipal da Póvoa de Varzim",
+   "redes_instagram": "Instagram da Câmara Municipal da Póvoa de Varzim",
+   "redes_whatsapp": "Partilhar a aplicação"
   },
   "en": {
    "nome": "English",
@@ -352,7 +356,11 @@
    "cal_sem_eventos": "No events start on this day.",
    "calendario_titulo": "Calendar",
    "cal_ver_curso": "Also see ongoing events ({n})",
-   "tipos_n": "{n} types"
+   "tipos_n": "{n} types",
+   "redes_rotulo": "Links",
+   "redes_site": "Póvoa de Varzim Municipal Council website",
+   "redes_instagram": "Póvoa de Varzim Municipal Council Instagram",
+   "redes_whatsapp": "Share the app"
   },
   "es": {
    "nome": "Español",
@@ -564,7 +572,11 @@
    "cal_sem_eventos": "Ningún evento empieza este día.",
    "calendario_titulo": "Calendario",
    "cal_ver_curso": "Ver también los eventos en curso ({n})",
-   "tipos_n": "{n} tipos"
+   "tipos_n": "{n} tipos",
+   "redes_rotulo": "Enlaces",
+   "redes_site": "Sitio web del Ayuntamiento de Póvoa de Varzim",
+   "redes_instagram": "Instagram del Ayuntamiento de Póvoa de Varzim",
+   "redes_whatsapp": "Compartir la aplicación"
   },
   "it": {
    "nome": "Italiano",
@@ -776,7 +788,11 @@
    "cal_sem_eventos": "Nessun evento inizia in questo giorno.",
    "calendario_titulo": "Calendario",
    "cal_ver_curso": "Vedi anche gli eventi in corso ({n})",
-   "tipos_n": "{n} tipi"
+   "tipos_n": "{n} tipi",
+   "redes_rotulo": "Collegamenti",
+   "redes_site": "Sito del Comune di Póvoa de Varzim",
+   "redes_instagram": "Instagram del Comune di Póvoa de Varzim",
+   "redes_whatsapp": "Condividi l'app"
   },
   "fr": {
    "nome": "Français",
@@ -988,7 +1004,11 @@
    "cal_sem_eventos": "Aucun événement ne commence ce jour-là.",
    "calendario_titulo": "Calendrier",
    "cal_ver_curso": "Voir aussi les événements en cours ({n})",
-   "tipos_n": "{n} types"
+   "tipos_n": "{n} types",
+   "redes_rotulo": "Liens",
+   "redes_site": "Site de la Mairie de Póvoa de Varzim",
+   "redes_instagram": "Instagram de la Mairie de Póvoa de Varzim",
+   "redes_whatsapp": "Partager l'application"
   },
   "de": {
    "nome": "Deutsch",
@@ -1200,7 +1220,11 @@
    "cal_sem_eventos": "An diesem Tag beginnt keine Veranstaltung.",
    "calendario_titulo": "Kalender",
    "cal_ver_curso": "Auch laufende Veranstaltungen ansehen ({n})",
-   "tipos_n": "{n} Arten"
+   "tipos_n": "{n} Arten",
+   "redes_rotulo": "Links",
+   "redes_site": "Website der Stadtverwaltung Póvoa de Varzim",
+   "redes_instagram": "Instagram der Stadtverwaltung Póvoa de Varzim",
+   "redes_whatsapp": "App teilen"
   },
   "zh": {
    "nome": "中文",
@@ -1412,7 +1436,11 @@
    "cal_sem_eventos": "当天没有开始的活动。",
    "calendario_titulo": "日历",
    "cal_ver_curso": "另请查看进行中的活动（{n}）",
-   "tipos_n": "{n} 种类型"
+   "tipos_n": "{n} 种类型",
+   "redes_rotulo": "相关链接",
+   "redes_site": "波瓦德瓦尔津市政厅网站",
+   "redes_instagram": "波瓦德瓦尔津市政厅 Instagram",
+   "redes_whatsapp": "分享应用程式"
   },
   "ja": {
    "nome": "日本語",
@@ -1624,7 +1652,11 @@
    "cal_sem_eventos": "この日に始まるイベントはありません。",
    "calendario_titulo": "カレンダー",
    "cal_ver_curso": "開催中のイベントも見る（{n}）",
-   "tipos_n": "{n} 種類"
+   "tipos_n": "{n} 種類",
+   "redes_rotulo": "関連リンク",
+   "redes_site": "ポヴォア・デ・ヴァルジン市役所のウェブサイト",
+   "redes_instagram": "ポヴォア・デ・ヴァルジン市役所のInstagram",
+   "redes_whatsapp": "アプリを共有"
   },
   "nl": {
    "nome": "Nederlands",
@@ -1836,7 +1868,11 @@
    "cal_sem_eventos": "Op deze dag begint geen evenement.",
    "calendario_titulo": "Kalender",
    "cal_ver_curso": "Bekijk ook lopende evenementen ({n})",
-   "tipos_n": "{n} soorten"
+   "tipos_n": "{n} soorten",
+   "redes_rotulo": "Links",
+   "redes_site": "Website van de gemeente Póvoa de Varzim",
+   "redes_instagram": "Instagram van de gemeente Póvoa de Varzim",
+   "redes_whatsapp": "Deel de app"
   },
   "pl": {
    "nome": "Polski",
@@ -2048,7 +2084,11 @@
    "cal_sem_eventos": "Tego dnia nie zaczyna się żadne wydarzenie.",
    "calendario_titulo": "Kalendarz",
    "cal_ver_curso": "Zobacz też trwające wydarzenia ({n})",
-   "tipos_n": "Typy: {n}"
+   "tipos_n": "Typy: {n}",
+   "redes_rotulo": "Linki",
+   "redes_site": "Strona Urzędu Miasta Póvoa de Varzim",
+   "redes_instagram": "Instagram Urzędu Miasta Póvoa de Varzim",
+   "redes_whatsapp": "Udostępnij aplikację"
   }
  }
 }
