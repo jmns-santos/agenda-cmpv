@@ -352,12 +352,15 @@
             <p class="desc">Decoração a rigor e petiscos</p>
           </div>
         </div>
+      </article>
 
+      <article class="dia">
+        <p class="data-dia">1 dezembro - Terça-feira, feriado</p>
         <div class="local-grupo">
           <p class="local-nome">Parque da Cidade</p>
           <div class="item" id="p-circo" data-id="circo" data-d="2027-01-03">
-            <p class="hora periodo">29 novembro a 3 janeiro</p>
             <h3 class="titulo">Circo Golden Show</h3>
+            <p class="desc">Primeira sessão às 16h00. Até 3 de janeiro:</p>
             <ul class="sessoes">
               <li>Sexta-feira e sábado <span class="sep">|</span> 16h00 e 21h00</li>
               <li>Domingos e feriados às 16h00</li>
@@ -718,7 +721,8 @@
         { txt:"Sábado e domingo | 10h00 às 22h00", h:[600,1320], ap:function(dk,ds){ return (ds===0 || ds===6) && !esp(dk); } }
       ]
     },
-    { id:"circo", nome:"Circo Golden Show", titulo:"Circo Golden Show", local:"Parque da Cidade", periodo:[P0,"2027-01-03"], sessoes:true, alvo:"circo",
+    // O cartaz indica 29 novembro a 3 janeiro (instalação); a primeira sessão é a 1 de dezembro.
+    { id:"circo", nome:"Circo Golden Show", titulo:"Circo Golden Show", local:"Parque da Cidade", periodo:["2026-12-01","2027-01-03"], sessoes:true, alvo:"circo",
       periodoTxt:"29 novembro a 3 janeiro",
       regras:[
         { txt:"Sexta-feira e sábado | 16h00 e 21h00", s:[960,1260], ap:function(dk,ds){ return ds===5 || ds===6; } },
