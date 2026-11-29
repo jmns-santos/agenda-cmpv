@@ -178,6 +178,10 @@
      WCAG de texto grande); o complemento, mais fino, num dourado mais claro (contraste 4,5:1). */
   .local-nome{color:#f3d993;font-size:19px;margin:0 0 6px;line-height:1.2;display:flex;align-items:flex-start;gap:6px;font-weight:700;}
   .local-nome .resto{font-weight:400;color:#f7e5ab;}
+  a.local-nome{color:inherit;text-decoration:underline;text-decoration-color:rgba(243,217,147,.5);text-decoration-thickness:1px;text-underline-offset:3px;}
+  a.local-nome:hover,a.local-nome:focus-visible{text-decoration-color:currentColor;}
+  a.local-nome:focus-visible{outline:2px solid var(--dourado-claro);outline-offset:2px;border-radius:3px;}
+  a.local-nome .resto{text-decoration:none;}
   .local-nome::before{content:"";flex:0 0 auto;width:13px;height:13px;margin-top:3px;background:currentColor;
     -webkit-mask:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>') center/contain no-repeat;
     mask:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>') center/contain no-repeat;}
@@ -290,7 +294,7 @@
         <p class="data-dia">29 novembro - Domingo</p>
 
         <div class="local-grupo">
-          <p class="local-nome">Praça do Almada</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada no mapa">Praça do Almada</a>
           <div class="item" id="p-abertura" data-id="abertura">
             <p class="hora">17h30</p>
             <h3 class="titulo">Espetáculo de abertura</h3>
@@ -305,7 +309,7 @@
         </div>
 
         <div class="local-grupo">
-          <p class="local-nome">Largo David Alves</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Largo%20Dr.%20David%20Alves%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Largo David Alves no mapa">Largo David Alves</a>
           <div class="item" id="p-carrossel" data-id="carrossel">
             <h3 class="titulo">Carrossel</h3>
             <p class="desc">Clássico carrossel e uma peça especial iluminada</p>
@@ -314,7 +318,7 @@
         </div>
 
         <div class="local-grupo">
-          <p class="local-nome">Avenida Mouzinho de Albuquerque</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Palacete%20Villa%20Georgette%2C%20Avenida%20Mouzinho%20de%20Albuquerque%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Avenida Mouzinho de Albuquerque no mapa">Avenida Mouzinho de Albuquerque</a>
           <div class="item" id="p-casa" data-id="casa">
             <h3 class="titulo">Casa de Natal <span class="resto">- Palacete Villa Georgette</span></h3>
             <p class="desc">A casa do Pai Natal, para miúdos e graúdos</p>
@@ -323,7 +327,7 @@
         </div>
 
         <div class="local-grupo">
-          <p class="local-nome">Auditório da Lota</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Audit%C3%B3rio%20da%20Lota%2C%20Avenida%20dos%20Descobrimentos%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Auditório da Lota no mapa">Auditório da Lota</a>
           <div class="item" id="p-gelo" data-id="gelo">
             <h3 class="titulo">Magia no Gelo</h3>
             <p class="desc">Pista de gelo e Rampa de gelo</p>
@@ -332,7 +336,7 @@
         </div>
 
         <div class="local-grupo">
-          <p class="local-nome">Junto à Fortaleza de Nossa Senhora da Conceição</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Fortaleza%20de%20Nossa%20Senhora%20da%20Concei%C3%A7%C3%A3o%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Junto à Fortaleza de Nossa Senhora da Conceição no mapa">Junto à Fortaleza de Nossa Senhora da Conceição</a>
           <div class="item" id="p-roda" data-id="roda">
             <h3 class="titulo">Roda Gigante</h3>
             <p class="gratis">Gratuito</p>
@@ -340,7 +344,7 @@
         </div>
 
         <div class="local-grupo">
-          <p class="local-nome">Traseiras da Igreja da Senhora das Dores</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Igreja%20de%20Nossa%20Senhora%20das%20Dores%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Traseiras da Igreja da Senhora das Dores no mapa">Traseiras da Igreja da Senhora das Dores</a>
           <div class="item" id="p-presepio" data-id="presepio">
             <h3 class="titulo">Recanto do Presépio</h3>
             <p class="desc">Espaço acolhedor com decoração temática, um imponente pinheiro natural iluminado, artesanato e gastronomia</p>
@@ -348,7 +352,7 @@
         </div>
 
         <div class="local-grupo">
-          <p class="local-nome">Exterior do Póvoa Arena</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=P%C3%B3voa%20Arena%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Exterior do Póvoa Arena no mapa">Exterior do Póvoa Arena</a>
           <div class="item" id="p-arena" data-id="arena">
             <h3 class="titulo">Arena de Natal</h3>
             <p class="desc">Decoração a rigor e petiscos</p>
@@ -359,7 +363,7 @@
       <article class="dia">
         <p class="data-dia">1 dezembro - Terça-feira, feriado</p>
         <div class="local-grupo">
-          <p class="local-nome">Parque da Cidade</p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Parque%20da%20Cidade%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Parque da Cidade no mapa">Parque da Cidade</a>
           <div class="item" id="p-circo" data-id="circo" data-d="2027-01-03">
             <h3 class="titulo">Circo Golden Show</h3>
             <p class="desc">Primeira sessão às 16h00. Até 3 de janeiro:</p>
@@ -374,7 +378,7 @@
       <article class="dia">
         <p class="data-dia">5 dezembro - Sábado</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1205" data-id="e1205">
             <p class="hora">17h30</p>
             <h3 class="titulo">Teatro Musical <span class="resto">Príncipe Procura-se!</span></h3>
@@ -384,7 +388,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Mercado Municipal</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Mercado%20Municipal%2C%20Pra%C3%A7a%20Marqu%C3%AAs%20de%20Pombal%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Mercado Municipal no mapa">Mercado Municipal</a>
             <div class="item" id="p-c-20261205-1000" data-id="c-20261205-1000" data-d="2026-12-05">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadixie/" target="_blank" rel="noopener">Mercado Vivo com AnimaDixie</a></h3>
@@ -392,7 +396,7 @@
             </div>
           </div>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261205-1530" data-id="c-20261205-1530" data-d="2026-12-05">
               <p class="hora">15h30</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">Histórias com Yoga – À descoberta das emoções</a></h3>
@@ -405,7 +409,7 @@
       <article class="dia">
         <p class="data-dia">6 dezembro - Domingo</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1206" data-id="e1206">
             <p class="hora">17h30</p>
             <h3 class="titulo">Medley <span class="resto">Bluey e Bingo: aventura de Natal</span></h3>
@@ -419,7 +423,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261207-1000" data-id="c-20261207-1000" data-d="2026-12-07">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">Oficina «Decorações de Natal»</a></h3>
@@ -431,7 +435,7 @@
       <article class="dia">
         <p class="data-dia">12 dezembro - Sábado</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Alto%20Martim%20Vaz%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Alto Martim Vaz (frente ao Clube Desportivo da Póvoa) no mapa"><span class="txt">Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></a>
           <div class="item" id="p-drones" data-id="drones">
             <p class="hora">18h30</p>
             <h3 class="titulo">Espetáculo de drones</h3>
@@ -441,14 +445,14 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Mercado Municipal</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Mercado%20Municipal%2C%20Pra%C3%A7a%20Marqu%C3%AAs%20de%20Pombal%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Mercado Municipal no mapa">Mercado Municipal</a>
             <div class="item" id="p-c-20261212-1000" data-id="c-20261212-1000" data-d="2026-12-12">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/oficina-de-cozinha-botanica-preparar-o-natal/" target="_blank" rel="noopener">Oficina de cozinha botânica «Preparar o Natal»</a></h3>
             </div>
           </div>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261212-1500" data-id="c-20261212-1500" data-d="2026-12-12">
               <p class="hora">15h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">Sábados a Jogar na Biblioteca</a></h3>
@@ -460,7 +464,7 @@
       <article class="dia">
         <p class="data-dia">13 dezembro - Domingo</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Posto de Turismo <span class="resto">(Torreões)</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Torre%C3%B5es%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Posto de Turismo (Torreões) no mapa"><span class="txt">Posto de Turismo <span class="resto">(Torreões)</span></span></a>
           <div class="item" id="p-rabanada" data-id="rabanada">
             <p class="hora">15h00 às 19h00</p>
             <h3 class="titulo">Festa da Rabanada</h3>
@@ -473,7 +477,7 @@
           </div>
         </div>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Concentração e saída do Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Alto%20Martim%20Vaz%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Concentração e saída do Alto Martim Vaz (frente ao Clube Desportivo da Póvoa) no mapa"><span class="txt">Concentração e saída do Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></a>
           <div class="item" id="p-desfile" data-id="desfile">
             <p class="hora">15h30</p>
             <h3 class="titulo">Desfile de Pais Natal</h3>
@@ -481,7 +485,7 @@
           </div>
         </div>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1213" data-id="e1213">
             <p class="hora">17h30</p>
             <h3 class="titulo">Teatro Musical <span class="resto">A Grande Festa do Pai Natal</span></h3>
@@ -495,7 +499,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261216-1000" data-id="c-20261216-1000" data-d="2026-12-16">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">«No meu tempo, dou-te um conto»</a></h3>
@@ -507,7 +511,7 @@
             </div>
           </div>
           <div class="local-grupo">
-            <p class="local-nome">Cine-Teatro Garrett</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Cine-Teatro%20Garrett%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Cine-Teatro Garrett no mapa">Cine-Teatro Garrett</a>
             <div class="item" id="p-c-20261216-2130" data-id="c-20261216-2130" data-d="2026-12-16">
               <p class="hora">21h30</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-2359-falta-um-minuto-para-o-natal/" target="_blank" rel="noopener">Espetáculo de dança «23:59 (falta um minuto para o Natal)»</a></h3>
@@ -522,7 +526,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Arquivo Municipal</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Arquivo%20Municipal%20da%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Arquivo Municipal no mapa">Arquivo Municipal</a>
             <div class="item" id="p-c-20261217-1830" data-id="c-20261217-1830" data-d="2026-12-17">
               <p class="hora">18h30 às 20h30</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/oficina-criativa-arvore-de-natal-para-decoracao/" target="_blank" rel="noopener">Oficina criativa «Árvore de Natal para decoração»</a></h3>
@@ -534,7 +538,7 @@
       <article class="dia">
         <p class="data-dia">19 dezembro - Sábado</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1219" data-id="e1219">
             <p class="hora">17h30</p>
             <h3 class="titulo">Teatro Musical <span class="resto">Rodolfo e o Ritmo de Natal</span></h3>
@@ -544,7 +548,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261219-1530" data-id="c-20261219-1530" data-d="2026-12-19">
               <p class="hora">15h30</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">«Póvoa conto a conto»</a></h3>
@@ -557,7 +561,7 @@
       <article class="dia">
         <p class="data-dia">20 dezembro - Domingo</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1220" data-id="e1220">
             <p class="hora">17h30</p>
             <h3 class="titulo">Medley <span class="resto">Christmas Dance Party</span></h3>
@@ -567,7 +571,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Cine-Teatro Garrett</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Cine-Teatro%20Garrett%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Cine-Teatro Garrett no mapa">Cine-Teatro Garrett</a>
             <div class="item" id="p-c-20261220-1800" data-id="c-20261220-1800" data-d="2026-12-20">
               <p class="hora">18h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-banda-musical-da-povoa-de-varzim/" target="_blank" rel="noopener">Concerto de Gala da Banda Musical da Póvoa de Varzim</a></h3>
@@ -581,7 +585,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261222-1000" data-id="c-20261222-1000" data-d="2026-12-22">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">«Leitura com Sabor: oficina de bolachas»</a></h3>
@@ -597,7 +601,7 @@
       <article class="dia">
         <p class="data-dia">26 dezembro - Sábado</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1226" data-id="e1226">
             <p class="hora">17h30</p>
             <h3 class="titulo">Medley <span class="resto">Patrulha Pata: Missão de Natal</span></h3>
@@ -609,7 +613,7 @@
       <article class="dia">
         <p class="data-dia">27 dezembro - Domingo</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e1227" data-id="e1227">
             <p class="hora">17h30</p>
             <h3 class="titulo">Teatro Musical <span class="resto">Embrulhados</span></h3>
@@ -623,7 +627,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261228-1000" data-id="c-20261228-1000" data-d="2026-12-28">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">«A Magia das Páginas: Origami de Natal»</a></h3>
@@ -641,7 +645,7 @@
         <div class="tambem">
           <p class="tambem-tit">Também na cidade</p>
           <div class="local-grupo">
-            <p class="local-nome">Biblioteca Municipal Rocha Peixoto</p>
+            <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Biblioteca%20Municipal%20Rocha%20Peixoto%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Biblioteca Municipal Rocha Peixoto no mapa">Biblioteca Municipal Rocha Peixoto</a>
             <div class="item" id="p-c-20261229-1000" data-id="c-20261229-1000" data-d="2026-12-29">
               <p class="hora">10h00</p>
               <h3 class="titulo"><a href="https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/" target="_blank" rel="noopener">«Reciclar a cantar»</a></h3>
@@ -653,7 +657,7 @@
       <article class="dia">
         <p class="data-dia">2 janeiro - Sábado</p>
         <div class="local-grupo">
-          <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
+          <a class="local-nome" href="https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim" target="_blank" rel="noopener" aria-label="Ver Praça do Almada — Aldeia Encantada de Natal no mapa"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></a>
           <div class="item" id="p-e0102" data-id="e0102">
             <p class="hora">17h30</p>
             <h3 class="titulo">Medley <span class="resto">A Magia de Natal</span></h3>
