@@ -13,24 +13,6 @@ X-APPLE-CALENDAR-COLOR:#8a7300
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Exposição de fotografia "Onde eu estiver"
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261129
-DTSTAMP:20261021T134628Z
-UID:ZXhwb3NpY2FvLWRlLWZvdG9ncmFmaWEtb25kZS1ldS1lc3RpdmVyfDIwMjYtMTAtMjEgMT
- M6NDU6NTI=@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Exposições
-DESCRIPTION:Entre os dias 4 e 28 de novembro\, estará patente na Bibliote
- ca Municipal Rocha Peixoto a exposição de fotografia "Onde eu estiver"\,
-  da autoria de Francisca Machado.\n\nMais informação: https://www.cm-pva
- rzim.pt/eventos/exposicao-de-fotografia-onde-eu-estiver/
-LAST-MODIFIED:20261021T134628Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/exposicao-de-fotografia-onde-eu-esti
- ver/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mostra de Fotografia da Biblioteca Municipal "ACERVO II"
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270101

@@ -12,26 +12,4 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/l/en/temas/econ
 X-APPLE-CALENDAR-COLOR:#3e2723
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
-BEGIN:VEVENT
-SUMMARY:Curso de Paleografia
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261129
-DTSTAMP:20261015T093004Z
-UID:Y3Vyc28tZGUtcGFsZW9ncmFmaWF8MjAyNi0xMC0xNSAwOTozMDowMw==@agenda.cm-pva
- rzim.pt
-CATEGORIES:Economy,Workshops and activities
-DESCRIPTION:Todas as sextas-feiras de novembro (6\, 13\, 20 e 27)\, o Arqu
- ivo Municipal irá dinamizar um curso de paleografia\, destinado a públic
- o em geral\, professores\, investigadores e estudantes.\n\nTickets and reg
- istration (in Portuguese):\nAs inscrições já se encontram abertas e sã
- o limitadas\, com um custo fixo de 10\,00 (sujeito a pagamento no ato de i
- nscrição)\, através do contacto 252 090 003 ou\, em alternativa\, do em
- ail arquivomunicipal@cm-pvarzim.pt.\n\nEvent title and description in Port
- uguese\, as published by the municipality.\n\nMore information: https://ww
- w.cm-pvarzim.pt/eventos/curso-de-paleografia/
-LAST-MODIFIED:20261015T093004Z
-LOCATION:Arquivo Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/curso-de-paleografia/
-END:VEVENT
 END:VCALENDAR

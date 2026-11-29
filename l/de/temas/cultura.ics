@@ -60,26 +60,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/dia-nacional-do-mar-4/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposição de fotografia "Onde eu estiver"
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261129
-DTSTAMP:20261021T134628Z
-UID:ZXhwb3NpY2FvLWRlLWZvdG9ncmFmaWEtb25kZS1ldS1lc3RpdmVyfDIwMjYtMTAtMjEgMT
- M6NDU6NTI=@agenda.cm-pvarzim.pt
-CATEGORIES:Kultur,Ausstellungen
-DESCRIPTION:Entre os dias 4 e 28 de novembro\, estará patente na Bibliote
- ca Municipal Rocha Peixoto a exposição de fotografia "Onde eu estiver"\,
-  da autoria de Francisca Machado.\n\nTitel und Beschreibung der Veranstalt
- ung auf Portugiesisch\, wie von der Stadt veröffentlicht.\n\nWeitere Info
- rmationen: https://www.cm-pvarzim.pt/eventos/exposicao-de-fotografia-onde-
- eu-estiver/
-LAST-MODIFIED:20261021T134628Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/exposicao-de-fotografia-onde-eu-esti
- ver/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mostra de Fotografia da Biblioteca Municipal "ACERVO II"
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20270101
@@ -175,52 +155,6 @@ LOCATION:Biblioteca Municipal Rocha Peixoto
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/35-anos-da-biblioteca-municipal-roch
  a-peixoto/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"Um prefácio à Camisola Poveira: Representação das camisolas n
- o século XIX"
-DTSTART:20261128T150000Z
-DTEND:20261128T163000Z
-DTSTAMP:20261126T094827Z
-UID:Y2ljbG8tbGF2b3JhZGEtZ2VudGUtdW0tcHJlZmFjaW8tYS1jYW1pc29sYS1wb3ZlaXJhLX
- JlcHJlc2VudGFjYW8tZGFzLWNhbWlzb2xhcy1uby1zZWN1bG8teGl4fDIwMjYtMTAtMjcgMTQ6
- Mjg6MjU=@agenda.cm-pvarzim.pt
-CATEGORIES:Kultur,Workshops und Aktivitäten
-DESCRIPTION:A Associação Lavorada promove\, no próximo dia 28 de novemb
- ro\, a partir das 15h00\, mais uma tertúlia do ciclo Lavorada Gente\, des
- ta vez dedicada à história e à construção daquilo que reconhecemos ho
- je como Camisola Poveira.\n\nTitel und Beschreibung der Veranstaltung auf 
- Portugiesisch\, wie von der Stadt veröffentlicht.\n\nWeitere Informatione
- n: https://www.cm-pvarzim.pt/eventos/ciclo-lavorada-gente-um-prefacio-a-ca
- misola-poveira-representacao-das-camisolas-no-seculo-xix/
-LAST-MODIFIED:20261126T094827Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/ciclo-lavorada-gente-um-prefacio-a-c
- amisola-poveira-representacao-das-camisolas-no-seculo-xix/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Póvoa Conto a Conto
-DTSTART:20261128T151500Z
-DTEND:20261128T170000Z
-DTSTAMP:20261117T104241Z
-UID:cG92b2EtY29udG8tYS1jb250by01fDIwMjYtMTAtMjYgMTA6MzU6MjY=@agenda.cm-pva
- rzim.pt
-CATEGORIES:Kultur,Literatur
-DESCRIPTION:A Ethos\, Pathos\, Logos — Associação e a Biblioteca Munic
- ipal Rocha Peixoto colaboram novamente em momentos de leitura seguidos de 
- actividades didáticas\, desta vez numa exploração do património poveir
- o enquanto força motriz!\n\nTickets und Anmeldung (auf Portugiesisch):\nA
- s sessões da Póvoa Conto a Conto são destinadas a crianças entre os 5 
- e os 12 anos de idade\, e sujeitas a inscrição em biblioteca@cm-pvarzim.
- pt\, 252 616 000 ou presencialmente\, na Biblioteca Municipal.\n\nTitel un
- d Beschreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt ver
- öffentlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/
- povoa-conto-a-conto-5/
-LAST-MODIFIED:20261117T104241Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/povoa-conto-a-conto-5/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Póvoa de Varzim\, Cidade Natal

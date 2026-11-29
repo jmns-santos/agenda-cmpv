@@ -13,21 +13,6 @@ X-APPLE-CALENDAR-COLOR:#1b5e20
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Futebol - Varzim x Trofense
-DTSTART:20261128T150000Z
-DTEND:20261128T164500Z
-DTSTAMP:20260810T193513Z
-UID:varzim-YKovTRnDzEI9rGH05rgSKsWn52HdD7REOJh3ft0l@maak-agenda.nl@agenda.
- cm-pvarzim.pt
-CATEGORIES:Sport,Matchs du Varzim
-DESCRIPTION:Titre et description de l'événement en portugais\, tels que 
- publiés par la municipalité.\n\nPlus d'informations: https://www.flashsc
- ore.pt/equipa/varzim/K8O5Kkl7/lista/
-LAST-MODIFIED:20260810T193513Z
-TRANSP:TRANSPARENT
-URL:https://www.flashscore.pt/equipa/varzim/K8O5Kkl7/lista/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Futebol - AD Marco 09 x Varzim
 DTSTART:20261204T200000Z
 DTEND:20261204T214500Z

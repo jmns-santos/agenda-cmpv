@@ -13,28 +13,6 @@ X-APPLE-CALENDAR-COLOR:#00897b
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Curso de Paleografia
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261129
-DTSTAMP:20261015T093004Z
-UID:Y3Vyc28tZGUtcGFsZW9ncmFmaWF8MjAyNi0xMC0xNSAwOTozMDowMw==@agenda.cm-pva
- rzim.pt
-CATEGORIES:Economy,Workshops and activities
-DESCRIPTION:Todas as sextas-feiras de novembro (6\, 13\, 20 e 27)\, o Arqu
- ivo Municipal irá dinamizar um curso de paleografia\, destinado a públic
- o em geral\, professores\, investigadores e estudantes.\n\nTickets and reg
- istration (in Portuguese):\nAs inscrições já se encontram abertas e sã
- o limitadas\, com um custo fixo de 10\,00 (sujeito a pagamento no ato de i
- nscrição)\, através do contacto 252 090 003 ou\, em alternativa\, do em
- ail arquivomunicipal@cm-pvarzim.pt.\n\nEvent title and description in Port
- uguese\, as published by the municipality.\n\nMore information: https://ww
- w.cm-pvarzim.pt/eventos/curso-de-paleografia/
-LAST-MODIFIED:20261015T093004Z
-LOCATION:Arquivo Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/curso-de-paleografia/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Orçamento Participativo Jovem 2027
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20270501
@@ -51,66 +29,6 @@ LAST-MODIFIED:20261112T120108Z
 LOCATION:online
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/orcamento-participativo-jovem-2027/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Repair Café
-DTSTART:20261128T100000Z
-DTEND:20261128T123000Z
-DTSTAMP:20261120T114111Z
-UID:cmVwYWlyLWNhZmUtMnwyMDI2LTExLTIwIDExOjM4OjM5@agenda.cm-pvarzim.pt
-CATEGORIES:Environment,Workshops and activities
-DESCRIPTION:No âmbito da Semana Europeia da Prevenção de Resíduos\, o 
- Mercado Municipal da Póvoa de Varzim associa-se à LIPOR na iniciativa Re
- pair Café.\n\nEvent title and description in Portuguese\, as published by
-  the municipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/
- repair-cafe-2/
-LAST-MODIFIED:20261120T114111Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/repair-cafe-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Workshop de Alimentação Sustentável: Desperdício Zero
-DTSTART:20261128T100000Z
-DTEND:20261128T123000Z
-DTSTAMP:20261120T114510Z
-UID:d29ya3Nob3AtZGUtYWxpbWVudGFjYW8tc3VzdGVudGF2ZWwtZGVzcGVyZGljaW8temVyb3
- wyMDI2LTExLTIwIDExOjQ1OjA5@agenda.cm-pvarzim.pt
-CATEGORIES:Environment,Workshops and activities
-DESCRIPTION:No âmbito da Semana Europeia da Prevenção de Resíduos\, o 
- Mercado Municipal da Póvoa de Varzim associa-se à LIPOR para uma manhã 
- dedicada à sustentabilidade\, à reutilização e ao combate ao desperdí
- cio.\n\nEvent title and description in Portuguese\, as published by the mu
- nicipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/worksho
- p-de-alimentacao-sustentavel-desperdicio-zero/
-LAST-MODIFIED:20261120T114510Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/workshop-de-alimentacao-sustentavel-
- desperdicio-zero/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"Um prefácio à Camisola Poveira: Representação das camisolas n
- o século XIX"
-DTSTART:20261128T150000Z
-DTEND:20261128T163000Z
-DTSTAMP:20261126T094827Z
-UID:Y2ljbG8tbGF2b3JhZGEtZ2VudGUtdW0tcHJlZmFjaW8tYS1jYW1pc29sYS1wb3ZlaXJhLX
- JlcHJlc2VudGFjYW8tZGFzLWNhbWlzb2xhcy1uby1zZWN1bG8teGl4fDIwMjYtMTAtMjcgMTQ6
- Mjg6MjU=@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Workshops and activities
-DESCRIPTION:A Associação Lavorada promove\, no próximo dia 28 de novemb
- ro\, a partir das 15h00\, mais uma tertúlia do ciclo Lavorada Gente\, des
- ta vez dedicada à história e à construção daquilo que reconhecemos ho
- je como Camisola Poveira.\n\nEvent title and description in Portuguese\, a
- s published by the municipality.\n\nMore information: https://www.cm-pvarz
- im.pt/eventos/ciclo-lavorada-gente-um-prefacio-a-camisola-poveira-represen
- tacao-das-camisolas-no-seculo-xix/
-LAST-MODIFIED:20261126T094827Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/ciclo-lavorada-gente-um-prefacio-a-c
- amisola-poveira-representacao-das-camisolas-no-seculo-xix/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Ecrãs e videojogos: o que os pais têm mesmo que saber"
