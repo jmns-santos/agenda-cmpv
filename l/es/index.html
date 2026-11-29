@@ -144,6 +144,15 @@
   .letra button[data-letra="1"] { font-size: 1.2rem; }
   .linguas summary:hover, .letra button:hover { background: rgba(255, 255, 255, .22); }
 
+  .redes { display: flex; justify-content: flex-end; gap: .4rem; padding-top: .5rem; }
+  .redes-link {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 2.35rem; min-height: 2.35rem; border-radius: 8px; cursor: pointer;
+    background: rgba(255, 255, 255, .12); color: #fff; border: 1.5px solid rgba(255, 255, 255, .6);
+  }
+  .redes-link:hover { background: rgba(255, 255, 255, .22); }
+  .redes-link svg { width: 1.2rem; height: 1.2rem; }
+
   .sugestao { background: var(--mar-claro); }
   .sugestao .largura { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding-top: .4rem; padding-bottom: .4rem; }
   .sugestao ul { margin: 0; padding: 0; list-style: none; }
@@ -664,8 +673,8 @@
   /* O título "Eventos" fica só para leitores de ecrã (o separador da PGU já o mostra) */
   .embed .marca { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .embed .topo { padding-top: .6rem; padding-bottom: .6rem; border-bottom: 1px solid var(--linha); }
-  .embed .linguas summary, .embed .letra button { border-color: var(--linha); background: var(--cartao); color: var(--tinta); }
-  .embed .linguas summary:hover, .embed .letra button:hover { background: var(--trilho); }
+  .embed .linguas summary, .embed .letra button, .embed .redes-link { border-color: var(--linha); background: var(--cartao); color: var(--tinta); }
+  .embed .linguas summary:hover, .embed .letra button:hover, .embed .redes-link:hover { background: var(--trilho); }
   .embed .sugestao { background: var(--cartao); border-bottom: 1px solid var(--linha); }
   .embed .destaque { border: 1px solid var(--linha); }
   .embed .botao:hover { background: #4a7d98; }
@@ -687,6 +696,9 @@
     .letra button { min-width: 2.35rem; min-height: 2.35rem; padding: 0 .3rem; font-size: .9rem; border-radius: 8px; }
     .letra button[data-letra="1"] { font-size: 1.02rem; }
     .embed .topo { padding-top: .4rem; padding-bottom: .4rem; }
+    .redes { padding-top: .3rem; gap: .3rem; }
+    .redes-link { min-width: 2.1rem; min-height: 2.1rem; border-radius: 7px; }
+    .redes-link svg { width: 1.05rem; height: 1.05rem; }
   }
 
   @media (forced-colors: active) {
@@ -736,6 +748,17 @@
         <button type="button" data-letra="1" aria-label="Aumentar el texto">A+</button>
       </div>
     </div>
+  </div>
+  <div class="largura redes" role="group" aria-label="Enlaces">
+    <a class="redes-link" href="https://www.cm-pvarzim.pt/" target="_blank" rel="noopener" aria-label="Sitio web del Ayuntamiento de Póvoa de Varzim">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
+    </a>
+    <a class="redes-link" href="https://www.instagram.com/cmpvarzim?cnvx=MTh2enNldXg5NHk1YQ==" target="_blank" rel="noopener" aria-label="Instagram del Ayuntamiento de Póvoa de Varzim">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a class="redes-link" href="https://api.whatsapp.com/send?text=https%3A%2F%2Fsig.cm-pvarzim.pt%2Fportal%2Fapps%2Fexperiencebuilder%2Fexperience%2F%3Fid%3D299efc3848a44bc89bfe0a31d4bcaf93" target="_blank" rel="noopener" aria-label="Compartir la aplicación">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.6l7.3-4.3M8.3 13.4l7.3 4.3"/></svg>
+    </a>
   </div>
   <svg class="onda" viewBox="0 0 1200 22" preserveAspectRatio="none" aria-hidden="true" focusable="false">
     <path d="M0 14 C 150 2, 300 2, 450 12 S 750 22, 900 11 S 1100 4, 1200 10 L 1200 22 L 0 22 Z"/>
