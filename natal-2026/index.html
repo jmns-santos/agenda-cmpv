@@ -110,7 +110,7 @@
   .curso .c-tit{display:block;font-family:var(--script);font-weight:700;font-size:20px;line-height:1.15;}
   .curso .c-tit i{font-family:var(--texto);font-weight:400;}
   .curso .c-det{display:block;font-size:15px;line-height:1.25;}
-  #faixa.ativa .seguir{padding-top:8px;border-top:1px solid rgba(143,22,34,.35);}
+  #faixa.ativa .seguir,#faixa.ativa .seguir-fim{padding-top:8px;border-top:1px solid rgba(143,22,34,.35);}
 
   /* Barra de progresso (início → fim), usada na faixa "A decorrer" e no estado de um espaço */
   .prog{display:block;margin-top:6px;}
@@ -756,11 +756,16 @@
     ev.preventDefault(); mostrar(VISTAS[i]); document.getElementById("tab-"+VISTAS[i]).focus();
   });
 
-  /* ---------- Faixa no topo do programa: "Em curso" e "A seguir", em tempo real ---------- */
+  /* ---------- Faixa no topo do programa: "A decorrer" e "A seguir", em tempo real ----------
+     Atividade = acontecimento com hora marcada de início (espetáculo, desfile, festa, sessão
+     de circo): quem chega depois dessa hora perde parte dele. Entra em "A decorrer" e em "A seguir".
+     Espaço com horário = lugar aberto durante um período (Mercados de Natal, Casa do Pai Natal):
+     visita-se a qualquer hora dentro do horário e abre todos os dias, por isso não é "a seguir".
+     Entra só em "A decorrer", com a barra de progresso até ao fecho. */
   // O cartaz só indica a hora de início dos espetáculos. Depois de começar, cada um
-  // aparece em "Em curso" durante este número de minutos.
+  // aparece em "A decorrer" durante este número de minutos.
   var JANELA_EM_CURSO = 60;
-  var COM_HORARIO = [ ["mercados","Mercados de Natal","abrem"], ["casa","Casa do Pai Natal","abre"] ];
+  var ESPACOS_COM_HORARIO = [ ["mercados","Mercados de Natal"], ["casa","Casa do Pai Natal"] ];
 
   function itensDoDia(dk){
     var it = EVENTOS.filter(function(e){ return e.d===dk; }).map(function(e){ return { m:e.m, tit:e.tit, loc:e.loc, alvo:e.id }; });
@@ -771,16 +776,11 @@
   function proximoItem(now){
     var dk = now.dk < P0 ? P0 : now.dk;
     for(var k=0; k<50 && dk<=P1; k++, dk=somaDias(dk,1)){
-      var cand = [];
-      COM_HORARIO.forEach(function(c){
-        var d = diaEspaco(espaco(c[0]), dk);
-        if(d.tipo==="aberto") cand.push({ m:d.h[0], tit:c[1], verbo:c[2], alvo:c[0], abre:true });
-      });
-      itensDoDia(dk).forEach(function(i){ cand.push(i); });
-      cand = cand.filter(function(c){ return dk>now.dk || c.m>now.m; }).sort(function(a,b){ return a.m-b.m; });
+      // Só atividades (ver acima): os espaços com horário não entram em "A seguir".
+      var cand = itensDoDia(dk).filter(function(c){ return dk>now.dk || c.m>now.m; });
       if(cand.length){
-        var primeiro = cand[0], mesmos = cand.filter(function(c){ return c.m===primeiro.m && c.abre===primeiro.abre; });
-        return { dk:dk, m:primeiro.m, itens: primeiro.abre ? mesmos : [primeiro] };
+        var primeiro = cand[0];
+        return { dk:dk, m:primeiro.m, itens: cand.filter(function(c){ return c.m===primeiro.m; }) };
       }
     }
     return null;
@@ -789,8 +789,8 @@
     var dd = difDias(now.dk, dk);
     if(dd===0){ var f = m-now.m; return "hoje às "+fmtH(m)+" ("+falta(f)+")"; }
     if(dd===1) return "amanhã às "+fmtH(m);
-    if(dd>1 && dd<7) return cap(DIAS[dow(dk)])+" às "+fmtH(m);
-    return fmtDia(dk,true)+", às "+fmtH(m);
+    if(dd>1 && dd<7) return DIAS[dow(dk)]+" às "+fmtH(m);
+    return DIAS[dow(dk)]+", "+fmtDia(dk,false)+", às "+fmtH(m);
   }
   function desenharFaixa(){
     var now = NOW, h = "", ativa = false;
@@ -801,13 +801,14 @@
     } else if(now.dk > P1){
       h += '<p class="contagem">Terminou a 9 de janeiro.</p>';
     } else {
+      // Primeiro as atividades (têm hora e acabam), depois os espaços abertos.
       var curso = [];
-      COM_HORARIO.forEach(function(c){
-        var d = diaEspaco(espaco(c[0]), now.dk);
-        if(d.tipo==="aberto" && now.m>=d.h[0] && now.m<d.h[1]) curso.push({ tit:c[1], det:"até às "+fmtH(d.h[1]), alvo:c[0], ini:d.h[0], fim:d.h[1] });
-      });
       itensDoDia(now.dk).forEach(function(i){
         if(now.m>=i.m && now.m<i.m+JANELA_EM_CURSO) curso.push({ tit:i.tit, det:"começou às "+fmtH(i.m)+", "+i.loc, alvo:i.alvo });
+      });
+      ESPACOS_COM_HORARIO.forEach(function(c){
+        var d = diaEspaco(espaco(c[0]), now.dk);
+        if(d.tipo==="aberto" && now.m>=d.h[0] && now.m<d.h[1]) curso.push({ tit:c[1], det:"aberto até às "+fmtH(d.h[1]), alvo:c[0], ini:d.h[0], fim:d.h[1] });
       });
       if(curso.length){
         ativa = true;
@@ -822,10 +823,10 @@
       var px = proximoItem(now);
       if(px){
         var nomes = px.itens.map(function(i){ return i.tit; });
-        var oque = px.itens[0].abre
-          ? (nomes.length>1 ? nomes.join(" e ")+" abrem" : nomes[0]+" "+px.itens[0].verbo)+" "+quandoTxt(px.dk, px.m, now)
-          : nomes[0]+", "+quandoTxt(px.dk, px.m, now);
+        var oque = nomes.join(" e ")+", "+quandoTxt(px.dk, px.m, now);
         h += '<p class="seguir" data-ir="'+px.itens[0].alvo+'"><span class="rot">A seguir:</span> '+oque+'.</p>';
+      } else {
+        h += '<p class="seguir-fim">Já não há mais atividades no programa. Os Mercados de Natal e a Casa do Pai Natal continuam até 9 de janeiro.</p>';
       }
     }
     var box = document.getElementById("faixa");
