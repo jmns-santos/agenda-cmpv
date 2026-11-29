@@ -202,6 +202,8 @@
   .item .sessoes{list-style:none;margin:3px 0 0;padding:0;font-size:15.5px;line-height:1.35;}
   .item .sessoes li{position:relative;padding-left:15px;}
   .item .sessoes li::before{content:"";position:absolute;left:3px;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--dourado);}
+  /* Atividades gratuitas (todas as do programa, exceto o circo) */
+  .gratis{display:inline-block;vertical-align:.15em;margin-left:4px;font-family:var(--texto);font-style:normal;font-weight:700;font-size:12.5px;line-height:1;padding:3px 8px;border-radius:999px;background:var(--dourado);color:var(--vermelho-fundo);white-space:nowrap;}
   /* "Também na cidade": atividades de Natal da agenda municipal, fora do cartaz */
   .tambem{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(238,214,126,.4);}
   .tambem-tit{font-family:var(--texto);font-size:15px;font-weight:700;color:#fff;margin:0 0 8px;}
@@ -297,11 +299,11 @@
           <p class="local-nome">Praça do Almada</p>
           <div class="item" id="p-abertura" data-id="abertura">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Espetáculo de abertura</h3>
+            <h3 class="titulo">Espetáculo de abertura <span class="gratis">Gratuito</span></h3>
             <p class="desc">Fogo de artifício; abertura oficial das iluminações decorativas e da grande Árvore de Natal; atuações artísticas e musicais pela Academia Gimnoarte, Coro Go Gospel e Coro Feliz Natal, com mais de 200 vozes</p>
           </div>
           <div class="item" id="p-aldeia" data-id="aldeia">
-            <h3 class="titulo">Aldeia Encantada de Natal</h3>
+            <h3 class="titulo">Aldeia Encantada de Natal <span class="gratis">Gratuito</span></h3>
             <p class="desc">Decoração temática, stands de artesanato, food-trucks, mini roda e um comboio de trilho. Tenda de espetáculos com animação diária (Pai Natal e Duendes).</p>
           </div>
         </div>
@@ -309,7 +311,7 @@
         <div class="local-grupo">
           <p class="local-nome">Largo David Alves</p>
           <div class="item" id="p-carrossel" data-id="carrossel">
-            <h3 class="titulo">Carrossel</h3>
+            <h3 class="titulo">Carrossel <span class="gratis">Gratuito</span></h3>
             <p class="desc">Clássico carrossel e uma peça especial iluminada</p>
           </div>
         </div>
@@ -317,7 +319,7 @@
         <div class="local-grupo">
           <p class="local-nome">Avenida Mouzinho de Albuquerque</p>
           <div class="item" id="p-casa" data-id="casa">
-            <h3 class="titulo">Casa de Natal <span class="resto">- Palacete Villa Georgette</span></h3>
+            <h3 class="titulo">Casa de Natal <span class="resto">- Palacete Villa Georgette</span> <span class="gratis">Gratuito</span></h3>
             <p class="desc">A casa do Pai Natal, para miúdos e graúdos</p>
           </div>
         </div>
@@ -325,7 +327,7 @@
         <div class="local-grupo">
           <p class="local-nome">Auditório da Lota</p>
           <div class="item" id="p-gelo" data-id="gelo">
-            <h3 class="titulo">Magia no Gelo</h3>
+            <h3 class="titulo">Magia no Gelo <span class="gratis">Gratuito</span></h3>
             <p class="desc">Pista de gelo e Rampa de gelo</p>
           </div>
         </div>
@@ -333,7 +335,7 @@
         <div class="local-grupo">
           <p class="local-nome">Junto à Fortaleza de Nossa Senhora da Conceição</p>
           <div class="item" id="p-roda" data-id="roda">
-            <h3 class="titulo">Roda Gigante</h3>
+            <h3 class="titulo">Roda Gigante <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
 
@@ -375,7 +377,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1205" data-id="e1205">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Teatro Musical <span class="resto">Príncipe Procura-se!</span></h3>
+            <h3 class="titulo">Teatro Musical <span class="resto">Príncipe Procura-se!</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
         <div class="tambem">
@@ -406,7 +408,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1206" data-id="e1206">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Medley <span class="resto">Bluey e Bingo: aventura de Natal</span></h3>
+            <h3 class="titulo">Medley <span class="resto">Bluey e Bingo: aventura de Natal</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
       </article>
@@ -432,7 +434,7 @@
           <p class="local-nome"><span class="txt">Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></p>
           <div class="item" id="p-drones" data-id="drones">
             <p class="hora">18h30</p>
-            <h3 class="titulo">Espetáculo de drones</h3>
+            <h3 class="titulo">Espetáculo de drones <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
         <div class="tambem">
@@ -475,14 +477,14 @@
           <p class="local-nome"><span class="txt">Concentração e saída do Alto Martim Vaz <span class="resto">(frente ao Clube Desportivo da Póvoa)</span></span></p>
           <div class="item" id="p-desfile" data-id="desfile">
             <p class="hora">15h30</p>
-            <h3 class="titulo">Desfile de Pais Natal</h3>
+            <h3 class="titulo">Desfile de Pais Natal <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
         <div class="local-grupo">
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1213" data-id="e1213">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Teatro Musical <span class="resto">A Grande Festa do Pai Natal</span></h3>
+            <h3 class="titulo">Teatro Musical <span class="resto">A Grande Festa do Pai Natal</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
       </article>
@@ -536,7 +538,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1219" data-id="e1219">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Teatro Musical <span class="resto">Rodolfo e o Ritmo de Natal</span></h3>
+            <h3 class="titulo">Teatro Musical <span class="resto">Rodolfo e o Ritmo de Natal</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
         <div class="tambem">
@@ -559,7 +561,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1220" data-id="e1220">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Medley <span class="resto">Christmas Dance Party</span></h3>
+            <h3 class="titulo">Medley <span class="resto">Christmas Dance Party</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
         <div class="tambem">
@@ -600,7 +602,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1226" data-id="e1226">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Medley <span class="resto">Patrulha Pata: Missão de Natal</span></h3>
+            <h3 class="titulo">Medley <span class="resto">Patrulha Pata: Missão de Natal</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
       </article>
@@ -611,7 +613,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e1227" data-id="e1227">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Teatro Musical <span class="resto">Embrulhados</span></h3>
+            <h3 class="titulo">Teatro Musical <span class="resto">Embrulhados</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
       </article>
@@ -656,7 +658,7 @@
           <p class="local-nome"><span class="txt">Praça do Almada <span class="resto">— Aldeia Encantada de Natal</span></span></p>
           <div class="item" id="p-e0102" data-id="e0102">
             <p class="hora">17h30</p>
-            <h3 class="titulo">Medley <span class="resto">A Magia de Natal</span></h3>
+            <h3 class="titulo">Medley <span class="resto">A Magia de Natal</span> <span class="gratis">Gratuito</span></h3>
           </div>
         </div>
       </article>
