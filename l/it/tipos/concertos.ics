@@ -88,6 +88,25 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/deixem-o-pimba-em-paz-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Concerto de Natal dos Centros Ocupacionais
+DTSTART:20261211T143000Z
+DTEND:20261211T170000Z
+DTSTAMP:20261130T123929Z
+UID:Y29uY2VydG8tZGUtbmF0YWwtZG9zLWNlbnRyb3Mtb2N1cGFjaW9uYWlzLTN8MjAyNi0xMS
+ 0zMCAxMDo0MzoyNw==@agenda.cm-pvarzim.pt
+CATEGORIES:Cultura,Concerti
+DESCRIPTION:No dia 11 de dezembro\, os utentes dos Centros Ocupacionais re
+ únem-se na Igreja São José de Ribamar para um grande Concerto de Natal 
+ dos Centros Ocupacionais.\n\nTitolo e descrizione dell'evento in portoghes
+ e\, come pubblicati dal comune.\n\nMaggiori informazioni: https://www.cm-p
+ varzim.pt/eventos/concerto-de-natal-dos-centros-ocupacionais-3/
+LAST-MODIFIED:20261130T123929Z
+LOCATION:Igreja São José de Ribamar
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
+ ionais-3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Um concerto à Luz da História”
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z

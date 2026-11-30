@@ -660,6 +660,25 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/corta-mato-escolar/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Concerto de Natal dos Centros Ocupacionais
+DTSTART:20261211T143000Z
+DTEND:20261211T170000Z
+DTSTAMP:20261130T123929Z
+UID:Y29uY2VydG8tZGUtbmF0YWwtZG9zLWNlbnRyb3Mtb2N1cGFjaW9uYWlzLTN8MjAyNi0xMS
+ 0zMCAxMDo0MzoyNw==@agenda.cm-pvarzim.pt
+CATEGORIES:文化,音乐会
+DESCRIPTION:No dia 11 de dezembro\, os utentes dos Centros Ocupacionais re
+ únem-se na Igreja São José de Ribamar para um grande Concerto de Natal 
+ dos Centros Ocupacionais.\n\n活动标题和说明为葡萄牙语，与市
+ 政府发布的内容一致。\n\n更多信息: https://www.cm-pvarzim.pt/
+ eventos/concerto-de-natal-dos-centros-ocupacionais-3/
+LAST-MODIFIED:20261130T123929Z
+LOCATION:Igreja São José de Ribamar
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
+ ionais-3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Oficina de Cozinha Botânica: "Preparar o Natal"
 DTSTART:20261212T100000Z
 DTEND:20261212T120000Z
@@ -1088,6 +1107,24 @@ LAST-MODIFIED:20261125T102337Z
 LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/cinema-coyote-vs-acme/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fim d'Ano Póvoa de Varzim
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261130T112634Z
+UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
+ -pvarzim.pt
+CATEGORIES:文化,节庆、集市与市场
+DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
+ itantes a despedirem-se de 2026 e acolherem 2027\, com a tradicional festa
+  de Fim d’Ano\, no Póvoa Arena\, a partir das 22h00.\n\n活动标题和
+ 说明为葡萄牙语，与市政府发布的内容一致。\n\n更多信
+ 息: https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
+LAST-MODIFIED:20261130T112634Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Futebol - Vianense x Varzim

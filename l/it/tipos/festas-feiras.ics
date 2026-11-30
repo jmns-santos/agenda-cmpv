@@ -130,6 +130,24 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festa-da-rabanada/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Fim d'Ano Póvoa de Varzim
+DTSTART:20261231T220000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261130T112634Z
+UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
+ -pvarzim.pt
+CATEGORIES:Cultura,Feste\, fiere e mercati
+DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
+ itantes a despedirem-se de 2026 e acolherem 2027\, com a tradicional festa
+  de Fim d’Ano\, no Póvoa Arena\, a partir das 22h00.\n\nTitolo e descri
+ zione dell'evento in portoghese\, come pubblicati dal comune.\n\nMaggiori 
+ informazioni: https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
+LAST-MODIFIED:20261130T112634Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Festa m80
 DTSTART:20270403T210000Z
 DTEND:20270403T223000Z
