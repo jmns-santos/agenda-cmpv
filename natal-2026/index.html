@@ -102,7 +102,14 @@
   #faixa.ativa .faixa{background:var(--dourado);border-color:var(--dourado);color:var(--vermelho-fundo);padding:14px 16px;}
   #faixa.ativa .rot{color:var(--vermelho-fundo);font-weight:700;}
   .faixa-tit{display:flex;align-items:center;gap:9px;font-family:var(--script);font-weight:700;font-size:27px !important;line-height:1.1 !important;}
-  .faixa-tit .pulso{width:11px;height:11px;border-radius:50%;background:var(--vermelho-fundo);animation:pulso 1.6s ease-in-out infinite;}
+  /* Indicador "em tempo real": bola com onda a expandir e a desvanecer (dourado no vermelho, vermelho no dourado) */
+  .aovivo{position:relative;flex:0 0 auto;display:inline-block;width:11px;height:11px;margin:0 9px 0 3px;border-radius:50%;
+    background:currentColor;color:var(--dourado);vertical-align:-1px;animation:nucleo 1.8s ease-in-out infinite;}
+  .aovivo::after{content:"";position:absolute;inset:0;border-radius:50%;background:currentColor;animation:onda 1.8s cubic-bezier(.2,.65,.35,1) infinite;}
+  #faixa.ativa .aovivo{color:var(--vermelho-fundo);}
+  .faixa-tit .aovivo{width:12px;height:12px;margin:0 3px 0 3px;}
+  @keyframes onda{0%{transform:scale(1);opacity:.6;}80%,100%{transform:scale(2.7);opacity:0;}}
+  @keyframes nucleo{0%,100%{transform:scale(1);}40%{transform:scale(.86);}}
   .faixa-tit .hora{margin-left:auto;font-family:var(--texto);font-weight:700;font-size:16px;}
   .curso{list-style:none;margin:8px 0 10px;padding:0;}
   .curso li{padding:7px 0;border-top:1px solid rgba(143,22,34,.25);cursor:pointer;}
@@ -232,7 +239,7 @@
   .rodape{display:block;width:100%;height:auto;position:relative;z-index:1;margin-top:12px;
     -webkit-mask-image:linear-gradient(to top,#000 78%,transparent 100%);mask-image:linear-gradient(to top,#000 78%,transparent 100%);}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
-  @media (prefers-reduced-motion:reduce){.luz.aberto,.faixa-tit .pulso{animation:none;}.vista.entrar{animation:none;}.destaque{animation:none;}html{scroll-behavior:auto;}}
+  @media (prefers-reduced-motion:reduce){.luz.aberto,.aovivo{animation:none;}.aovivo::after{display:none;}.vista.entrar{animation:none;}.destaque{animation:none;}html{scroll-behavior:auto;}}
 
   /* ---------- Responsivo: tablet / desktop / embed ---------- */
   @media (min-width:640px){
@@ -1037,7 +1044,7 @@
       });
       if(curso.length){
         ativa = true;
-        h += '<p class="faixa-tit"><span class="pulso"></span>A decorrer<span class="hora">'+fmtH(now.m)+'</span></p><ul class="curso">'
+        h += '<p class="faixa-tit"><span class="aovivo" aria-hidden="true"></span>A decorrer<span class="hora">'+fmtH(now.m)+'</span></p><ul class="curso">'
           +  curso.map(function(c){
                return '<li data-ir="'+c.alvo+'"><span class="c-tit">'+c.tit+'</span><span class="c-det">'+esc(c.det)+'</span>'
                     + (c.ini!=null ? barraProgresso(now.m, c.ini, c.fim) : '')
@@ -1049,9 +1056,9 @@
       if(px){
         var nomes = px.itens.map(function(i){ return i.tit; });
         var oque = nomes.join(" e ")+", "+quandoTxt(px.dk, px.m, now);
-        h += '<p class="seguir" data-ir="'+px.itens[0].alvo+'"><span class="rot">A seguir:</span> '+oque+'.</p>';
+        h += '<p class="seguir" data-ir="'+px.itens[0].alvo+'">'+(ativa ? '' : '<span class="aovivo" aria-hidden="true"></span>')+'<span class="rot">A seguir:</span> '+oque+'.</p>';
       } else {
-        h += '<p class="seguir-fim">Já não há mais atividades no programa. Os Mercados de Natal e a Casa de Natal continuam até 9 de janeiro.</p>';
+        h += '<p class="seguir-fim">'+(ativa ? '' : '<span class="aovivo" aria-hidden="true"></span>')+'Já não há mais atividades no programa. Os Mercados de Natal e a Casa de Natal continuam até 9 de janeiro.</p>';
       }
     }
     var box = document.getElementById("faixa");
