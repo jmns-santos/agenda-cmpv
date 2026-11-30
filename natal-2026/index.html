@@ -219,24 +219,12 @@
   .passado-p .hora::after{content:"Terminado";font-family:var(--texto);font-weight:400;font-size:13px;padding:1px 7px;border-radius:9px;border:1px solid rgba(248,230,231,.55);margin-left:2px;color:#f8e6e7;}
   .passado-p .titulo,.passado-p .desc{color:#f8e6e7;}
   .passado-p .cal-add{display:none;}
-  /* Transmissão gravada: botão no evento e janela com o vídeo (16:9, cabe no ecrã em telemóvel e computador) */
+  /* Transmissão gravada: ligação para o vídeo no Facebook (o vídeo não permite incorporação) */
   .ver-video{display:inline-flex;align-items:center;gap:7px;margin:7px 0 0;padding:6px 13px 6px 9px;min-height:34px;border-radius:17px;
     border:1.5px solid rgba(238,214,126,.6);background:rgba(255,255,255,.07);color:var(--dourado-claro);
-    font-family:var(--texto);font-size:14.5px;font-weight:700;line-height:1;cursor:pointer;}
+    font-family:var(--texto);font-size:14.5px;font-weight:700;line-height:1;text-decoration:none;}
   .ver-video:hover,.ver-video:focus-visible{background:rgba(255,255,255,.15);border-color:var(--dourado);color:#fff;}
   .ver-video svg{width:17px;height:17px;flex:0 0 auto;}
-  .video-dlg{width:calc(100vw - 16px);width:min(960px,calc(100vw - 16px),calc((100vh - 120px) * 1.7778));
-    width:min(960px,calc(100vw - 16px),calc((100dvh - 120px) * 1.7778));max-width:none;max-height:none;
-    padding:0;border:1.5px solid rgba(238,214,126,.45);border-radius:14px;background:var(--vinho);color:#fff;overflow:hidden;}
-  .video-dlg::backdrop{background:rgba(25,2,6,.85);}
-  .video-cab{display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;}
-  .video-cab h2{flex:1;margin:0;font-family:var(--script);font-weight:700;color:var(--dourado);font-size:22px;line-height:1.1;}
-  .video-fechar{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(238,214,126,.5);background:transparent;
-    color:var(--dourado-claro);font-size:26px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;}
-  .video-fechar:hover,.video-fechar:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
-  .video-caixa{position:relative;aspect-ratio:16/9;background:#000;}
-  .video-caixa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
-  .video-fb{display:block;padding:9px 16px 11px;color:var(--dourado-claro);font-size:14px;text-align:right;}
   .destaque{animation:destaque 1.6s ease-out 1;}
   @keyframes destaque{0%{background:rgba(238,214,126,.35);}100%{background:transparent;}}
   .encerramento{font-size:17.5px;line-height:1.3;color:var(--dourado-claro);text-align:justify;margin:6px 0 0;}
@@ -321,7 +309,7 @@
             <p class="hora">17h30 <a class="cal-add" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Espet%C3%A1culo%20de%20abertura&amp;dates=20261129T173000%2F20261129T183000&amp;location=Pra%C3%A7a%20do%20Almada%2C%20P%C3%B3voa%20de%20Varzim&amp;ctz=Europe%2FLisbon" target="_blank" rel="noopener" aria-label="Adicionar Espetáculo de abertura ao Google Calendar">+</a></p>
             <h3 class="titulo">Espetáculo de abertura</h3>
             <p class="desc">Fogo de artifício; abertura oficial das iluminações decorativas e da grande Árvore de Natal; atuações artísticas e musicais pela Academia Gimnoarte, Coro Go Gospel e Coro Feliz Natal, com mais de 200 vozes</p>
-            <button type="button" class="ver-video" data-video="https://www.facebook.com/cmpovoadevarzim/videos/2361293771299480/" data-titulo="Espetáculo de abertura" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.2v7.6l6-3.8z" fill="currentColor"/></svg>Ver Transmissão</button>
+            <a class="ver-video" href="https://www.facebook.com/cmpovoadevarzim/videos/2361293771299480/" target="_blank" rel="noopener" aria-label="Ver transmissão do Espetáculo de abertura no Facebook (abre noutra janela)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.2v7.6l6-3.8z" fill="currentColor"/></svg>Ver Transmissão</a>
           </div>
           <div class="item" id="p-aldeia" data-id="aldeia">
             <h3 class="titulo">Aldeia Encantada de Natal</h3>
@@ -690,16 +678,6 @@
 
   <img class="rodape" src="img/rodape.webp" width="1400" height="348" alt="">
 </div>
-
-<!-- Janela da transmissão: o vídeo só é carregado ao abrir e descarregado ao fechar (para de tocar) -->
-<dialog id="dlg-video" class="video-dlg" aria-labelledby="dlg-video-tit">
-  <div class="video-cab">
-    <h2 id="dlg-video-tit">Transmissão</h2>
-    <button type="button" class="video-fechar" aria-label="Fechar">&times;</button>
-  </div>
-  <div class="video-caixa"></div>
-  <a class="video-fb" href="#" target="_blank" rel="noopener">Abrir no Facebook</a>
-</dialog>
 
 <script>
 (function(){
@@ -1105,42 +1083,6 @@
       html += '<img src="img/floco.png" alt="" style="left:'+fx.toFixed(0)+'px;top:'+fy.toFixed(0)+'px;width:'+fw.toFixed(0)+'px;transform:rotate('+(r()*60-30).toFixed(0)+'deg)">';
     }
     dec.innerHTML = html;
-  }
-
-  /* ---------- Transmissões (vídeo do Facebook numa janela) ---------- */
-  // O leitor do Facebook usa a largura pedida no endereço: calcula-se ao abrir, à medida da janela.
-  // Sem suporte a <dialog>, abre o vídeo no Facebook.
-  var dlg = document.getElementById("dlg-video"), dlgOrigem = null;
-  function abrirVideo(btn){
-    var url = btn.getAttribute("data-video");
-    if(!dlg || typeof dlg.showModal !== "function"){ window.open(url, "_blank", "noopener"); return; }
-    dlgOrigem = btn;
-    document.getElementById("dlg-video-tit").textContent = btn.getAttribute("data-titulo") || "Transmissão";
-    dlg.querySelector(".video-fb").href = url;
-    dlg.showModal();
-    // Incorporada noutra página (iframe com a altura do conteúdo): centrar a janela no botão, que é o que está à vista
-    if(emIframe){
-      var rb = btn.getBoundingClientRect();
-      dlg.style.margin = "0 auto";
-      dlg.style.top = Math.max(8, Math.round(rb.top + rb.height / 2 - dlg.offsetHeight / 2)) + "px";
-    }
-    var caixa = dlg.querySelector(".video-caixa");
-    var w = Math.round(caixa.clientWidth) || 560, h = Math.round(w * 9 / 16);
-    caixa.innerHTML = '<iframe title="Vídeo: ' + (btn.getAttribute("data-titulo") || "transmissão").replace(/"/g, "&quot;") + '"'
-      + ' src="https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(url) + '&show_text=false&width=' + w + '&height=' + h + '&t=0"'
-      + ' allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
-  }
-  if(dlg){
-    document.addEventListener("click", function(ev){
-      var b = ev.target.closest && ev.target.closest(".ver-video");
-      if(b){ ev.preventDefault(); abrirVideo(b); }
-    });
-    dlg.querySelector(".video-fechar").addEventListener("click", function(){ dlg.close(); });
-    dlg.addEventListener("click", function(ev){ if(ev.target === dlg) dlg.close(); }); // clique fora do vídeo
-    dlg.addEventListener("close", function(){
-      dlg.querySelector(".video-caixa").innerHTML = "";
-      if(dlgOrigem){ dlgOrigem.focus(); dlgOrigem = null; }
-    });
   }
 
   /* ---------- Incorporação (iframe): altura automática ---------- */
