@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<script>
+  // "Também na cidade": por omissão só o programa do cartaz; a escolha fica guardada neste navegador
+  (function(){ var on = false; try{ on = localStorage.getItem("natal26-tambem")==="1"; }catch(e){}
+    if(!on) document.documentElement.classList.add("sem-tambem"); })();
+</script>
 <title>Cidade Natal '26 — Póvoa de Varzim</title>
 <meta name="description" content="Programa do Cidade Natal '26 na Póvoa de Varzim, de 29 de novembro a 9 de janeiro, dia a dia, com os horários de funcionamento por local.">
 <meta name="theme-color" content="#c5262e">
@@ -214,6 +219,20 @@
   /* Nota curta por baixo da atividade ("Gratuito" nas atrações; bilhetes no circo) */
   .gratis{margin:3px 0 0;font-size:13.5px;line-height:1.2;color:#f8e6e7;opacity:1;}
   /* "Também na cidade": atividades de Natal da agenda municipal, fora do cartaz */
+  /* Interruptor "Também na cidade": junta ao programa do cartaz os outros eventos de Natal da agenda municipal,
+     no mesmo dia e pela mesma ordem. Desligado, esses eventos (e os dias só com eles) ficam escondidos. */
+  .filtro-tambem{display:flex;align-items:center;gap:12px;width:100%;margin:-8px 0 24px;padding:10px 14px;border-radius:14px;
+    border:1.5px dashed rgba(238,214,126,.6);background:rgba(80,4,12,.2);color:#fff;font-family:var(--texto);text-align:left;cursor:pointer;}
+  .filtro-tambem:hover{background:rgba(80,4,12,.32);border-color:var(--dourado);}
+  .interruptor{position:relative;flex:0 0 auto;width:42px;height:24px;border-radius:12px;background:rgba(80,4,12,.35);border:1.5px solid rgba(238,214,126,.75);}
+  .interruptor::after{content:"";position:absolute;top:2.5px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--dourado-claro);}
+  .filtro-tambem[aria-checked="true"] .interruptor{background:var(--dourado);border-color:var(--dourado);}
+  .filtro-tambem[aria-checked="true"] .interruptor::after{transform:translateX(17px);background:var(--vermelho-fundo);}
+  @media (prefers-reduced-motion:no-preference){.interruptor,.interruptor::after{transition:background .2s,transform .2s;}}
+  .ft-txt{display:flex;flex-direction:column;gap:2px;}
+  .ft-tit{font-weight:700;font-size:16px;line-height:1.15;}
+  .ft-sub{font-size:13.5px;line-height:1.2;color:#f8e6e7;}
+  html.sem-tambem #v-programa .tambem,html.sem-tambem #v-programa .dia.so-tambem{display:none;}
   .tambem{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(238,214,126,.4);}
   .tambem-tit{font-family:var(--texto);font-size:15px;font-weight:700;color:#fff;margin:0 0 8px;}
   .tambem .item .titulo{font-size:18px;}
@@ -228,9 +247,9 @@
   .passado-p .cal-add{display:none;}
   /* Transmissão gravada: ligação para o vídeo no Facebook (o vídeo não permite incorporação) */
   .ver-video{display:inline-flex;align-items:center;gap:7px;margin:7px 0 0;padding:6px 13px 6px 9px;min-height:34px;border-radius:17px;
-    border:1.5px solid rgba(238,214,126,.6);background:rgba(255,255,255,.07);color:var(--dourado-claro);
+    border:1.5px solid rgba(238,214,126,.6);background:rgba(80,4,12,.22);color:var(--dourado-claro);
     font-family:var(--texto);font-size:14.5px;font-weight:700;line-height:1;text-decoration:none;}
-  .ver-video:hover,.ver-video:focus-visible{background:rgba(255,255,255,.15);border-color:var(--dourado);color:#fff;}
+  .ver-video:hover,.ver-video:focus-visible{background:rgba(80,4,12,.36);border-color:var(--dourado);color:#fff;}
   .ver-video svg{width:17px;height:17px;flex:0 0 auto;}
   .destaque{animation:destaque 1.6s ease-out 1;}
   @keyframes destaque{0%{background:rgba(238,214,126,.35);}100%{background:transparent;}}
@@ -264,6 +283,7 @@
     .sec-titulo{font-size:34px;}
     #v-programa{column-count:2;column-gap:44px;}
     #v-programa #faixa{column-span:all;-webkit-column-span:all;margin-bottom:10px;}
+    #v-programa .filtro-tambem{column-span:all;-webkit-column-span:all;max-width:720px;margin-left:auto;margin-right:auto;margin-top:-18px;}
     #v-programa .dia{break-inside:avoid;-webkit-column-break-inside:avoid;}
   }
   @media (min-width:1180px){
@@ -306,6 +326,10 @@
     <section id="v-programa" class="vista" role="tabpanel" aria-labelledby="tab-programa">
       <h2 class="sr" id="t-programa">Programa</h2>
       <div id="faixa"></div>
+      <button type="button" class="filtro-tambem" id="ver-tambem" role="switch" aria-checked="false">
+        <span class="interruptor" aria-hidden="true"></span>
+        <span class="ft-txt"><span class="ft-tit">Também na cidade</span><span class="ft-sub" id="ft-sub">Outros eventos de Natal da agenda municipal</span></span>
+      </button>
 
       <article class="dia">
         <p class="data-dia">29 novembro - Domingo</p>
@@ -931,6 +955,7 @@
 
   function irPara(id){
     var el = document.getElementById("p-"+id) || document.getElementById("p-"+id.split("-")[0]); if(!el) return;
+    if(el.closest(".tambem") && btnTambem && btnTambem.getAttribute("aria-checked")!=="true") verTambem(true, false);
     mostrar("programa", { semScroll:true, semAnimacao:true });
     medirNav();
     // Se for o primeiro item do dia, mostra também a data; se for o primeiro do local, mostra o local
@@ -956,7 +981,27 @@
     Array.prototype.forEach.call(document.querySelectorAll('#v-programa [data-d]'), function(el){
       el.classList.toggle("passado-p", el.getAttribute("data-d") < now.dk);
     });
+    contarTambem();
   }
+
+  /* ---------- "Também na cidade" (interruptor) ---------- */
+  var btnTambem = document.getElementById("ver-tambem");
+  // Dias que só têm eventos de "Também na cidade": desaparecem por inteiro quando estes estão escondidos
+  Array.prototype.forEach.call(document.querySelectorAll("#v-programa .dia"), function(d){
+    var doCartaz = Array.prototype.some.call(d.querySelectorAll(".item"), function(i){ return !i.closest(".tambem"); });
+    if(!doCartaz) d.classList.add("so-tambem");
+  });
+  function verTambem(on, guardar){
+    document.documentElement.classList.toggle("sem-tambem", !on);
+    btnTambem.setAttribute("aria-checked", on ? "true" : "false");
+    if(guardar){ try{ localStorage.setItem("natal26-tambem", on ? "1" : "0"); }catch(e){} }
+  }
+  function contarTambem(){
+    var n = Array.prototype.filter.call(document.querySelectorAll("#v-programa .tambem .item"), function(i){ return !i.classList.contains("passado-p"); }).length;
+    document.getElementById("ft-sub").textContent = n ? n+(n===1 ? " evento" : " eventos")+" de Natal da agenda municipal" : "Outros eventos de Natal da agenda municipal";
+  }
+  verTambem(!document.documentElement.classList.contains("sem-tambem"), false);
+  btnTambem.addEventListener("click", function(){ verTambem(btnTambem.getAttribute("aria-checked")!=="true", true); });
 
   /* ---------- Vistas (Programa / Horários de Funcionamento) ---------- */
   var VISTAS = ["programa","horario"], vista = "programa";
