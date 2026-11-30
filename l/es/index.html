@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-p7HDyAv+QKN3QNFcqMT6ZdZz+Q6e8KFmpf5sfJF7J5A=' 'sha256-RaM4Gj9OK398FZyqerE8xs9h2g2/nXw3dR0oifTkTAA='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-p7HDyAv+QKN3QNFcqMT6ZdZz+Q6e8KFmpf5sfJF7J5A=' 'sha256-txa82iFaLo7L9X2JWeUAV241W81Kg8wd07Etvbcp3Fo='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Suscríbase a la agenda municipal de Póvoa de Varzim en su calendario: completa, por tema o por tipo de evento.">
 <meta name="theme-color" content="#0a3a52">
@@ -155,16 +155,6 @@
   }
   .redes-link:hover { background: rgba(255, 255, 255, .22); }
   .redes-link svg { width: 1.2rem; height: 1.2rem; }
-  .menu-agenda { position: relative; }
-  .menu-agenda summary { list-style: none; }
-  .menu-agenda summary::-webkit-details-marker { display: none; }
-  .menu-agenda[open] summary { background: rgba(255, 255, 255, .22); }
-  .menu-agenda ul {
-    position: absolute; right: 0; top: calc(100% + .35rem); z-index: 20; min-width: 13rem; margin: 0; padding: .35rem; list-style: none;
-    background: var(--cartao); color: var(--tinta); border: 1px solid var(--linha); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .2);
-  }
-  .menu-agenda li a { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; padding: .3rem .6rem; border-radius: 7px; text-decoration: none; font-size: .95rem; color: var(--tinta); }
-  .menu-agenda li a:hover { background: var(--mar-claro); }
 
   .sugestao { background: var(--mar-claro); }
   .sugestao .largura { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding-top: .4rem; padding-bottom: .4rem; }
@@ -801,15 +791,9 @@
       </div>
     </div>
     <div class="redes" role="group" aria-label="Enlaces">
-      <details class="menu-agenda">
-        <summary class="redes-link" aria-label="Agenda municipal">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
-        </summary>
-        <ul>
-          <li><a href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal" target="_blank" rel="noopener">Consultar en el sitio del Ayuntamiento</a></li>
-          <li><a href="#t-subscrever">Suscribirse en su calendario</a></li>
-        </ul>
-      </details>
+      <a class="redes-link" href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal" target="_blank" rel="noopener" aria-label="Agenda municipal en el sitio web del Ayuntamiento de Póvoa de Varzim">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
+      </a>
       <a class="redes-link" href="https://www.instagram.com/cmpvarzim?cnvx=MTh2enNldXg5NHk1YQ==" target="_blank" rel="noopener" aria-label="Instagram del Ayuntamiento de Póvoa de Varzim">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
       </a>
@@ -2371,8 +2355,8 @@
     });
   }
 
-  // Fechar o menu de línguas (ou o da agenda municipal) ao clicar fora ou com Esc.
-  var menus = document.querySelectorAll('.linguas, .menu-agenda');
+  // Fechar o menu de línguas ao clicar fora ou com Esc.
+  var menus = document.querySelectorAll('.linguas');
   document.addEventListener('click', function (e) {
     for (var i = 0; i < menus.length; i++) if (menus[i].open && !menus[i].contains(e.target)) menus[i].open = false;
   });
@@ -2382,14 +2366,6 @@
       if (menus[i].open) { menus[i].open = false; menus[i].querySelector('summary').focus(); }
     }
   });
-
-  // Fechar o menu da agenda municipal assim que se escolhe uma das opções (consultar/subscrever).
-  var menuAgenda = document.querySelector('.menu-agenda');
-  if (menuAgenda) {
-    menuAgenda.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { menuAgenda.open = false; });
-    });
-  }
 
   // Copiar link.
   var estado = document.getElementById('estado');
