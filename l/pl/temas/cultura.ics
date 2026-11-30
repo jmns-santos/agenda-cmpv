@@ -192,28 +192,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festival MARé
-DTSTART:20261129T210000Z
-DTEND:20261129T234500Z
-DTSTAMP:20261119T093120Z
-UID:ZmVzdGl2YWwtbWFyZS01fDIwMjYtMTEtMTkgMDk6MzE6MTk=@agenda.cm-pvarzim.pt
-CATEGORIES:Kultura,Święta\, targi i jarmarki
-DESCRIPTION:O Cine-Teatro Garrett volta a acolher o Festival MARé\, no di
- a 29 de novembro\, celebrando a diversidade cultural e a música global.\n
- \nBilety i zapisy (po portugalsku):\nAs entradas têm o custo de 10\,00€
-  para a Sala Principal\, 6\,00€ para o espetáculo no Café-Concerto e 1
- 5\,00€ para o passe geral de acesso a todos os concertos.\nDevem ser adq
- uiridas no Cine-Teatro Garrett ou na bilheteira online BOL.\nBilety: https
- ://www.bol.pt/Comprar/Cartoes/6858-9797-0-festival_mare_passe_geral-banze/
- \n\nTytuł i opis wydarzenia po portugalsku\, tak jak opublikowała je gmi
- na.\n\nWięcej informacji: https://www.cm-pvarzim.pt/eventos/festival-mare
- -5/
-LAST-MODIFIED:20261119T093120Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/festival-mare-5/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Teatro "Quando Menos se Espera"
 DTSTART:20261201T213000Z
 DTEND:20261202T233000Z

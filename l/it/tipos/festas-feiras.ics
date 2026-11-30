@@ -74,28 +74,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festival MARé
-DTSTART:20261129T210000Z
-DTEND:20261129T234500Z
-DTSTAMP:20261119T093120Z
-UID:ZmVzdGl2YWwtbWFyZS01fDIwMjYtMTEtMTkgMDk6MzE6MTk=@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Feste\, fiere e mercati
-DESCRIPTION:O Cine-Teatro Garrett volta a acolher o Festival MARé\, no di
- a 29 de novembro\, celebrando a diversidade cultural e a música global.\n
- \nBiglietti e iscrizioni (in portoghese):\nAs entradas têm o custo de 10
- \,00€ para a Sala Principal\, 6\,00€ para o espetáculo no Café-Conce
- rto e 15\,00€ para o passe geral de acesso a todos os concertos.\nDevem 
- ser adquiridas no Cine-Teatro Garrett ou na bilheteira online BOL.\nBiglie
- tti: https://www.bol.pt/Comprar/Cartoes/6858-9797-0-festival_mare_passe_ge
- ral-banze/\n\nTitolo e descrizione dell'evento in portoghese\, come pubbli
- cati dal comune.\n\nMaggiori informazioni: https://www.cm-pvarzim.pt/event
- os/festival-mare-5/
-LAST-MODIFIED:20261119T093120Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/festival-mare-5/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Natal na Biblioteca
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261230
