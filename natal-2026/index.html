@@ -98,6 +98,19 @@
     line-height:1.15;color:#fff;text-decoration:none;text-align:center;}
   .nav .lig-agenda:hover,.nav .lig-agenda:focus-visible{background:rgba(255,255,255,.1);border-color:var(--dourado);}
   .lig-agenda svg{width:1.2rem;height:1.2rem;flex:none;color:var(--dourado-claro);}
+  /* Menu com as 2 ações da agenda municipal (consultar no site oficial / subscrever no
+     calendário): um só ponto de entrada, cada ação explícita ao escolher. */
+  .menu-agenda{position:relative;flex:0 0 auto;}
+  .menu-agenda summary{list-style:none;}
+  .menu-agenda summary::-webkit-details-marker{display:none;}
+  .menu-agenda[open] summary.lig-agenda{background:rgba(255,255,255,.1);border-color:var(--dourado);}
+  .menu-agenda ul{
+    position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:13rem;margin:0;padding:6px;list-style:none;
+    background:var(--vermelho-fundo);border:1.5px solid var(--dourado);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.35);
+  }
+  .menu-agenda li a{display:flex;align-items:center;min-height:42px;padding:4px 12px;border-radius:8px;
+    text-decoration:none;font-family:var(--texto);font-size:14px;font-weight:700;color:#fff;}
+  .menu-agenda li a:hover,.menu-agenda li a:focus-visible{background:rgba(255,255,255,.12);}
 
   main{position:relative;z-index:1;padding:0 20px;}
   section{scroll-margin-top:calc(var(--nav-h) + 8px);padding-top:22px;}
@@ -316,10 +329,16 @@
     <button type="button" role="tab" id="tab-programa" aria-controls="v-programa" aria-selected="true" data-vista="programa">Programa</button>
     <button type="button" role="tab" id="tab-horario" aria-controls="v-horario" aria-selected="false" tabindex="-1" data-vista="horario">Horários de Funcionamento</button>
     </div>
-    <a class="lig-agenda" href="https://jmns-santos.github.io/agenda-cmpv/" target="_blank" rel="noopener" aria-label="Agenda Municipal (abre noutra página)">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2" stroke-width="1.8"/></svg>
-      Agenda Municipal
-    </a>
+    <details class="menu-agenda">
+      <summary class="lig-agenda" aria-label="Agenda Municipal">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2" stroke-width="1.8"/></svg>
+        Agenda Municipal
+      </summary>
+      <ul>
+        <li><a href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal" target="_blank" rel="noopener">Consultar agenda</a></li>
+        <li><a href="https://jmns-santos.github.io/agenda-cmpv/" target="_blank" rel="noopener">Subscrever agenda</a></li>
+      </ul>
+    </details>
     </div>
     <div class="redes" role="group" aria-label="Ligações úteis">
       <a class="redes-link" href="https://www.cm-pvarzim.pt/" target="_blank" rel="noopener" aria-label="Site da Câmara Municipal da Póvoa de Varzim">
@@ -1053,6 +1072,20 @@
     if(ev.key==="ArrowRight") i=(i+1)%n; else if(ev.key==="ArrowLeft") i=(i+n-1)%n; else return;
     ev.preventDefault(); mostrar(VISTAS[i]); document.getElementById("tab-"+VISTAS[i]).focus();
   });
+
+  /* ---------- Menu "Agenda Municipal" (consultar / subscrever) ---------- */
+  var menuAgenda = document.querySelector(".menu-agenda");
+  if(menuAgenda){
+    menuAgenda.querySelectorAll("a").forEach(function(a){
+      a.addEventListener("click", function(){ menuAgenda.open = false; });
+    });
+    document.addEventListener("click", function(ev){
+      if(menuAgenda.open && !menuAgenda.contains(ev.target)) menuAgenda.open = false;
+    });
+    document.addEventListener("keydown", function(ev){
+      if(ev.key==="Escape" && menuAgenda.open){ menuAgenda.open = false; menuAgenda.querySelector("summary").focus(); }
+    });
+  }
 
 
   /* ---------- Faixa no topo do programa: "A decorrer" e "A seguir", em tempo real ----------
