@@ -211,7 +211,7 @@
   .item .sessoes{list-style:none;margin:3px 0 0;padding:0;font-size:15.5px;line-height:1.35;}
   .item .sessoes li{position:relative;padding-left:15px;}
   .item .sessoes li::before{content:"";position:absolute;left:3px;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--dourado);}
-  /* Atividades gratuitas (todas as do programa, exceto o circo) */
+  /* Nota curta por baixo da atividade ("Gratuito" nas atrações; bilhetes no circo) */
   .gratis{margin:3px 0 0;font-size:13.5px;line-height:1.2;color:#f8e6e7;opacity:1;}
   /* "Também na cidade": atividades de Natal da agenda municipal, fora do cartaz */
   .tambem{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(238,214,126,.4);}
@@ -386,6 +386,7 @@
               <li>Sexta-feira e sábado <span class="sep">|</span> 16h00 e 21h00</li>
               <li>Domingos e feriados às 16h00</li>
             </ul>
+            <p class="gratis">Bilhetes à venda no local</p>
           </div>
         </div>
       </article>
@@ -734,6 +735,7 @@
     // O cartaz indica 29 novembro a 3 janeiro (instalação); a primeira sessão é a 1 de dezembro.
     { id:"circo", nome:"Circo Golden Show", titulo:"Circo Golden Show", local:"Parque da Cidade", periodo:["2026-12-01","2027-01-03"], sessoes:true, alvo:"circo",
       periodoTxt:"29 novembro a 3 janeiro",
+      infos:[{ rot:"Bilhetes", txt:"à venda no local" }],
       regras:[
         { txt:"Sexta-feira e sábado | 16h00 e 21h00", s:[960,1260], ap:function(dk,ds){ return ds===5 || ds===6; } },
         { txt:"Domingos e feriados às 16h00", s:[960], ap:function(dk,ds){ return ds===0 || fer(dk); } }
@@ -908,6 +910,7 @@
     } else {
       if(e.periodoTxt) h += '<p class="linha"><span class="rot">Período:</span> '+esc(e.periodoTxt)+'</p>';
       h += '<ul class="regras">'+e.regras.map(function(r,i){ return li(i); }).join("")+'</ul>';
+      (e.infos||[]).forEach(function(l){ h += '<p class="linha"><span class="rot">'+esc(l.rot)+':</span> '+esc(l.txt)+'</p>'; });
       if(e.desc) h += '<p class="desc">'+esc(e.desc)+'</p>';
     }
     var p = document.getElementById("painel");
