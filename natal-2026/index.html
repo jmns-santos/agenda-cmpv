@@ -913,7 +913,7 @@
   // num relance se algo está no início, a meio ou perto do fim.
   function barraProgresso(agora, ini, fim){
     var pc = Math.max(0, Math.min(100, Math.round((agora-ini)/(fim-ini)*100)));
-    return '<span class="prog" role="img" aria-label="A decorrer, '+pc+'%, de '+fmtH(ini)+' a '+fmtH(fim)+'">'
+    return '<span class="prog" role="img" aria-label="A acontecer, '+pc+'%, de '+fmtH(ini)+' a '+fmtH(fim)+'">'
          + '<span class="prog-barra"><span class="prog-fill" style="width:'+pc+'%"></span></span>'
          + '<span class="prog-horas"><span>'+fmtH(ini)+'</span><span>'+fmtH(fim)+'</span></span>'
          + '</span>';
@@ -1111,7 +1111,7 @@
       });
       if(curso.length){
         ativa = true;
-        h += '<p class="faixa-tit"><span class="aovivo" aria-hidden="true"></span>A decorrer<span class="hora">'+fmtH(now.m)+'</span></p><ul class="curso">'
+        h += '<p class="faixa-tit"><span class="aovivo" aria-hidden="true"></span>A acontecer<span class="hora">'+fmtH(now.m)+'</span></p><ul class="curso">'
           +  curso.map(function(c){
                return '<li data-ir="'+c.alvo+'"><span class="c-tit">'+c.tit+'</span><span class="c-det">'+esc(c.det)+'</span>'
                     + (c.ini!=null ? barraProgresso(now.m, c.ini, c.fim) : '')
