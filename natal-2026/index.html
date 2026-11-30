@@ -87,6 +87,15 @@
   }
   .redes-link:hover{background:rgba(255,255,255,.14);border-color:var(--dourado);color:#fff;}
   .redes-link svg{width:1.05rem;height:1.05rem;}
+  /* Agenda municipal: na linha dos separadores, à direita de "Horários". Não é um separador
+     (abre a agenda por cima da página), por isso leva ícone e não fica dourado quando aberto. */
+  .nav-topo{display:flex;gap:8px;align-items:stretch;}
+  .nav-topo .separadores{flex:1 1 auto;min-width:0;}
+  .nav .btn-agenda{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    padding:4px 11px;color:var(--dourado-claro);font-size:13px;font-weight:700;}
+  .btn-agenda svg{width:1.25rem;height:1.25rem;flex:none;}
+  .ba-mais{display:none;}
+  .nav .btn-agenda:hover{background:rgba(255,255,255,.14);border-color:var(--dourado);color:#fff;}
 
   /* ---------- Agenda municipal (sobreposição) ---------- */
   #dlg-agenda{position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;background:var(--vermelho-fundo);color:#fff;display:flex;flex-direction:column;}
@@ -94,13 +103,14 @@
   #dlg-agenda[open]{animation:agenda-abrir .22s ease-out;}
   @keyframes agenda-abrir{from{opacity:0;transform:scale(.98);}to{opacity:1;transform:none;}}
   .agenda-cab{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:rgba(195,40,48,.96);border-bottom:1px solid rgba(238,214,126,.5);}
-  .agenda-tit{font-family:var(--script);font-weight:700;color:var(--dourado);font-size:20px;}
+  .agenda-tit{font-family:var(--script);font-weight:700;color:var(--dourado);font-size:20px;line-height:1.1;text-align:right;}
+  @media (max-width:400px){.agenda-tit{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}}
   .agenda-fechar{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px 6px 10px;border-radius:17px;border:1.5px solid rgba(238,214,126,.6);background:rgba(80,4,12,.3);color:var(--dourado-claro);font-family:var(--texto);font-size:14.5px;font-weight:700;cursor:pointer;}
   .agenda-fechar svg{width:1.05rem;height:1.05rem;}
   .agenda-fechar:hover,.agenda-fechar:focus-visible{background:rgba(80,4,12,.46);border-color:var(--dourado);color:#fff;}
-  #agenda-frame{flex:1 1 auto;width:100%;height:100%;border:0;background:#fff;}
+  #agenda-frame{flex:1 1 auto;width:100%;height:100%;border:0;background:#282828;}
   @media (min-width:60rem){
-    #dlg-agenda{inset:3vh 8vw;height:94vh;border-radius:16px;overflow:hidden;border:1.5px solid rgba(238,214,126,.5);}
+    #dlg-agenda{inset:3vh 8vw;width:auto;height:auto;border-radius:16px;overflow:hidden;border:1.5px solid rgba(238,214,126,.5);}
   }
 
   main{position:relative;z-index:1;padding:0 20px;}
@@ -282,8 +292,11 @@
   @media (min-width:860px){
     .pagina,html.embed .pagina{max-width:1080px;}
     main{padding:0 36px;}
-    .separadores{grid-template-columns:repeat(2,minmax(0,320px));justify-content:center;max-width:650px;margin:0 auto;width:100%;}
-    .redes{max-width:650px;margin:0 auto;width:100%;}
+    .nav-topo{max-width:820px;margin:0 auto;width:100%;}
+    .separadores{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .nav .btn-agenda{flex-direction:row;gap:8px;padding:4px 16px;font-size:14.5px;}
+    .ba-mais{display:inline;}
+    .redes{max-width:820px;margin:0 auto;width:100%;}
     #faixa .faixa{max-width:720px;margin-left:auto;margin-right:auto;}
     #v-horario{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:start;max-width:920px;margin:0 auto;}
     #v-horario .painel{margin-top:2px;}
@@ -314,9 +327,15 @@
   </header>
 
   <nav class="nav" aria-label="Programa e horários" id="nav">
+    <div class="nav-topo">
     <div class="separadores" role="tablist" aria-label="Escolha o que ver">
     <button type="button" role="tab" id="tab-programa" aria-controls="v-programa" aria-selected="true" data-vista="programa">Programa</button>
     <button type="button" role="tab" id="tab-horario" aria-controls="v-horario" aria-selected="false" tabindex="-1" data-vista="horario">Horários de Funcionamento</button>
+    </div>
+    <button type="button" class="btn-agenda" id="abrir-agenda" aria-haspopup="dialog" aria-label="Agenda municipal: os restantes eventos da cidade">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2" stroke-width="1.8"/></svg>
+      <span>Agenda<span class="ba-mais"> municipal</span></span>
+    </button>
     </div>
     <div class="redes" role="group" aria-label="Ligações úteis">
       <a class="redes-link" href="https://www.cm-pvarzim.pt/" target="_blank" rel="noopener" aria-label="Site da Câmara Municipal da Póvoa de Varzim">
@@ -328,9 +347,6 @@
       <a class="redes-link" href="https://api.whatsapp.com/send?text=https%3A%2F%2Fsig.cm-pvarzim.pt%2Fportal%2Fapps%2Fexperiencebuilder%2Fexperience%2F%3Fid%3D299efc3848a44bc89bfe0a31d4bcaf93" target="_blank" rel="noopener" aria-label="Partilhar a aplicação da Câmara">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.6l7.3-4.3M8.3 13.4l7.3 4.3"/></svg>
       </a>
-      <button type="button" class="redes-link" id="abrir-agenda" aria-haspopup="dialog" aria-label="Agenda municipal, com os restantes eventos a decorrer na cidade">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
-      </button>
     </div>
   </nav>
 
@@ -734,13 +750,13 @@
   <img class="rodape" src="img/rodape.webp" width="1400" height="348" alt="">
 </div>
 
-<dialog id="dlg-agenda" aria-label="Agenda municipal">
+<dialog id="dlg-agenda" aria-labelledby="agenda-tit">
   <div class="agenda-cab">
-    <span class="agenda-tit">Agenda Municipal</span>
-    <button type="button" class="agenda-fechar" id="fechar-agenda" aria-label="Fechar e voltar à Cidade Natal">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      Voltar
+    <button type="button" class="agenda-fechar" id="fechar-agenda">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 5l-7 7 7 7"/></svg>
+      Voltar à Cidade Natal
     </button>
+    <span class="agenda-tit" id="agenda-tit">Agenda Municipal</span>
   </div>
   <iframe id="agenda-frame" title="Agenda municipal da Póvoa de Varzim" loading="lazy"></iframe>
 </dialog>
@@ -1058,25 +1074,49 @@
     var b = ev.target.closest("[data-vista]"); if(b) mostrar(b.getAttribute("data-vista"));
   });
   document.getElementById("nav").addEventListener("keydown", function(ev){
+    if(!ev.target.closest('[role="tab"]')) return;
     var i = VISTAS.indexOf(vista);
     var n = VISTAS.length;
     if(ev.key==="ArrowRight") i=(i+1)%n; else if(ev.key==="ArrowLeft") i=(i+n-1)%n; else return;
     ev.preventDefault(); mostrar(VISTAS[i]); document.getElementById("tab-"+VISTAS[i]).focus();
   });
 
-  /* ---------- Agenda municipal (restantes eventos da cidade), em sobreposição ---------- */
+  /* ---------- Agenda municipal (restantes eventos da cidade), em sobreposição ----------
+     Abre por cima da página e fecha com "Voltar à Cidade Natal", com Esc ou com o botão "voltar"
+     do telemóvel/navegador (uma entrada no histórico enquanto está aberta). */
   (function(){
+    var URL_AGENDA = "https://jmns-santos.github.io/agenda-cmpv/?embed=1";
     var dlg = document.getElementById("dlg-agenda"), abrir = document.getElementById("abrir-agenda"),
         fechar = document.getElementById("fechar-agenda"), frame = document.getElementById("agenda-frame"),
-        focoAnterior = null;
+        focoAnterior = null, noHistorico = false, cargas = 0, cargasEsperadas = 0;
+    frame.addEventListener("load", function(){ cargas++; });
     abrir.addEventListener("click", function(){
-      if(!frame.src) frame.src = "https://jmns-santos.github.io/agenda-cmpv/?embed=1";
+      // Embebida numa página que lhe dá a altura toda (sem deslocamento próprio), uma camada fixa
+      // ficaria fora da vista: aí a agenda abre noutro separador.
+      if(window.parent !== window && window.screen && window.innerHeight > window.screen.height * 1.3){
+        window.open(URL_AGENDA.replace("?embed=1", ""), "_blank", "noopener");
+        return;
+      }
+      cargas = 0; cargasEsperadas = frame.src ? 0 : 1;
+      if(!frame.src) frame.src = URL_AGENDA;
       focoAnterior = document.activeElement;
       dlg.showModal();
+      try{ history.pushState({ agendaMunicipal:true }, ""); noHistorico = true; }catch(e){ noHistorico = false; }
     });
-    fechar.addEventListener("click", function(){ dlg.close(); });
-    dlg.addEventListener("click", function(ev){ if(ev.target===dlg) dlg.close(); });
-    dlg.addEventListener("close", function(){ if(focoAnterior) focoAnterior.focus(); });
+    fechar.addEventListener("click", function(){
+      // Se se navegou dentro da agenda (ex.: mudar de língua), "recuar" no histórico voltaria lá
+      // dentro; nesse caso fecha-se diretamente.
+      if(noHistorico && cargas <= cargasEsperadas) history.back();
+      else dlg.close();
+    });
+    window.addEventListener("popstate", function(){
+      if(dlg.open){ noHistorico = false; dlg.close(); }
+    });
+    dlg.addEventListener("close", function(){
+      if(noHistorico && cargas <= cargasEsperadas){ noHistorico = false; history.back(); }
+      noHistorico = false;
+      if(focoAnterior) focoAnterior.focus();
+    });
   })();
 
   /* ---------- Faixa no topo do programa: "A decorrer" e "A seguir", em tempo real ----------
