@@ -119,7 +119,7 @@
   .linguas summary::-webkit-details-marker { display: none; }
   .linguas summary::after { content: ""; width: .45em; height: .45em; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-left: .15rem; }
   .linguas ul {
-    position: absolute; right: 0; top: calc(100% + .35rem); z-index: 20; min-width: 12rem; margin: 0; padding: .35rem; list-style: none;
+    position: absolute; left: 0; top: calc(100% + .35rem); z-index: 20; min-width: 12rem; margin: 0; padding: .35rem; list-style: none;
     background: var(--cartao); color: var(--tinta); border: 1px solid var(--linha); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .2);
   }
   .linguas li a { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; padding: .3rem .6rem; border-radius: 7px; text-decoration: none; font-size: 1rem; }
@@ -135,7 +135,8 @@
   .letra button[data-letra="1"] { font-size: 1.2rem; }
   .linguas summary:hover, .letra button:hover { background: rgba(255, 255, 255, .22); }
 
-  .redes { display: flex; justify-content: flex-end; gap: .4rem; padding-top: .5rem; }
+  /* Ligações (agenda municipal, Instagram, partilhar) na mesma linha da língua e do tamanho da letra */
+  .redes { display: flex; align-items: center; gap: .4rem; }
   .redes-link {
     display: inline-flex; align-items: center; justify-content: center;
     min-width: 2.35rem; min-height: 2.35rem; border-radius: 8px; cursor: pointer;
@@ -401,6 +402,9 @@
   #mostrar-calendario:checked ~ .barra-calendario .botao-calendario svg,
   #mostrar-calendario:checked ~ .barra-calendario .botao-calendario .chevron { color: #fff; }
   #mostrar-calendario:focus-visible ~ .barra-calendario .botao-calendario { outline: 3px solid var(--foco); outline-offset: 1px; }
+  .botao-calendario .mais-cal { width: 1.3rem; height: 1.3rem; border-width: 1.8px; font-size: .95rem; margin-left: .1rem; }
+  #mostrar-calendario:checked ~ .barra-calendario .botao-calendario .mais-cal { color: #fff; }
+  #mostrar-calendario:checked ~ .barra-calendario .botao-calendario .mais-cal::before { content: "\2212"; }
   /* Filtrar por tipo (ao lado de "Calendário"): um toque escolhe o tipo; muda o calendário, o destaque e a lista */
   .filtro-tipo { display: flex; flex: 1 1 0; min-width: 0; }
   @media (min-width: 40rem) { .filtro-tipo { flex: 0 1 auto; } }
@@ -438,27 +442,55 @@
   .chip-rapido.chip-mais { border-style: dashed; color: var(--cinza); }
   .calendario-bloco { display: none; margin-top: .8rem; }
   .js #mostrar-calendario:checked ~ .calendario-bloco { display: block; }
-  /* Ao clicar num dia, os eventos desse dia abrem logo ali, por baixo da semana, com "+" em cada um */
+  /* Ao tocar num dia, o dia amplia-se: ocupa o lugar do mês, a crescer a partir do próprio quadrado, com os
+     eventos em tamanho legível e o "+" em cada um. O botão do mês (ou Esc) volta ao mês tal como estava; as
+     setas passam ao dia anterior/seguinte. Mês e dia ficam na mesma célula da grelha: a altura não salta. */
+  .cal { display: grid; }
+  .cal > .cal-mes-bloco, .cal > .cal-pop { grid-area: 1 / 1; min-width: 0; }
+  .cal-mes-bloco { transition: opacity .18s ease-out; }
+  .cal.zoom:not(.saindo) .cal-mes-bloco { opacity: 0; visibility: hidden; transition: opacity .18s ease-out, visibility 0s .18s; }
   .cal-pop {
-    grid-column: 1 / -1; position: relative; margin: .35rem 0 .45rem; padding: .7rem .7rem .75rem;
-    background: var(--mar-claro); border: 1.5px solid var(--botao); border-radius: 12px;
-    animation: cal-abrir .16s ease-out;
+    position: relative; z-index: 1; padding: .7rem .7rem .85rem;
+    background: var(--cartao); border: 1.5px solid var(--botao); border-radius: 14px; box-shadow: var(--sombra);
+    transform-origin: var(--ox, 50%) var(--oy, 0);
   }
-  .cal-pop::before {
-    content: ""; position: absolute; top: -8px; left: calc((100% * (var(--col, 0) + .5) / 7) - 7px);
-    width: 12px; height: 12px; background: var(--mar-claro); border-left: 1.5px solid var(--botao); border-top: 1.5px solid var(--botao);
-    transform: rotate(45deg);
+  .cal.zoom .cal-pop { animation: cal-ampliar .26s cubic-bezier(.2, .75, .3, 1); }
+  .cal.saindo .cal-pop { animation: cal-reduzir .2s ease-in forwards; }
+  @keyframes cal-ampliar { from { opacity: 0; transform: scale(.14); } 55% { opacity: 1; } to { opacity: 1; transform: none; } }
+  @keyframes cal-reduzir { from { opacity: 1; transform: none; } to { opacity: 0; transform: scale(.14); } }
+  @media (prefers-reduced-motion: reduce) {
+    .cal.zoom .cal-pop, .cal.saindo .cal-pop { animation: none; }
+    .cal-mes-bloco, .cal.zoom:not(.saindo) .cal-mes-bloco { transition: none; }
   }
-  @keyframes cal-abrir { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
-  @media (prefers-reduced-motion: reduce) { .cal-pop { animation: none; } }
-  .cal-pop-cabeca { display: flex; align-items: center; gap: .6rem; }
-  .cal-pop-cabeca .cal-dia-titulo { margin: 0; min-width: 0; font-size: 1rem; font-weight: 700; line-height: 1.3; }
-  .cal-pop-cabeca .cal-dia-conta { flex: none; font-size: .85rem; color: var(--cinza); white-space: nowrap; }
-  .cal-fechar {
-    margin-left: auto; width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 1.5px solid var(--linha);
-    background: var(--cartao); color: var(--tinta); font-size: 1.2rem; line-height: 1; cursor: pointer;
+  .cal-pop-cabeca { display: flex; align-items: center; gap: .4rem; }
+  .cal-voltar {
+    display: inline-flex; align-items: center; gap: .45rem; min-width: 0; min-height: 2.6rem; margin-right: auto; padding: 0 .95rem 0 .75rem;
+    border-radius: 999px; border: 1.5px solid var(--linha); background: var(--fundo); color: var(--tinta);
+    font: inherit; font-weight: 700; font-size: .92rem; cursor: pointer;
   }
-  .cal-pop .cal-vazio { margin-top: .5rem; padding: 0; background: none; color: var(--cinza); }
+  .cal-voltar:hover { border-color: var(--botao); }
+  .cal-voltar svg { width: 1.1rem; height: 1.1rem; flex: none; color: var(--titulo); }
+  .cal-voltar-mes { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cal-dia-cab { display: flex; align-items: center; gap: .75rem; margin: .8rem 0 .15rem; }
+  .cal-dia-num {
+    flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 3.3rem; height: 3.3rem; padding: 0 .35rem;
+    border-radius: 12px; background: var(--mar-claro); color: var(--titulo); font-size: 1.8rem; font-weight: 700; line-height: 1;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .cal-pop.e-hoje .cal-dia-num { background: var(--sol); color: #3b2a00; }
+  .cal-dia-txt { min-width: 0; display: flex; flex-direction: column; gap: .1rem; }
+  .cal-dia-titulo { margin: 0; font-size: 1.15rem; font-weight: 700; line-height: 1.25; }
+  .cal-dia-titulo:focus { outline: none; }
+  .cal-dia-conta { font-size: .9rem; color: var(--cinza); }
+  .cal-pop .cal-vazio { margin-top: .75rem; }
+  .cal-pop .cal-titulo { font-size: 1.02rem; }
+  /* Ecrãs estreitos: a hora passa para cima do título, que fica com a largura toda */
+  @media (max-width: 40rem) {
+    .cal-pop .cal-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: .7rem; row-gap: .1rem; align-items: center; }
+    .cal-pop .cal-hora { grid-column: 1; width: auto; font-size: .85rem; }
+    .cal-pop .cal-info { grid-column: 1; }
+    .cal-pop .cal-add { grid-column: 2; grid-row: 1 / span 2; }
+  }
   /* Eventos do dia escolhido: hora, título (com link para mais informação) e local; o "+" adiciona ao
      calendário de quem consulta (o escolhido no topo: Google, Outlook, iPhone...). */
   .cal-lista-dia { list-style: none; margin: .55rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .45rem; }
@@ -672,13 +704,16 @@
   .embed .botao-info { color: var(--titulo); border-color: #6b8fa3; }
   .embed .botao-info:hover { background: var(--trilho); }
   .embed .chevron, .embed .pesquisa-icone { color: var(--titulo); }
-  @media (max-width: 40rem) {
-    .embed .ferramentas { flex: 1 1 auto; justify-content: flex-end; }
-  }
+  /* Uma só linha no topo: língua e tamanho da letra à esquerda, ligações à direita */
+  .embed .ferramentas { margin-left: 0; }
+  .embed .redes { margin-left: auto; }
   /* Telemóvel: língua e tamanho da letra numa só linha baixa, a ocupar o mínimo da página
      (a língua fica só com a bandeira). */
   @media (max-width: 40rem) {
     .topo-grelha { gap: .5rem; }
+    .marca { flex-basis: 100%; }
+    .ferramentas { margin-left: 0; }
+    .redes { margin-left: auto; }
     .ferramentas { flex-wrap: nowrap; gap: .3rem; }
     .linguas summary > span:not(.apenas-leitor) { display: none; }
     .linguas summary { min-height: 2.35rem; padding: .15rem .5rem; gap: .3rem; font-size: .88rem; border-radius: 8px; }
@@ -687,8 +722,8 @@
     .letra button { min-width: 2.35rem; min-height: 2.35rem; padding: 0 .3rem; font-size: .9rem; border-radius: 8px; }
     .letra button[data-letra="1"] { font-size: 1.02rem; }
     .embed .topo { padding-top: .4rem; padding-bottom: .4rem; }
-    .redes { padding-top: .3rem; gap: .3rem; }
-    .redes-link { min-width: 2.1rem; min-height: 2.1rem; border-radius: 7px; }
+    .redes { gap: .3rem; }
+    .redes-link { min-width: 2.35rem; min-height: 2.35rem; border-radius: 8px; }
     .redes-link svg { width: 1.05rem; height: 1.05rem; }
   }
 
@@ -730,17 +765,17 @@
         <button type="button" data-letra="1" aria-label="{{T:letra_mais}}">A+</button>
       </div>
     </div>
-  </div>
-  <div class="largura redes" role="group" aria-label="{{T:redes_rotulo}}">
-    <a class="redes-link" href="https://www.cm-pvarzim.pt/" target="_blank" rel="noopener" aria-label="{{T:redes_site}}">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
-    </a>
-    <a class="redes-link" href="https://www.instagram.com/cmpvarzim?cnvx=MTh2enNldXg5NHk1YQ==" target="_blank" rel="noopener" aria-label="{{T:redes_instagram}}">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
-    </a>
-    <a class="redes-link" href="https://api.whatsapp.com/send?text=https%3A%2F%2Fsig.cm-pvarzim.pt%2Fportal%2Fapps%2Fexperiencebuilder%2Fexperience%2F%3Fid%3D299efc3848a44bc89bfe0a31d4bcaf93" target="_blank" rel="noopener" aria-label="{{T:redes_whatsapp}}">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.6l7.3-4.3M8.3 13.4l7.3 4.3"/></svg>
-    </a>
+    <div class="redes" role="group" aria-label="{{T:redes_rotulo}}">
+      <a class="redes-link" href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal" target="_blank" rel="noopener" aria-label="{{T:redes_site}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
+      </a>
+      <a class="redes-link" href="https://www.instagram.com/cmpvarzim?cnvx=MTh2enNldXg5NHk1YQ==" target="_blank" rel="noopener" aria-label="{{T:redes_instagram}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="redes-link" href="https://api.whatsapp.com/send?text=https%3A%2F%2Fsig.cm-pvarzim.pt%2Fportal%2Fapps%2Fexperiencebuilder%2Fexperience%2F%3Fid%3D299efc3848a44bc89bfe0a31d4bcaf93" target="_blank" rel="noopener" aria-label="{{T:redes_whatsapp}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.6l7.3-4.3M8.3 13.4l7.3 4.3"/></svg>
+      </a>
+    </div>
   </div>
   <svg class="onda" viewBox="0 0 1200 22" preserveAspectRatio="none" aria-hidden="true" focusable="false">
     <path d="M0 14 C 150 2, 300 2, 450 12 S 750 22, 900 11 S 1100 4, 1200 10 L 1200 22 L 0 22 Z"/>
@@ -774,7 +809,7 @@
 
     <input type="checkbox" id="mostrar-calendario" class="escondido" aria-controls="calendario-bloco">
     <div class="barra-calendario">
-      <label for="mostrar-calendario" class="botao-secundario botao-mostrar botao-calendario"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M7.5 14h.01M12 14h.01M16.5 14h.01M7.5 17.5h.01M12 17.5h.01" stroke-width="2.8"/></svg>{{T:calendario_titulo}} <span class="chevron" aria-hidden="true"></span></label>
+      <label for="mostrar-calendario" class="botao-secundario botao-mostrar botao-calendario"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M7.5 14h.01M12 14h.01M16.5 14h.01M7.5 17.5h.01M12 17.5h.01" stroke-width="2.8"/></svg>{{T:calendario_titulo}} <span class="mais mais-cal" aria-hidden="true"></span></label>
       <details class="filtro-tipo" id="filtro-tipo" hidden>
         <summary class="botao-secundario botao-mostrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="filtro-tipo-ponto" aria-hidden="true"></span><span class="filtro-tipo-rotulo" data-todos="{{T:filtrar_tipo}}" data-n="{{T:tipos_n}}">{{T:filtrar_tipo}}</span> <span class="chevron" aria-hidden="true"></span></summary>
         <div class="filtro-tipo-painel">
@@ -797,9 +832,16 @@
         </div>
         <div class="cal-pop" role="region" aria-labelledby="cal-dia-titulo" hidden>
           <div class="cal-pop-cabeca">
-            <h4 class="cal-dia-titulo" id="cal-dia-titulo"></h4>
-            <span class="cal-dia-conta"></span>
-            <button type="button" class="cal-fechar" aria-label="{{T:fechar}}">×</button>
+            <button type="button" class="cal-voltar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="apenas-leitor">{{T:cal_voltar}}: </span><span class="cal-voltar-mes"></span></button>
+            <button type="button" class="cal-nav cal-nav-dia" data-passo="-1" aria-label="{{T:cal_dia_anterior}}">‹</button>
+            <button type="button" class="cal-nav cal-nav-dia" data-passo="1" aria-label="{{T:cal_dia_seguinte}}">›</button>
+          </div>
+          <div class="cal-dia-cab">
+            <span class="cal-dia-num" aria-hidden="true"></span>
+            <div class="cal-dia-txt">
+              <h4 class="cal-dia-titulo" id="cal-dia-titulo" tabindex="-1"></h4>
+              <span class="cal-dia-conta"></span>
+            </div>
           </div>
           <ul class="cal-lista-dia"></ul>
           <p class="cal-vazio" hidden>{{T:cal_sem_eventos}}</p>
@@ -1563,7 +1605,10 @@
 
     function abrirLista() { if (mostrarTodos) mostrarTodos.checked = true; }
     var mostrarCal = document.getElementById('mostrar-calendario');
-    if (mostrarCal) mostrarCal.addEventListener('change', function () { if (mostrarCal.checked) desenharCalendario(); });
+    if (mostrarCal) mostrarCal.addEventListener('change', function () {
+      if (mostrarCal.checked) desenharCalendario();
+      else fecharSemAnimacao(); // ao fechar o calendário, volta ao mês para a próxima vez
+    });
 
     // Filtrar por tipo (menu ao lado de "Calendário"): todos os tipos com eventos, dos mais frequentes para
     // os menos. Um toque escolhe esse tipo (e fecha o menu); tocar outra vez no mesmo tira o filtro.
@@ -1662,8 +1707,8 @@
     }
 
     // Calendário (abre no botão "Calendário"): o mês, com os eventos no dia em que começam, cada um uma só
-    // vez. Ao tocar num dia, os eventos desse dia abrem logo ali, por baixo dessa semana, cada um com "+"
-    // para o adicionar ao calendário; tocar outra vez no dia (ou no ×) fecha. Os de vários dias já
+    // vez. Ao tocar num dia, o dia amplia-se no lugar do mês, com os eventos e o "+" em cada um para o
+    // adicionar ao calendário; o botão do mês (ou Esc) volta ao mês. Os de vários dias já
     // começados (exposições...) não se repetem dia a dia: há um atalho para os ver na lista.
     // Abre já com o primeiro dia, de hoje em diante, em que começa algum evento (hoje fica assinalado).
     var calEl = document.getElementById('calendario');
@@ -1701,8 +1746,12 @@
         verCurso: calEl.querySelector('.cal-ver-curso'),
         vazio: calEl.querySelector('.cal-vazio'),
         pop: calEl.querySelector('.cal-pop'),
-        fechar: calEl.querySelector('.cal-fechar'),
-        aberto: true
+        fechar: calEl.querySelector('.cal-voltar'),
+        voltarMes: calEl.querySelector('.cal-voltar-mes'),
+        diaNum: calEl.querySelector('.cal-dia-num'),
+        diaAnt: calEl.querySelector('.cal-nav-dia[data-passo="-1"]'),
+        diaSeg: calEl.querySelector('.cal-nav-dia[data-passo="1"]'),
+        aberto: false
       };
       for (var pd = 0; pd < itens.length; pd++) {
         var di = itens[pd].dIni;
@@ -1792,20 +1841,39 @@
       }
       colocarPainel();
     }
-    // Põe o painel do dia logo a seguir à semana do dia escolhido (a seta aponta para esse dia).
+    // O dia escolhido amplia-se por cima do mês, a partir do seu quadrado; ao sair, reduz-se de volta a ele
+    // e o mês reaparece como estava (o mês continua desenhado por baixo, apenas escondido).
+    var semMovimento = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    function origemZoom() {
+      var botao = cal.dias.querySelector('button[data-dia="' + cal.sel + '"]');
+      if (!botao) return;
+      var r = botao.getBoundingClientRect(), c = calEl.getBoundingClientRect();
+      calEl.style.setProperty('--ox', Math.round(r.left + r.width / 2 - c.left) + 'px');
+      calEl.style.setProperty('--oy', Math.round(r.top + r.height / 2 - c.top) + 'px');
+    }
     function colocarPainel() {
       if (!cal || !cal.pop) return;
-      if (!cal.aberto) { cal.pop.hidden = true; return; }
-      var celulas = [];
-      for (var c = cal.dias.firstChild; c; c = c.nextSibling) if (c !== cal.pop) celulas.push(c);
-      var botao = cal.dias.querySelector('button[data-dia="' + cal.sel + '"]');
-      var pos = celulas.indexOf(botao);
-      if (pos < 0) { cal.pop.hidden = true; return; }
-      var fimSemana = Math.min(pos - pos % 7 + 6, celulas.length - 1);
-      cal.dias.insertBefore(cal.pop, celulas[fimSemana].nextSibling);
-      cal.pop.style.setProperty('--col', String(pos % 7));
-      cal.pop.hidden = false;
-      desenharDia();
+      var ampliado = calEl.classList.contains('zoom') && !calEl.classList.contains('saindo');
+      if (cal.aberto) {
+        if (!ampliado) {
+          origemZoom();
+          calEl.classList.remove('saindo');
+          calEl.classList.add('zoom');
+          cal.pop.hidden = false;
+        }
+        desenharDia();
+      } else if (ampliado) {
+        origemZoom();
+        if (semMovimento) { calEl.classList.remove('zoom'); cal.pop.hidden = true; }
+        else calEl.classList.add('saindo');
+      }
+    }
+    function fecharSemAnimacao() {
+      if (!cal) return;
+      cal.aberto = false;
+      calEl.classList.remove('zoom');
+      calEl.classList.remove('saindo');
+      cal.pop.hidden = true;
     }
     var ICONE_MAIS = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>';
     var ICONE_FEITO = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
@@ -1853,7 +1921,17 @@
     function desenharDia() {
       if (!cal) return;
       var ev = eventosDoDia(cal.sel), n = ev.doDia.length;
-      cal.diaTitulo.textContent = maiuscula(formatar({ weekday: 'long', day: 'numeric', month: 'long' }, cal.sel));
+      // Cabeça do dia: número grande, dia da semana e quantos eventos (a data completa fica para leitores de ecrã)
+      cal.diaTitulo.textContent = maiuscula(formatar({ weekday: 'long' }, cal.sel));
+      var dataLeitor = document.createElement('span');
+      dataLeitor.className = 'apenas-leitor';
+      dataLeitor.textContent = ', ' + formatar({ day: 'numeric', month: 'long', year: 'numeric' }, cal.sel);
+      cal.diaTitulo.appendChild(dataLeitor);
+      cal.diaNum.textContent = String(new Date(cal.sel * 86400000).getUTCDate());
+      cal.pop.classList.toggle('e-hoje', cal.sel === hojeN);
+      cal.voltarMes.textContent = maiuscula(formatar({ month: 'long' }, mesDe(cal.sel)));
+      cal.diaAnt.disabled = mesDe(cal.sel - 1) < cal.min;
+      cal.diaSeg.disabled = mesDe(cal.sel + 1) > cal.max;
       cal.diaConta.textContent = n ? textoContagem(n) : '';
       while (cal.listaDia.firstChild) cal.listaDia.removeChild(cal.listaDia.firstChild);
       for (var i = 0; i < n; i++) cal.listaDia.appendChild(linhaCalendario(ev.doDia[i]));
@@ -1879,15 +1957,27 @@
         colocarPainel();
       }
       var alvo = cal.dias.querySelector('button[data-dia="' + n + '"]');
-      if (focar && alvo) alvo.focus();
-      if (cal.aberto && !cal.pop.hidden && cal.pop.scrollIntoView) cal.pop.scrollIntoView({ block: 'nearest' });
+      if (focar) {
+        if (cal.aberto) cal.diaTitulo.focus({ preventScroll: true });
+        else if (alvo) alvo.focus();
+      }
+      if (cal.aberto && calEl.scrollIntoView) calEl.scrollIntoView({ block: 'nearest' });
     }
     if (cal) {
       cal.dias.addEventListener('click', function (e) {
         var b = e.target.closest ? e.target.closest('button[data-dia]') : null;
         if (!b) return;
         var n = +b.getAttribute('data-dia');
-        escolherDia(n, false, !(cal.aberto && n === cal.sel)); // tocar outra vez no mesmo dia fecha
+        escolherDia(n, true, true); // amplia o dia
+      });
+      cal.diaAnt.addEventListener('click', function () { escolherDia(cal.sel - 1, false, true); });
+      cal.diaSeg.addEventListener('click', function () { escolherDia(cal.sel + 1, false, true); });
+      cal.pop.addEventListener('animationend', function (e) {
+        if (e.target === cal.pop && calEl.classList.contains('saindo')) {
+          calEl.classList.remove('zoom');
+          calEl.classList.remove('saindo');
+          cal.pop.hidden = true;
+        }
       });
       cal.fechar.addEventListener('click', function () { escolherDia(cal.sel, true, false); });
       calEl.addEventListener('keydown', function (e) {
