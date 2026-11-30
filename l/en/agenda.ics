@@ -707,6 +707,25 @@ URL:https://www.cm-pvarzim.pt/eventos/oficina-de-cozinha-botanica-preparar
  -o-natal/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lavorada de Natal
+DTSTART:20261212T143000Z
+DTEND:20261212T180000Z
+DTSTAMP:20261130T131044Z
+UID:bGF2b3JhZGEtZGUtbmF0YWx8MjAyNi0xMS0zMCAxMzoxMDo0Mw==@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Culture,Workshops and activities
+DESCRIPTION:A Lavorada Mensal no mês de dezembro\, é\, como não poderia
+  deixar de ser\, dedicada ao Natal. Um encontro com a participação espec
+ ial do Coral Ensaio para imbuir de espírito natalício a Biblioteca Munic
+ ipal Rocha Peixoto.\n\nEvent title and description in Portuguese\, as publ
+ ished by the municipality.\n\nMore information: https://www.cm-pvarzim.pt/
+ eventos/lavorada-de-natal/
+LAST-MODIFIED:20261130T131044Z
+LOCATION:Biblioteca Municipal Rocha Peixoto
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/lavorada-de-natal/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Clube de Leituras Marítimas "Livros de Marear"
 DTSTART:20261212T150000Z
 DTEND:20261212T174500Z
