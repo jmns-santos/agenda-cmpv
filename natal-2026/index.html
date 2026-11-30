@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <script>
-  // "+ eventos de Natal a decorrer": a página abre sempre só com o programa do cartaz (interruptor desligado)
+  // "Também na cidade": a página abre sempre só com o programa do cartaz (interruptor desligado)
   document.documentElement.classList.add("sem-tambem");
 </script>
 <title>Cidade Natal '26 — Póvoa de Varzim</title>
@@ -218,7 +218,7 @@
   /* Nota curta por baixo da atividade ("Gratuito" nas atrações; bilhetes no circo) */
   .gratis{margin:3px 0 0;font-size:13.5px;line-height:1.2;color:#f8e6e7;opacity:1;}
   /* "Também na cidade": atividades de Natal da agenda municipal, fora do cartaz */
-  /* Interruptor "+ eventos de Natal a decorrer" (começa desligado): junta ao programa do cartaz os outros eventos de Natal da agenda municipal,
+  /* Interruptor "Também na cidade" (começa desligado): junta ao programa do cartaz os outros eventos de Natal da agenda municipal,
      no mesmo dia e pela mesma ordem. Desligado, esses eventos (e os dias só com eles) ficam escondidos. */
   .filtro-tambem{display:flex;align-items:center;gap:12px;width:100%;margin:-8px 0 24px;padding:10px 14px;border-radius:14px;
     border:1.5px dashed rgba(238,214,126,.6);background:rgba(80,4,12,.2);color:#fff;font-family:var(--texto);text-align:left;cursor:pointer;}
@@ -325,7 +325,7 @@
       <div id="faixa"></div>
       <button type="button" class="filtro-tambem" id="ver-tambem" role="switch" aria-checked="false">
         <span class="interruptor" aria-hidden="true"></span>
-        <span class="ft-tit">+ eventos de Natal a decorrer</span>
+        <span class="ft-tit">Também na cidade</span>
       </button>
 
       <article class="dia">
@@ -980,7 +980,7 @@
     });
   }
 
-  /* ---------- "+ eventos de Natal a decorrer" (interruptor de "Também na cidade") ---------- */
+  /* ---------- "Também na cidade" (interruptor) ---------- */
   var btnTambem = document.getElementById("ver-tambem");
   // Dias que só têm eventos de "Também na cidade": desaparecem por inteiro quando estes estão escondidos
   Array.prototype.forEach.call(document.querySelectorAll("#v-programa .dia"), function(d){
