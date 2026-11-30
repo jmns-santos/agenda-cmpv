@@ -470,7 +470,9 @@
   }
   .cal-voltar:hover { border-color: var(--botao); }
   .cal-voltar svg { width: 1.1rem; height: 1.1rem; flex: none; color: var(--titulo); }
+  .cal-voltar-rot { flex: none; color: var(--cinza); font-weight: 600; }
   .cal-voltar-mes { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  @media (max-width: 26rem) { .cal-voltar-rot { display: none; } }
   .cal-dia-cab { display: flex; align-items: center; gap: .75rem; margin: .8rem 0 .15rem; }
   .cal-dia-num {
     flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 3.3rem; height: 3.3rem; padding: 0 .35rem;
@@ -832,7 +834,7 @@
         </div>
         <div class="cal-pop" role="region" aria-labelledby="cal-dia-titulo" hidden>
           <div class="cal-pop-cabeca">
-            <button type="button" class="cal-voltar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span class="apenas-leitor">{{T:cal_voltar}}: </span><span class="cal-voltar-mes"></span></button>
+            <button type="button" class="cal-voltar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 5l-7 7 7 7"/></svg><span class="cal-voltar-rot" aria-hidden="true">{{T:cal_voltar}}</span><span class="apenas-leitor">{{T:cal_voltar}}: </span><span class="cal-voltar-mes"></span></button>
             <button type="button" class="cal-nav cal-nav-dia" data-passo="-1" aria-label="{{T:cal_dia_anterior}}">‹</button>
             <button type="button" class="cal-nav cal-nav-dia" data-passo="1" aria-label="{{T:cal_dia_seguinte}}">›</button>
           </div>
@@ -1186,6 +1188,14 @@
     var modeloAmanha = listaEl.getAttribute('data-amanha') || '';
     var modeloDias = listaEl.getAttribute('data-dias') || '';
     var textoCurso = listaEl.getAttribute('data-curso') || '';
+    // Em português, dentro da semana corrente diz-se antes o dia ("Esta Quinta-feira"): mais fácil de situar que a contagem.
+    var ehPt = /^pt/i.test(document.documentElement.getAttribute('lang') || 'pt');
+    var DIAS_SEMANA_PT = ['Domingo', 'Segunda-feira', 'Terça-feira', 'Quarta-feira', 'Quinta-feira', 'Sexta-feira', 'Sábado'];
+    function diaEstaSemanaPt(diaN) {
+      var dSemana = new Date(diaN * 86400000).getUTCDay();
+      var artigo = (dSemana === 0 || dSemana === 6) ? 'Este' : 'Esta';
+      return artigo + ' ' + DIAS_SEMANA_PT[dSemana];
+    }
 
     var itens = [];
     var linhas = listaEl.querySelectorAll('li[data-idx]');
@@ -1215,7 +1225,8 @@
         if (falta < 0) { et.className = 'etiqueta etiqueta-curso'; et.textContent = textoCurso; }
         else {
           et.className = 'etiqueta etiqueta-dias' + (falta === 0 ? ' etiqueta-hoje' : '');
-          et.textContent = falta === 0 ? modeloHoje : (falta === 1 ? modeloAmanha : modeloDias.replace('{n}', String(falta)));
+          et.textContent = falta === 0 ? modeloHoje : (falta === 1 ? modeloAmanha :
+            (ehPt && falta <= 6 ? diaEstaSemanaPt(it.dIni) : modeloDias.replace('{n}', String(falta))));
         }
       }
       it.ct = (li.style.getPropertyValue('--ct') || '').trim();

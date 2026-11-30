@@ -1224,6 +1224,10 @@ def _data_curta(dt):
     return dt.strftime("%d/%m/%Y %H:%M")
 
 
+# weekday() da data: 0=segunda ... 6=domingo
+_DIAS_SEMANA_PT = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
+
+
 def _ultimo_dia(inicio, fim):
     """Último dia (em Lisboa) em que o evento decorre; um fim às 00:00 conta para o dia anterior."""
     fim_local = fim.astimezone(LISBOA)
@@ -1266,10 +1270,16 @@ def secao_proximos(proximos, t, agora=None):
                 quando = _data_curta(inicio)
             # "Faltam x dias": calculado aqui e acertado no navegador (a página só é refeita de 4 em 4 h)
             dias = p.get("dias", 0)
+            eh_pt = t.get("html_lang", "pt-PT").startswith("pt")
             if dias == 0:
                 texto_dias = t["dias_hoje"]
             elif dias == 1:
                 texto_dias = t["dias_amanha"]
+            elif eh_pt and 2 <= dias <= 6:
+                # Dentro da semana corrente diz-se antes o dia ("Esta Quinta-feira") que a contagem.
+                nome_dia = _DIAS_SEMANA_PT[inicio.astimezone(LISBOA).weekday()]
+                artigo = "Este" if nome_dia in ("sábado", "domingo") else "Esta"
+                texto_dias = "{} {}".format(artigo, nome_dia.capitalize())
             else:
                 texto_dias = t["dias_faltam"].format(n=dias)
             etiqueta_curso = '<span class="etiqueta etiqueta-dias{}">{}</span>'.format(

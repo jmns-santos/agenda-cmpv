@@ -119,7 +119,7 @@
    "em_curso": "Em curso",
    "dias_hoje": "Hoje",
    "dias_amanha": "Amanhã",
-   "dias_faltam": "{n} dias até ao evento",
+   "dias_faltam": "Daqui a {n} dias",
    "ate_data": "Até {data}",
    "ate_hora": "Até às {hora}",
    "anterior": "Anterior",
