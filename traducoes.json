@@ -145,12 +145,10 @@
       "cal_ver_curso": "Ver também os eventos em curso ({n})",
       "tipos_n": "{n} tipos",
       "redes_rotulo": "Redes e aplicação",
-      "redes_site": "Agenda municipal",
+      "redes_site": "Agenda municipal no site da Câmara Municipal da Póvoa de Varzim",
       "redes_instagram": "Instagram da Câmara Municipal da Póvoa de Varzim",
       "redes_whatsapp": "Partilhar a aplicação",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Consultar no site da Câmara",
-      "redes_site_subscrever": "Subscrever no calendário"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "en": {
       "nome": "English",
@@ -367,12 +365,10 @@
       "cal_ver_curso": "Also see ongoing events ({n})",
       "tipos_n": "{n} types",
       "redes_rotulo": "Links",
-      "redes_site": "Municipal agenda",
+      "redes_site": "Municipal events calendar on the Póvoa de Varzim Municipal Council website",
       "redes_instagram": "Póvoa de Varzim Municipal Council Instagram",
       "redes_whatsapp": "Share the app",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "View on the Council website",
-      "redes_site_subscrever": "Subscribe in your calendar"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "es": {
       "nome": "Español",
@@ -589,12 +585,10 @@
       "cal_ver_curso": "Ver también los eventos en curso ({n})",
       "tipos_n": "{n} tipos",
       "redes_rotulo": "Enlaces",
-      "redes_site": "Agenda municipal",
+      "redes_site": "Agenda municipal en el sitio web del Ayuntamiento de Póvoa de Varzim",
       "redes_instagram": "Instagram del Ayuntamiento de Póvoa de Varzim",
       "redes_whatsapp": "Compartir la aplicación",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Consultar en el sitio del Ayuntamiento",
-      "redes_site_subscrever": "Suscribirse en su calendario"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "it": {
       "nome": "Italiano",
@@ -811,12 +805,10 @@
       "cal_ver_curso": "Vedi anche gli eventi in corso ({n})",
       "tipos_n": "{n} tipi",
       "redes_rotulo": "Collegamenti",
-      "redes_site": "Agenda comunale",
+      "redes_site": "Agenda comunale sul sito del Comune di Póvoa de Varzim",
       "redes_instagram": "Instagram del Comune di Póvoa de Varzim",
       "redes_whatsapp": "Condividi l'app",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Consulta sul sito del Comune",
-      "redes_site_subscrever": "Iscriviti nel tuo calendario"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "fr": {
       "nome": "Français",
@@ -1033,12 +1025,10 @@
       "cal_ver_curso": "Voir aussi les événements en cours ({n})",
       "tipos_n": "{n} types",
       "redes_rotulo": "Liens",
-      "redes_site": "Agenda municipal",
+      "redes_site": "Agenda municipal sur le site de la Mairie de Póvoa de Varzim",
       "redes_instagram": "Instagram de la Mairie de Póvoa de Varzim",
       "redes_whatsapp": "Partager l'application",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Consulter sur le site de la Mairie",
-      "redes_site_subscrever": "S’abonner dans votre calendrier"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "de": {
       "nome": "Deutsch",
@@ -1255,12 +1245,10 @@
       "cal_ver_curso": "Auch laufende Veranstaltungen ansehen ({n})",
       "tipos_n": "{n} Arten",
       "redes_rotulo": "Links",
-      "redes_site": "Städtische Agenda",
+      "redes_site": "Veranstaltungskalender auf der Website der Stadtverwaltung Póvoa de Varzim",
       "redes_instagram": "Instagram der Stadtverwaltung Póvoa de Varzim",
       "redes_whatsapp": "App teilen",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Auf der Website der Stadtverwaltung ansehen",
-      "redes_site_subscrever": "Im Kalender abonnieren"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "zh": {
       "nome": "中文",
@@ -1477,12 +1465,10 @@
       "cal_ver_curso": "另请查看进行中的活动（{n}）",
       "tipos_n": "{n} 种类型",
       "redes_rotulo": "相关链接",
-      "redes_site": "市政日程",
+      "redes_site": "波瓦德瓦尔津市政厅网站上的市政活动日程",
       "redes_instagram": "波瓦德瓦尔津市政厅 Instagram",
       "redes_whatsapp": "分享应用程式",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "在市政厅网站上查看",
-      "redes_site_subscrever": "在日历中订阅"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "ja": {
       "nome": "日本語",
@@ -1699,12 +1685,10 @@
       "cal_ver_curso": "開催中のイベントも見る（{n}）",
       "tipos_n": "{n} 種類",
       "redes_rotulo": "関連リンク",
-      "redes_site": "市の行事予定",
+      "redes_site": "ポヴォア・デ・ヴァルジン市役所ウェブサイトの市のイベント情報",
       "redes_instagram": "ポヴォア・デ・ヴァルジン市役所のInstagram",
       "redes_whatsapp": "アプリを共有",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "市役所のウェブサイトで見る",
-      "redes_site_subscrever": "カレンダーで購読する"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "nl": {
       "nome": "Nederlands",
@@ -1921,12 +1905,10 @@
       "cal_ver_curso": "Bekijk ook lopende evenementen ({n})",
       "tipos_n": "{n} soorten",
       "redes_rotulo": "Links",
-      "redes_site": "Gemeentelijke agenda",
+      "redes_site": "Gemeentelijke agenda op de website van de gemeente Póvoa de Varzim",
       "redes_instagram": "Instagram van de gemeente Póvoa de Varzim",
       "redes_whatsapp": "Deel de app",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Bekijken op de gemeentewebsite",
-      "redes_site_subscrever": "Abonneren in uw agenda"
+      "categoria_sub": "Póvoa de Varzim"
     },
     "pl": {
       "nome": "Polski",
@@ -2143,12 +2125,10 @@
       "cal_ver_curso": "Zobacz też trwające wydarzenia ({n})",
       "tipos_n": "Typy: {n}",
       "redes_rotulo": "Linki",
-      "redes_site": "Agenda miejska",
+      "redes_site": "Kalendarz wydarzeń na stronie Urzędu Miasta Póvoa de Varzim",
       "redes_instagram": "Instagram Urzędu Miasta Póvoa de Varzim",
       "redes_whatsapp": "Udostępnij aplikację",
-      "categoria_sub": "Póvoa de Varzim",
-      "redes_site_consultar": "Zobacz na stronie Urzędu Miasta",
-      "redes_site_subscrever": "Subskrybuj w kalendarzu"
+      "categoria_sub": "Póvoa de Varzim"
     }
   }
 }
