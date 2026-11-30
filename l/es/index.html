@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-p7HDyAv+QKN3QNFcqMT6ZdZz+Q6e8KFmpf5sfJF7J5A=' 'sha256-txa82iFaLo7L9X2JWeUAV241W81Kg8wd07Etvbcp3Fo='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-p7HDyAv+QKN3QNFcqMT6ZdZz+Q6e8KFmpf5sfJF7J5A=' 'sha256-RaM4Gj9OK398FZyqerE8xs9h2g2/nXw3dR0oifTkTAA='; img-src data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Suscríbase a la agenda municipal de Póvoa de Varzim en su calendario: completa, por tema o por tipo de evento.">
 <meta name="theme-color" content="#0a3a52">
@@ -111,7 +111,7 @@
   .marca { display: flex; align-items: center; gap: .8rem 1.6rem; min-width: 0; }
   .marca > div { min-width: 0; }
   .marca h1 { line-height: 1.15; }
-  .marca-sub { display: block; font-size: .48em; font-weight: 600; color: var(--cinza); letter-spacing: .01em; }
+  .marca-sub { display: block; font-size: .48em; font-weight: 600; color: rgba(255, 255, 255, .75); letter-spacing: .01em; }
   @media (max-width: 40rem) {
     .marca { flex-wrap: wrap; gap: .7rem; }
   }
@@ -155,6 +155,16 @@
   }
   .redes-link:hover { background: rgba(255, 255, 255, .22); }
   .redes-link svg { width: 1.2rem; height: 1.2rem; }
+  .menu-agenda { position: relative; }
+  .menu-agenda summary { list-style: none; }
+  .menu-agenda summary::-webkit-details-marker { display: none; }
+  .menu-agenda[open] summary { background: rgba(255, 255, 255, .22); }
+  .menu-agenda ul {
+    position: absolute; right: 0; top: calc(100% + .35rem); z-index: 20; min-width: 13rem; margin: 0; padding: .35rem; list-style: none;
+    background: var(--cartao); color: var(--tinta); border: 1px solid var(--linha); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .2);
+  }
+  .menu-agenda li a { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; padding: .3rem .6rem; border-radius: 7px; text-decoration: none; font-size: .95rem; color: var(--tinta); }
+  .menu-agenda li a:hover { background: var(--mar-claro); }
 
   .sugestao { background: var(--mar-claro); }
   .sugestao .largura { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding-top: .4rem; padding-bottom: .4rem; }
@@ -791,9 +801,15 @@
       </div>
     </div>
     <div class="redes" role="group" aria-label="Enlaces">
-      <a class="redes-link" href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal" target="_blank" rel="noopener" aria-label="Agenda municipal en el sitio web del Ayuntamiento de Póvoa de Varzim">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
-      </a>
+      <details class="menu-agenda">
+        <summary class="redes-link" aria-label="Agenda municipal">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9s1.3-6.4 3.8-9Z"/></svg>
+        </summary>
+        <ul>
+          <li><a href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal" target="_blank" rel="noopener">Consultar en el sitio del Ayuntamiento</a></li>
+          <li><a href="#t-subscrever">Suscribirse en su calendario</a></li>
+        </ul>
+      </details>
       <a class="redes-link" href="https://www.instagram.com/cmpvarzim?cnvx=MTh2enNldXg5NHk1YQ==" target="_blank" rel="noopener" aria-label="Instagram del Ayuntamiento de Póvoa de Varzim">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
       </a>
@@ -1718,7 +1734,7 @@
   <a class="botao botao-adicionar-um so-outlook" href="https://outlook.office.com/calendar/0/deeplink/compose?path=/calendar/action/compose&amp;rru=addevent&amp;subject=Espet%C3%A1culo%20de%20dan%C3%A7a%20%22Behind%20the%20Mirror%22&amp;startdt=2026-12-20T21%3A00%3A00Z&amp;enddt=2026-12-20T22%3A45%3A00Z&amp;allday=false&amp;location=Pavilh%C3%A3o%20Municipal&amp;body=A%20AM%20Dance%20Studio%20leva%20a%20cena%20%22Behind%20the%20Mirror%22%2C%20no%20dia%2020%20dezembro%2C%20%C3%A0s%2021h00%2C%20no%20Pavilh%C3%A3o%20Municipal.%0A%0AT%C3%ADtulo%20y%20descripci%C3%B3n%20del%20evento%20en%20portugu%C3%A9s%2C%20tal%20como%20los%20publica%20el%20municipio.%0A%0AM%C3%A1s%20informaci%C3%B3n%3A%20https%3A//www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirror/" target="_blank" rel="noopener noreferrer" aria-label="Añadir: Espetáculo de dança &quot;Behind the Mirror&quot; (Outlook)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg><span>Añadir</span></a>
   <a class="botao botao-adicionar-um so-apple so-outro" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0APRODID%3A-//P%C3%B3voa%20de%20Varzim//Agenda%20Municipal//PT%0D%0AVERSION%3A2.0%0D%0ACALSCALE%3AGREGORIAN%0D%0ABEGIN%3AVEVENT%0D%0ASUMMARY%3AEspet%C3%A1culo%20de%20dan%C3%A7a%20%22Behind%20the%20Mirror%22%0D%0ADTSTART%3A20261220T210000Z%0D%0ADTEND%3A20261220T224500Z%0D%0ADTSTAMP%3A20261117T110047Z%0D%0AUID%3AZXNwZXRhY3Vsby1kZS1kYW5jYS1iZWhpbmQtdGhlLW1pcnJvcnwyMDI2LTExLTE3IDExOj%0D%0A%20AwOjE4%40agenda.cm-pvarzim.pt%0D%0ACATEGORIES%3ACultura%2CEspect%C3%A1culos%0D%0ADESCRIPTION%3AA%20AM%20Dance%20Studio%20leva%20a%20cena%20%22Behind%20the%20Mirror%22%5C%2C%20no%20dia%2020%20%0D%0A%20dezembro%5C%2C%20%C3%A0s%2021h00%5C%2C%20no%20Pavilh%C3%A3o%20Municipal.%5Cn%5CnT%C3%ADtulo%20y%20descripci%C3%B3n%20d%0D%0A%20el%20evento%20en%20portugu%C3%A9s%5C%2C%20tal%20como%20los%20publica%20el%20municipio.%5Cn%5CnM%C3%A1s%20infor%0D%0A%20maci%C3%B3n%3A%20https%3A//www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-%0D%0A%20mirror/%0D%0ALAST-MODIFIED%3A20261117T110047Z%0D%0ALOCATION%3APavilh%C3%A3o%20Municipal%0D%0ATRANSP%3ATRANSPARENT%0D%0AURL%3Ahttps%3A//www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirro%0D%0A%20r/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="evento.ics" aria-label="Añadir: Espetáculo de dança &quot;Behind the Mirror&quot;"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg><span>Añadir</span></a>
 </li>
-<li class="item-proximo" data-idx="52" data-tema="cultura" data-tipo="cinema" data-fim="2026-12-30T22:45:00+00:00" data-dini="2026-12-30" data-dfim="2026-12-30" data-busca="Cinema &quot;Coyote Vs. Acme&quot; Cine-Teatro Garrett Cultura Cine 30/12/2026 18:00 Cultura Cinema" style="--ct: #8e1b4f; --cp: #6a3fb5">
+<li class="item-proximo" data-idx="52" data-tema="cultura" data-tipo="cinema" data-janela="1" data-fim="2026-12-30T22:45:00+00:00" data-dini="2026-12-30" data-dfim="2026-12-30" data-busca="Cinema &quot;Coyote Vs. Acme&quot; Cine-Teatro Garrett Cultura Cine 30/12/2026 18:00 Cultura Cinema" style="--ct: #8e1b4f; --cp: #6a3fb5">
   <span class="marcar-coluna">
     <input type="checkbox" class="marcar-evento" id="proximo-52" aria-label="Seleccionar: Cinema &quot;Coyote Vs. Acme&quot;">
   </span>
@@ -2355,8 +2371,8 @@
     });
   }
 
-  // Fechar o menu de línguas ao clicar fora ou com Esc.
-  var menus = document.querySelectorAll('.linguas');
+  // Fechar o menu de línguas (ou o da agenda municipal) ao clicar fora ou com Esc.
+  var menus = document.querySelectorAll('.linguas, .menu-agenda');
   document.addEventListener('click', function (e) {
     for (var i = 0; i < menus.length; i++) if (menus[i].open && !menus[i].contains(e.target)) menus[i].open = false;
   });
@@ -2366,6 +2382,14 @@
       if (menus[i].open) { menus[i].open = false; menus[i].querySelector('summary').focus(); }
     }
   });
+
+  // Fechar o menu da agenda municipal assim que se escolhe uma das opções (consultar/subscrever).
+  var menuAgenda = document.querySelector('.menu-agenda');
+  if (menuAgenda) {
+    menuAgenda.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { menuAgenda.open = false; });
+    });
+  }
 
   // Copiar link.
   var estado = document.getElementById('estado');
