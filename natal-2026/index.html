@@ -305,17 +305,25 @@
     /* Programa em grelha (não em colunas de jornal): colunas de jornal enchem a 1ª coluna toda antes
        de passar à 2ª, o que baralha a ordem cronológica (ex.: 29 nov., 7 dez. e 20 dez. a aparecer
        lado a lado). A grelha lê-se em linha, pela ordem natural das datas. */
-    #v-programa{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:24px 36px;align-items:start;}
+    #v-programa{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:24px 36px;align-items:stretch;}
     #v-programa #faixa,#v-programa .filtro-tambem{grid-column:1/-1;}
     #v-programa #faixa{margin-bottom:10px;}
     #v-programa .filtro-tambem{max-width:720px;margin-left:auto;margin-right:auto;margin-top:-18px;}
     #v-programa .dia{margin:0;background:rgba(0,0,0,.18);border:1px solid rgba(238,214,126,.22);border-radius:14px;padding:20px 22px;}
     /* 29 de novembro é a inauguração: muito mais conteúdo do que qualquer outro dia, por isso ocupa
-       a largura toda e organiza os seus próprios locais em colunas, em vez de ficar uma coluna
-       estreitíssima e muito mais alta que as restantes. Tal como #v-programa, usa auto-fit: tantas
-       colunas quantas couberem confortavelmente, crescendo com o ecrã em vez de parar nalgum ponto. */
-    #v-programa .dia:first-of-type{grid-column:1/-1;margin-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 32px;}
-    #v-programa .dia:first-of-type>.data-dia{grid-column:1/-1;}
+       a largura toda e reparte os seus locais em colunas. Aqui usam-se colunas de texto (e não
+       grelha): os locais têm alturas muito diferentes (Praça do Almada tem 2 atividades, Roda Gigante
+       só uma linha) e numa grelha cada linha fica da altura do local mais alto, deixando buracos
+       vazios por baixo dos curtos. As colunas encaixam os locais uns por baixo dos outros, sem
+       buracos. Dentro do mesmo dia não há ordem cronológica a baralhar. Máximo 3 colunas: com mais,
+       o bloco mais alto (Praça do Almada) dita a altura e a última coluna ficava vazia. */
+    #v-programa .dia:first-of-type{grid-column:1/-1;margin-top:0;columns:280px 3;column-gap:32px;column-rule:1px solid rgba(238,214,126,.14);}
+    #v-programa .dia:first-of-type>.data-dia{column-span:all;margin-bottom:14px;}
+    #v-programa .dia:first-of-type .local-grupo{break-inside:avoid;margin:0;padding-bottom:16px;}
+    /* Cartões da mesma linha ficam com a mesma altura (align-items:stretch): linhas certinhas em vez
+       de cartões a acabar cada um a sua altura. Hifenização evita os buracos do texto justificado
+       em colunas estreitas. */
+    .item .desc{-webkit-hyphens:auto;hyphens:auto;}
     /* Dos 860px (tablet) aos 1760px (largura máxima da página), tudo cresce em contínuo — gap,
        padding dos cartões e letra — em vez de saltar de repente num ponto de quebra único.
        Fórmula: clamp(valor-860, interpolação linear até 1760, valor-1760). Verdadeiramente
