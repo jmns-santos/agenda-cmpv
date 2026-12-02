@@ -286,11 +286,12 @@
     .pagina{max-width:640px;box-shadow:0 0 60px rgba(0,0,0,.35);}
   }
   html.embed .pagina{box-shadow:none;max-width:100%;}
-  /* Computador: largura contida (não estica de ponta a ponta), separadores e faixa centrados com o
-     cartaz, Programa em colunas e Horários com a lista de espaços ao lado do painel. */
+  /* Computador: a página ocupa o ecrã (não fica uma caixa estreita centrada no vermelho), só o
+     cartaz do topo mantém a moldura de cartaz. Programa em colunas e Horários com a lista de
+     espaços ao lado do painel. */
   @media (min-width:860px){
-    .pagina,html.embed .pagina{max-width:1080px;}
-    main{padding:0 36px;}
+    .pagina,html.embed .pagina{max-width:min(1760px,96vw);}
+    main{padding:0 clamp(28px,3.4vw,72px);}
     .nav-topo{max-width:820px;margin:0 auto;width:100%;}
     .nav .lig-agenda{flex-direction:row;gap:8px;padding:4px 16px;font-size:14.5px;}
     .redes{max-width:820px;margin:0 auto;width:100%;}
@@ -303,13 +304,30 @@
       mask-image:linear-gradient(to top,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
       mask-composite:intersect;}
     .sec-titulo{font-size:34px;}
-    #v-programa{column-count:2;column-gap:44px;}
-    #v-programa #faixa{column-span:all;-webkit-column-span:all;margin-bottom:10px;}
-    #v-programa .filtro-tambem{column-span:all;-webkit-column-span:all;max-width:720px;margin-left:auto;margin-right:auto;margin-top:-18px;}
-    #v-programa .dia{break-inside:avoid;-webkit-column-break-inside:avoid;}
+    /* Programa em grelha (não em colunas de jornal): colunas de jornal enchem a 1ª coluna toda antes
+       de passar à 2ª, o que baralha a ordem cronológica (ex.: 29 nov., 7 dez. e 20 dez. a aparecer
+       lado a lado). A grelha lê-se em linha, pela ordem natural das datas. */
+    #v-programa{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:24px 36px;align-items:start;}
+    #v-programa #faixa,#v-programa .filtro-tambem{grid-column:1/-1;}
+    #v-programa #faixa{margin-bottom:10px;}
+    #v-programa .filtro-tambem{max-width:720px;margin-left:auto;margin-right:auto;margin-top:-18px;}
+    #v-programa .dia{margin:0;background:rgba(0,0,0,.18);border:1px solid rgba(238,214,126,.22);border-radius:14px;padding:20px 22px;}
+    /* 29 de novembro é a inauguração: muito mais conteúdo do que qualquer outro dia, por isso ocupa
+       a largura toda e organiza os seus próprios locais em colunas, em vez de ficar uma coluna
+       estreitíssima e muito mais alta que as restantes. Tal como #v-programa, usa auto-fit: tantas
+       colunas quantas couberem confortavelmente, crescendo com o ecrã em vez de parar nalgum ponto. */
+    #v-programa .dia:first-of-type{grid-column:1/-1;margin-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 32px;}
+    #v-programa .dia:first-of-type>.data-dia{grid-column:1/-1;}
   }
-  @media (min-width:1180px){
-    #v-programa{column-count:3;}
+  /* Ecrãs muito largos: mais do que mais colunas, a informação também cresce um pouco —
+     cartões e letra maiores em vez de ficarem mais pequenos a espalhar-se pelo espaço. */
+  @media (min-width:1400px){
+    #v-programa{gap:28px 44px;}
+    #v-programa .dia{padding:24px 28px;}
+    .data-dia{font-size:28px;}
+    .local-nome{font-size:21px;}
+    .item .titulo{font-size:21px;}
+    .item .desc{font-size:16.5px;}
   }
 </style>
 </head>
