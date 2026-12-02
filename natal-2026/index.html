@@ -292,11 +292,15 @@
     #faixa .faixa{max-width:720px;margin-left:auto;margin-right:auto;}
     #v-horario:not([hidden]){display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:start;max-width:920px;margin:0 auto;}
     #v-horario .painel{margin-top:2px;}
-    /* a cidade no fundo esbate-se também dos lados, como o cartaz do topo */
+    /* a cidade no fundo esbate-se também dos lados, e o banner largo do topo esbate os lados do
+       mesmo jeito: sem isto a foto (com o seu brilho e granulado próprios) destacava-se como um
+       retângulo sobre o vermelho liso da página. */
     .rodape{-webkit-mask-image:linear-gradient(to top,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
       -webkit-mask-composite:source-in;
       mask-image:linear-gradient(to top,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
       mask-composite:intersect;}
+    .cabecalho-caixa{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 8%,#000 92%,transparent 100%);
+      mask-image:linear-gradient(to right,transparent 0,#000 8%,#000 92%,transparent 100%);}
     .sec-titulo{font-size:34px;}
     /* Programa em grelha (não em colunas de jornal): colunas de jornal enchem a 1ª coluna toda antes
        de passar à 2ª, o que baralha a ordem cronológica (ex.: 29 nov., 7 dez. e 20 dez. a aparecer
@@ -312,16 +316,16 @@
        colunas quantas couberem confortavelmente, crescendo com o ecrã em vez de parar nalgum ponto. */
     #v-programa .dia:first-of-type{grid-column:1/-1;margin-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 32px;}
     #v-programa .dia:first-of-type>.data-dia{grid-column:1/-1;}
-  }
-  /* Ecrãs muito largos: mais do que mais colunas, a informação também cresce um pouco —
-     cartões e letra maiores em vez de ficarem mais pequenos a espalhar-se pelo espaço. */
-  @media (min-width:1400px){
-    #v-programa{gap:28px 44px;}
-    #v-programa .dia{padding:24px 28px;}
-    .data-dia{font-size:28px;}
-    .local-nome{font-size:21px;}
-    .item .titulo{font-size:21px;}
-    .item .desc{font-size:16.5px;}
+    /* Dos 860px (tablet) aos 1760px (largura máxima da página), tudo cresce em contínuo — gap,
+       padding dos cartões e letra — em vez de saltar de repente num ponto de quebra único.
+       Fórmula: clamp(valor-860, interpolação linear até 1760, valor-1760). Verdadeiramente
+       ajustável a qualquer largura de ecrã, não só três tamanhos fixos. */
+    #v-programa{gap:clamp(24px,calc(24px + 4 * (100vw - 860px) / 900),28px) clamp(36px,calc(36px + 8 * (100vw - 860px) / 900),44px);}
+    #v-programa .dia{padding:clamp(20px,calc(20px + 4 * (100vw - 860px) / 900),24px) clamp(22px,calc(22px + 6 * (100vw - 860px) / 900),28px);}
+    .data-dia{font-size:clamp(25px,calc(25px + 3 * (100vw - 860px) / 900),28px);}
+    .local-nome{font-size:clamp(19px,calc(19px + 2 * (100vw - 860px) / 900),21px);}
+    .item .titulo{font-size:clamp(20px,calc(20px + 1 * (100vw - 860px) / 900),21px);}
+    .item .desc{font-size:clamp(15.5px,calc(15.5px + 1 * (100vw - 860px) / 900),16.5px);}
   }
 </style>
 </head>
