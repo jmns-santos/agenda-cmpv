@@ -334,6 +334,27 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/historias-com-yoga/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Concerto "A Noite de Natal"
+DTSTART:20261206T110000Z
+DTEND:20261206T120000Z
+DTSTAMP:20261202T120610Z
+UID:Y29uY2VydG8tYS1ub2l0ZS1kZS1uYXRhbHwyMDI2LTEyLTAyIDEyOjA2OjA5@agenda.cm
+ -pvarzim.pt
+CATEGORIES:文化,音乐会
+DESCRIPTION:No dia 6 de dezembro\, às 11h00\, no Diana Bar\, o ciclo FIMP
+ V+ apresenta "A Noite de Natal"\, um concerto especial de Natal pensado pa
+ ra miúdos e graúdos.\n\n门票与报名（葡萄牙语）：\nO espetác
+ ulo é uma produção do Movimento Patrimonial pela Música Portuguesa (MP
+ MP)\, tem a duração aproximada de 40 minutos e a entrada é livre.\n\n
+ 活动标题和说明为葡萄牙语，与市政府发布的内容一致
+ 。\n\n更多信息: https://www.cm-pvarzim.pt/eventos/concerto-a-noite-de
+ -natal/
+LAST-MODIFIED:20261202T120610Z
+LOCATION:Diana-Bar
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-a-noite-de-natal/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cinema "Viana: A Lenda dos Corações de Ouro"
 DTSTART:20261206T153000Z
 DTEND:20261206T171500Z

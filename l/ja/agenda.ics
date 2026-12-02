@@ -483,6 +483,27 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/dia-internacional-do-voluntariado-5/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Concerto "A Noite de Natal"
+DTSTART:20261206T110000Z
+DTEND:20261206T120000Z
+DTSTAMP:20261202T120610Z
+UID:Y29uY2VydG8tYS1ub2l0ZS1kZS1uYXRhbHwyMDI2LTEyLTAyIDEyOjA2OjA5@agenda.cm
+ -pvarzim.pt
+CATEGORIES:文化,コンサート
+DESCRIPTION:No dia 6 de dezembro\, às 11h00\, no Diana Bar\, o ciclo FIMP
+ V+ apresenta "A Noite de Natal"\, um concerto especial de Natal pensado pa
+ ra miúdos e graúdos.\n\nチケット・申し込み（ポルトガル語
+ ）：\nO espetáculo é uma produção do Movimento Patrimonial pela Mús
+ ica Portuguesa (MPMP)\, tem a duração aproximada de 40 minutos e a entra
+ da é livre.\n\nイベントのタイトルと説明は、市が公開し
+ ているポルトガル語のままです。\n\n詳細: https://www.cm-pv
+ arzim.pt/eventos/concerto-a-noite-de-natal/
+LAST-MODIFIED:20261202T120610Z
+LOCATION:Diana-Bar
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-a-noite-de-natal/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cinema "Viana: A Lenda dos Corações de Ouro"
 DTSTART:20261206T153000Z
 DTEND:20261206T171500Z

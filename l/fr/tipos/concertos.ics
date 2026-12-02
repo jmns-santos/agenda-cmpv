@@ -89,6 +89,27 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/deixem-o-pimba-em-paz-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Concerto "A Noite de Natal"
+DTSTART:20261206T110000Z
+DTEND:20261206T120000Z
+DTSTAMP:20261202T120610Z
+UID:Y29uY2VydG8tYS1ub2l0ZS1kZS1uYXRhbHwyMDI2LTEyLTAyIDEyOjA2OjA5@agenda.cm
+ -pvarzim.pt
+CATEGORIES:Culture,Concerts
+DESCRIPTION:No dia 6 de dezembro\, às 11h00\, no Diana Bar\, o ciclo FIMP
+ V+ apresenta "A Noite de Natal"\, um concerto especial de Natal pensado pa
+ ra miúdos e graúdos.\n\nBillets et inscriptions (en portugais) :\nO espe
+ táculo é uma produção do Movimento Patrimonial pela Música Portuguesa
+  (MPMP)\, tem a duração aproximada de 40 minutos e a entrada é livre.\n
+ \nTitre et description de l'événement en portugais\, tels que publiés p
+ ar la municipalité.\n\nPlus d'informations: https://www.cm-pvarzim.pt/eve
+ ntos/concerto-a-noite-de-natal/
+LAST-MODIFIED:20261202T120610Z
+LOCATION:Diana-Bar
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-a-noite-de-natal/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Concerto de Natal dos Centros Ocupacionais
 DTSTART:20261211T143000Z
 DTEND:20261211T170000Z
