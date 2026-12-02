@@ -46,13 +46,8 @@
   }
   .cabecalho{display:block;width:100%;height:auto;position:relative;z-index:1;}
   .cabecalho-caixa{position:relative;z-index:1;}
-  /* Computador: o cartaz do topo fica do tamanho de um cartaz (não ocupa o ecrã todo), centrado,
-     com as margens laterais esbatidas para o vermelho da página. */
-  @media (min-width:860px){
-    .cabecalho-caixa{max-width:clamp(560px,62vw,720px);margin:0 auto;
-      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 10%,#000 90%,transparent 100%);
-      mask-image:linear-gradient(to right,transparent 0,#000 10%,#000 90%,transparent 100%);}
-  }
+  /* Computador: acima dos 860px troca-se para o banner largo (cabecalho-largo.webp), já com a
+     proporção certa para ocupar o ecrã todo, sem caixa de cartaz nem margens laterais. */
   .cabecalho-esbater{width:100%;height:30px;position:relative;z-index:1;background:var(--vermelho);}
   .cabecalho-esbater::before{content:"";position:absolute;inset:0;
     background-image:url("img/cabecalho-fade.png");background-repeat:no-repeat;
@@ -286,9 +281,8 @@
     .pagina{max-width:640px;box-shadow:0 0 60px rgba(0,0,0,.35);}
   }
   html.embed .pagina{box-shadow:none;max-width:100%;}
-  /* Computador: a página ocupa o ecrã (não fica uma caixa estreita centrada no vermelho), só o
-     cartaz do topo mantém a moldura de cartaz. Programa em colunas e Horários com a lista de
-     espaços ao lado do painel. */
+  /* Computador: a página ocupa o ecrã (não fica uma caixa estreita centrada no vermelho), cabeçalho
+     incluído. Programa em colunas e Horários com a lista de espaços ao lado do painel. */
   @media (min-width:860px){
     .pagina,html.embed .pagina{max-width:min(1760px,96vw);}
     main{padding:0 clamp(28px,3.4vw,72px);}
@@ -336,8 +330,11 @@
   <div class="decor" id="decor" aria-hidden="true"></div>
 
   <header class="cabecalho-caixa">
-    <img class="cabecalho" src="img/cabecalho.webp" width="1400" height="951"
-         alt="Câmara Municipal da Póvoa de Varzim. É bom viver aqui! Póvoa de Varzim, Cidade Natal '26, 29 novembro a 9 janeiro">
+    <picture>
+      <source media="(min-width:860px)" srcset="img/cabecalho-largo.webp">
+      <img class="cabecalho" src="img/cabecalho.webp" width="1400" height="951"
+           alt="Câmara Municipal da Póvoa de Varzim. É bom viver aqui! Póvoa de Varzim, Cidade Natal '26, 29 novembro a 9 janeiro">
+    </picture>
     <div class="cabecalho-esbater" aria-hidden="true"></div>
   </header>
 
