@@ -95,6 +95,7 @@
     line-height:1.15;color:#fff;text-decoration:none;text-align:center;}
   .nav .lig-agenda:hover,.nav .lig-agenda:focus-visible{background:rgba(255,255,255,.1);border-color:var(--dourado);}
   .lig-agenda svg{width:1.2rem;height:1.2rem;flex:none;color:var(--dourado-claro);}
+  .ico-tab{display:none;}
   /* Menu com as 2 ações da agenda municipal (consultar no site oficial / subscrever no
      calendário): um só ponto de entrada, cada ação explícita ao escolher. */
   .menu-agenda{position:relative;flex:0 0 auto;}
@@ -291,19 +292,36 @@
     main{padding:0 var(--lado);}
     /* Barra de navegação numa só linha, alinhada às margens do conteúdo: separadores à esquerda,
        agenda e ligações à direita — em vez de um bloco estreito centrado. */
-    .nav{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:10px var(--lado);}
-    .nav-topo{flex:0 1 auto;}
-    .nav-topo .separadores{display:flex;gap:8px;}
-    .nav .separadores button{padding:4px 22px;}
-    .nav .lig-agenda{flex-direction:row;gap:8px;padding:4px 16px;font-size:14.5px;}
-    .redes{flex:0 0 auto;}
-    .redes-link{flex:0 0 46px;min-height:42px;}
+    /* As 3 opções principais (Programa, Horários, Agenda Municipal) em destaque: botões grandes, em
+       negrito, com ícone e fundo próprio; as ligações (site, Instagram, partilhar) ficam
+       secundárias, mais pequenas, à direita. */
+    .nav{flex-direction:row;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--lado);}
+    .nav-topo{flex:0 1 auto;gap:12px;}
+    .nav-topo .separadores{display:flex;gap:12px;}
+    .nav .separadores button,.nav .lig-agenda{display:inline-flex;flex-direction:row;align-items:center;gap:10px;
+      min-height:56px;padding:0 clamp(20px,2vw,32px);border-radius:14px;border-width:2px;
+      font-size:clamp(16px,calc(16px + 2.5 * (100vw - 860px) / 1060),18.5px);font-weight:700;letter-spacing:.01em;
+      background:rgba(80,4,12,.3);border-color:rgba(238,214,126,.75);}
+    .nav .separadores button:hover,.nav .lig-agenda:hover{background:rgba(80,4,12,.45);border-color:var(--dourado);}
+    .nav .separadores button[aria-selected="true"]{background:var(--dourado);border-color:var(--dourado);color:var(--vermelho-fundo);box-shadow:0 4px 14px rgba(80,4,12,.35);}
+    .ico-tab{display:block;width:1.3em;height:1.3em;flex:none;}
+    .nav .lig-agenda svg{width:1.3em;height:1.3em;}
+    .redes{flex:0 0 auto;gap:8px;}
+    .redes-link{flex:0 0 42px;min-height:42px;}
     #v-horario:not([hidden]){display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(22px,3vw,48px);align-items:start;}
     #v-horario .painel{margin-top:2px;}
-    /* Banner de ponta a ponta; só a base se esbate para o vermelho da página (a faixa de
-       esbatimento do cartaz de telemóvel não serve aqui: tinha as cores do cartaz). */
-    .cabecalho-caixa{-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent 100%);
-      mask-image:linear-gradient(to bottom,#000 82%,transparent 100%);}
+    /* Banner compacto: altura limitada (19% da largura, entre 220 e 340px) para o logotipo não
+       dominar o ecrã e as opções logo abaixo ficarem à vista. A imagem mantém a proporção (não é
+       cortada nem esticada) e é sempre reduzida, nunca ampliada (2172px de largura, chega para
+       ecrãs de alta densidade), por isso fica nítida. Os lados da imagem esbatem-se para o
+       vermelho da página, que tem a mesma cor do fundo do banner. */
+    .cabecalho-caixa{display:flex;justify-content:center;height:clamp(220px,19vw,340px);overflow:hidden;}
+    .cabecalho-caixa picture{display:block;height:100%;}
+    .cabecalho-caixa .cabecalho{height:100%;width:auto;max-width:none;
+      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,#000 80%,transparent 100%);
+      -webkit-mask-composite:source-in;
+      mask-image:linear-gradient(to right,transparent 0,#000 16%,#000 84%,transparent 100%),linear-gradient(to bottom,#000 80%,transparent 100%);
+      mask-composite:intersect;}
     .cabecalho-esbater{display:none;}
     .sec-titulo{font-size:34px;}
     /* Programa em grelha (não em colunas de jornal): colunas de jornal enchem a 1ª coluna toda antes
@@ -349,7 +367,6 @@
     .faixa p{font-size:clamp(16px,calc(16px + 2.5 * (100vw - 860px) / 1060),18.5px);}
     .faixa{padding:14px 20px;}
     .ft-tit{font-size:clamp(16px,calc(16px + 1.5 * (100vw - 860px) / 1060),17.5px);}
-    .nav button,.nav .lig-agenda{font-size:clamp(14.5px,calc(14.5px + 2.0 * (100vw - 860px) / 1060),16.5px);min-height:46px;}
     /* Horários com a mesma escala */
     .espacos{gap:10px;}
     .espaco{padding:13px 16px;gap:5px;}
@@ -387,8 +404,8 @@
   <nav class="nav" aria-label="Programa, horários e agenda" id="nav">
     <div class="nav-topo">
     <div class="separadores" role="tablist" aria-label="Escolha o que ver">
-    <button type="button" role="tab" id="tab-programa" aria-controls="v-programa" aria-selected="true" data-vista="programa">Programa</button>
-    <button type="button" role="tab" id="tab-horario" aria-controls="v-horario" aria-selected="false" tabindex="-1" data-vista="horario">Horários de Funcionamento</button>
+    <button type="button" role="tab" id="tab-programa" aria-controls="v-programa" aria-selected="true" data-vista="programa"><svg class="ico-tab" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5"/><path d="M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5"/></svg>Programa</button>
+    <button type="button" role="tab" id="tab-horario" aria-controls="v-horario" aria-selected="false" tabindex="-1" data-vista="horario"><svg class="ico-tab" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Horários de Funcionamento</button>
     </div>
     <details class="menu-agenda">
       <summary class="lig-agenda" aria-label="Agenda Municipal">
