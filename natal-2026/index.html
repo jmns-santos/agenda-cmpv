@@ -28,6 +28,7 @@
     --script:"Lobster Two",Georgia,serif;
     --texto:"CMPV","Segoe UI",sans-serif;
     --nav-h:96px;
+    --lado:clamp(28px,3vw,64px);
   }
   *{box-sizing:border-box;}
   html{-webkit-text-size-adjust:100%;scrollbar-color:#3a3a3a #1c1c1c;}
@@ -47,7 +48,8 @@
   .cabecalho{display:block;width:100%;height:auto;position:relative;z-index:1;}
   .cabecalho-caixa{position:relative;z-index:1;}
   /* Computador: acima dos 860px troca-se para o banner largo (cabecalho-largo.webp), já com a
-     proporção certa para ocupar o ecrã todo, sem caixa de cartaz nem margens laterais. */
+     proporção certa para ocupar o ecrã todo, sem caixa de cartaz nem margens laterais. O banner
+     foi recolorido para o vermelho do fundo ficar igual ao da página (#c32830). */
   .cabecalho-esbater{width:100%;height:30px;position:relative;z-index:1;background:var(--vermelho);}
   .cabecalho-esbater::before{content:"";position:absolute;inset:0;
     background-image:url("img/cabecalho-fade.png");background-repeat:no-repeat;
@@ -284,31 +286,35 @@
   /* Computador: a página ocupa o ecrã (não fica uma caixa estreita centrada no vermelho), cabeçalho
      incluído. Programa em colunas e Horários com a lista de espaços ao lado do painel. */
   @media (min-width:860px){
-    .pagina,html.embed .pagina{max-width:min(1760px,96vw);}
-    main{padding:0 clamp(28px,3.4vw,72px);}
-    .nav-topo{max-width:820px;margin:0 auto;width:100%;}
+    /* Página de ponta a ponta: sem largura máxima nem sombra lateral (que se via como margem). */
+    .pagina,html.embed .pagina{max-width:none;box-shadow:none;}
+    main{padding:0 var(--lado);}
+    /* Barra de navegação numa só linha, alinhada às margens do conteúdo: separadores à esquerda,
+       agenda e ligações à direita — em vez de um bloco estreito centrado. */
+    .nav{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:10px var(--lado);}
+    .nav-topo{flex:0 1 auto;}
+    .nav-topo .separadores{display:flex;gap:8px;}
+    .nav .separadores button{padding:4px 22px;}
     .nav .lig-agenda{flex-direction:row;gap:8px;padding:4px 16px;font-size:14.5px;}
-    .redes{max-width:820px;margin:0 auto;width:100%;}
-    #faixa .faixa{max-width:720px;margin-left:auto;margin-right:auto;}
-    #v-horario:not([hidden]){display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:start;max-width:920px;margin:0 auto;}
+    .redes{flex:0 0 auto;}
+    .redes-link{flex:0 0 46px;min-height:42px;}
+    #v-horario:not([hidden]){display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(22px,3vw,48px);align-items:start;}
     #v-horario .painel{margin-top:2px;}
-    /* a cidade no fundo esbate-se também dos lados, e o banner largo do topo esbate os lados do
-       mesmo jeito: sem isto a foto (com o seu brilho e granulado próprios) destacava-se como um
-       retângulo sobre o vermelho liso da página. */
-    .rodape{-webkit-mask-image:linear-gradient(to top,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
-      -webkit-mask-composite:source-in;
-      mask-image:linear-gradient(to top,#000 78%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
-      mask-composite:intersect;}
-    .cabecalho-caixa{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 8%,#000 92%,transparent 100%);
-      mask-image:linear-gradient(to right,transparent 0,#000 8%,#000 92%,transparent 100%);}
+    /* Banner de ponta a ponta; só a base se esbate para o vermelho da página (a faixa de
+       esbatimento do cartaz de telemóvel não serve aqui: tinha as cores do cartaz). */
+    .cabecalho-caixa{-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent 100%);
+      mask-image:linear-gradient(to bottom,#000 82%,transparent 100%);}
+    .cabecalho-esbater{display:none;}
     .sec-titulo{font-size:34px;}
     /* Programa em grelha (não em colunas de jornal): colunas de jornal enchem a 1ª coluna toda antes
        de passar à 2ª, o que baralha a ordem cronológica (ex.: 29 nov., 7 dez. e 20 dez. a aparecer
        lado a lado). A grelha lê-se em linha, pela ordem natural das datas. */
-    #v-programa{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:24px 36px;align-items:stretch;}
-    #v-programa #faixa,#v-programa .filtro-tambem{grid-column:1/-1;}
-    #v-programa #faixa{margin-bottom:10px;}
-    #v-programa .filtro-tambem{max-width:720px;margin-left:auto;margin-right:auto;margin-top:-18px;}
+    #v-programa:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px 36px;align-items:stretch;}
+    /* "A seguir" e o interruptor "Também na cidade" na mesma linha, por cima dos cartões: o aviso
+       ocupa as colunas todas menos a última, o interruptor fica à direita, na última. */
+    #v-programa #faixa{grid-column:1/-2;align-self:center;}
+    #v-programa #faixa .faixa{margin:0;}
+    #v-programa .filtro-tambem{grid-column:-2/-1;justify-self:end;align-self:center;width:auto;margin:0;}
     #v-programa .dia{margin:0;background:rgba(0,0,0,.18);border:1px solid rgba(238,214,126,.22);border-radius:14px;padding:20px 22px;}
     /* 29 de novembro é a inauguração: muito mais conteúdo do que qualquer outro dia, por isso ocupa
        a largura toda e reparte os seus locais em colunas. Aqui usam-se colunas de texto (e não
