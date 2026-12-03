@@ -114,6 +114,25 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadixie/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:1.ª Mega Concentração de Concertinas em Argivai
+DTSTART:20261208T143000Z
+DTEND:20261208T173000Z
+DTSTAMP:20261203T174815Z
+UID:MS1hLW1lZ2EtY29uY2VudHJhY2FvLWRlLWNvbmNlcnRpbmFzLWVtLWFyZ2l2YWl8MjAyNi
+ 0xMi0wMyAxNzo0ODoxNA==@agenda.cm-pvarzim.pt
+CATEGORIES:Ciudadanía,Fiestas\, ferias y mercados
+DESCRIPTION:No dia 8 de dezembro\, a Junta de Freguesia de Argivai vai pro
+ mover a 1.ª Mega Concentração de Concertinas\, no Largo do Padrão\, em
+  Argivai.\n\nTítulo y descripción del evento en portugués\, tal como lo
+ s publica el municipio.\n\nMás información: https://www.cm-pvarzim.pt/ev
+ entos/1-a-mega-concentracao-de-concertinas-em-argivai/
+LAST-MODIFIED:20261203T174815Z
+LOCATION:Largo do Padrão\, Argivai
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/1-a-mega-concentracao-de-concertinas
+ -em-argivai/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Festa da Rabanada
 DTSTART:20261213T150000Z
 DTEND:20261213T190000Z
@@ -134,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Fim d'Ano Póvoa de Varzim
 DTSTART:20261231T220000Z
 DTEND:20270101T040000Z
-DTSTAMP:20261130T112634Z
+DTSTAMP:20261203T155016Z
 UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
  -pvarzim.pt
 CATEGORIES:Cultura,Fiestas\, ferias y mercados
@@ -144,7 +163,7 @@ DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
  ipción del evento en portugués\, tal como los publica el municipio.\n\nM
  ás información: https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varz
  im/
-LAST-MODIFIED:20261130T112634Z
+LAST-MODIFIED:20261203T155016Z
 LOCATION:Póvoa Arena
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/

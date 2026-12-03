@@ -36,6 +36,27 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/historias-com-yoga/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Apresentação do livro “A Descolonização e os seus Antecedent
+ es”
+DTSTART:20261211T180000Z
+DTEND:20261211T193000Z
+DTSTAMP:20261203T152337Z
+UID:YXByZXNlbnRhY2FvLWRvLWxpdnJvLWEtZGVzY29sb25pemFjYW8tZS1vcy1zZXVzLWFudG
+ VjZWRlbnRlc3wyMDI2LTEyLTAzIDEyOjU4OjU0@agenda.cm-pvarzim.pt
+CATEGORIES:Cultuur,Literatuur
+DESCRIPTION:No dia 11 de dezembro\, pelas 18h00\, será apresentado\, na s
+ ede da Fundação Dr. Luís Rainha\, o livro "A Descolonização e os seus
+  Antecedentes"\, de José Sá Carneiro.\n\nTitel en beschrijving van het e
+ venement in het Portugees\, zoals gepubliceerd door de gemeente.\n\nMeer i
+ nformatie: https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-desco
+ lonizacao-e-os-seus-antecedentes/
+LAST-MODIFIED:20261203T152337Z
+LOCATION:Sede da Fundação Dr. Luís Rainha\, Rua da Alegria\, n.º 10
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizac
+ ao-e-os-seus-antecedentes/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Clube de Leituras Marítimas "Livros de Marear"
 DTSTART:20261212T150000Z
 DTEND:20261212T174500Z

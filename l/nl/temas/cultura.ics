@@ -172,27 +172,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Teatro "Quando Menos se Espera"
-DTSTART:20261201T213000Z
-DTEND:20261202T233000Z
-DTSTAMP:20261014T135909Z
-UID:dGVhdHJvLXF1YW5kby1tZW5vcy1zZS1lc3BlcmF8MjAyNi0wOS0wNCAwOTozMjowNg==@a
- genda.cm-pvarzim.pt
-CATEGORIES:Cultuur,Theater
-DESCRIPTION:Nos dias 1 e 2 de dezembro\, pelas 21h30\, sobe ao palco do Ci
- ne-Teatro Garrett a peça "Quando Menos se Espera".\n\nKaartjes en inschri
- jving (in het Portugees):\nAs entradas custam 27€ e os bilhetes estão n
- a venda na BOL e no Cine-Teatro Garrett\nKaartjes: https://www.bol.pt/Comp
- rar/Bilhetes/185536-quando_menos_se_espera-cine_teatro_garrett/\n\nTitel e
- n beschrijving van het evenement in het Portugees\, zoals gepubliceerd doo
- r de gemeente.\n\nMeer informatie: https://www.cm-pvarzim.pt/eventos/teatr
- o-quando-menos-se-espera/
-LAST-MODIFIED:20261014T135909Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-quando-menos-se-espera/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cinema "EPiC: Elvis Presley in Concert"
 DTSTART:20261203T214500Z
 DTEND:20261203T233000Z
@@ -238,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:Teatro "Nós"
 DTSTART:20261204T213000Z
 DTEND:20261205T233000Z
-DTSTAMP:20261120T154203Z
+DTSTAMP:20261203T092158Z
 UID:dGVhdHJvLW5vc3wyMDI2LTExLTE3IDExOjE3OjI4@agenda.cm-pvarzim.pt
 CATEGORIES:Cultuur,Theater
 DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
@@ -252,8 +231,8 @@ DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
  Garrett\, BOL\, CTT\, FNAC\, WORTEN.\n\nTitel en beschrijving van het even
  ement in het Portugees\, zoals gepubliceerd door de gemeente.\n\nMeer info
  rmatie: https://www.cm-pvarzim.pt/eventos/teatro-nos/
-LAST-MODIFIED:20261120T154203Z
-LOCATION:Cine-Teatro
+LAST-MODIFIED:20261203T092158Z
+LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-nos/
 END:VEVENT
@@ -464,6 +443,27 @@ LOCATION:Igreja São José de Ribamar
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
  ionais-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Apresentação do livro “A Descolonização e os seus Antecedent
+ es”
+DTSTART:20261211T180000Z
+DTEND:20261211T193000Z
+DTSTAMP:20261203T152337Z
+UID:YXByZXNlbnRhY2FvLWRvLWxpdnJvLWEtZGVzY29sb25pemFjYW8tZS1vcy1zZXVzLWFudG
+ VjZWRlbnRlc3wyMDI2LTEyLTAzIDEyOjU4OjU0@agenda.cm-pvarzim.pt
+CATEGORIES:Cultuur,Literatuur
+DESCRIPTION:No dia 11 de dezembro\, pelas 18h00\, será apresentado\, na s
+ ede da Fundação Dr. Luís Rainha\, o livro "A Descolonização e os seus
+  Antecedentes"\, de José Sá Carneiro.\n\nTitel en beschrijving van het e
+ venement in het Portugees\, zoals gepubliceerd door de gemeente.\n\nMeer i
+ nformatie: https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-desco
+ lonizacao-e-os-seus-antecedentes/
+LAST-MODIFIED:20261203T152337Z
+LOCATION:Sede da Fundação Dr. Luís Rainha\, Rua da Alegria\, n.º 10
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizac
+ ao-e-os-seus-antecedentes/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lavorada de Natal
@@ -789,7 +789,7 @@ BEGIN:VEVENT
 SUMMARY:Fim d'Ano Póvoa de Varzim
 DTSTART:20261231T220000Z
 DTEND:20270101T040000Z
-DTSTAMP:20261130T112634Z
+DTSTAMP:20261203T155016Z
 UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
  -pvarzim.pt
 CATEGORIES:Cultuur,Feesten\, beurzen en markten
@@ -799,7 +799,7 @@ DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
  ijving van het evenement in het Portugees\, zoals gepubliceerd door de gem
  eente.\n\nMeer informatie: https://www.cm-pvarzim.pt/eventos/fim-dano-povo
  a-de-varzim/
-LAST-MODIFIED:20261130T112634Z
+LAST-MODIFIED:20261203T155016Z
 LOCATION:Póvoa Arena
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/

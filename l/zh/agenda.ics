@@ -211,26 +211,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Teatro "Quando Menos se Espera"
-DTSTART:20261201T213000Z
-DTEND:20261202T233000Z
-DTSTAMP:20261014T135909Z
-UID:dGVhdHJvLXF1YW5kby1tZW5vcy1zZS1lc3BlcmF8MjAyNi0wOS0wNCAwOTozMjowNg==@a
- genda.cm-pvarzim.pt
-CATEGORIES:文化,戏剧
-DESCRIPTION:Nos dias 1 e 2 de dezembro\, pelas 21h30\, sobe ao palco do Ci
- ne-Teatro Garrett a peça "Quando Menos se Espera".\n\n门票与报名（
- 葡萄牙语）：\nAs entradas custam 27€ e os bilhetes estão na venda
-  na BOL e no Cine-Teatro Garrett\n门票: https://www.bol.pt/Comprar/Bilhe
- tes/185536-quando_menos_se_espera-cine_teatro_garrett/\n\n活动标题和
- 说明为葡萄牙语，与市政府发布的内容一致。\n\n更多信
- 息: https://www.cm-pvarzim.pt/eventos/teatro-quando-menos-se-espera/
-LAST-MODIFIED:20261014T135909Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-quando-menos-se-espera/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"Ecrãs e videojogos: o que os pais têm mesmo que saber"
 DTSTART:20261203T184500Z
 DTEND:20261203T194500Z
@@ -332,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:Teatro "Nós"
 DTSTART:20261204T213000Z
 DTEND:20261205T233000Z
-DTSTAMP:20261120T154203Z
+DTSTAMP:20261203T092158Z
 UID:dGVhdHJvLW5vc3wyMDI2LTExLTE3IDExOjE3OjI4@agenda.cm-pvarzim.pt
 CATEGORIES:文化,戏剧
 DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
@@ -346,8 +326,8 @@ DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
  t\, BOL\, CTT\, FNAC\, WORTEN.\n\n活动标题和说明为葡萄牙语，
  与市政府发布的内容一致。\n\n更多信息: https://www.cm-pvarz
  im.pt/eventos/teatro-nos/
-LAST-MODIFIED:20261120T154203Z
-LOCATION:Cine-Teatro
+LAST-MODIFIED:20261203T092158Z
+LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-nos/
 END:VEVENT
@@ -458,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Dia Internacional do Voluntariado
 DTSTART:20261205T183000Z
 DTEND:20261205T201500Z
-DTSTAMP:20261125T120829Z
+DTSTAMP:20261203T144615Z
 UID:ZGlhLWludGVybmFjaW9uYWwtZG8tdm9sdW50YXJpYWRvLTV8MjAyNi0xMS0xOCAxNDoyMD
  o1MQ==@agenda.cm-pvarzim.pt
 CATEGORIES:公民生活,纪念与典礼
@@ -467,10 +447,29 @@ DESCRIPTION:O Município da Póvoa de Varzim vai assinalar o Dia Internaci
  uditório Municipal.\n\n活动标题和说明为葡萄牙语，与市政
  府发布的内容一致。\n\n更多信息: https://www.cm-pvarzim.pt/eve
  ntos/dia-internacional-do-voluntariado-5/
-LAST-MODIFIED:20261125T120829Z
-LOCATION:Diana Bar
+LAST-MODIFIED:20261203T144615Z
+LOCATION:Auditório Municipal
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/dia-internacional-do-voluntariado-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:1.ª Jornada do 46.º Plano de Promoção de Atletismo
+DTSTART:20261206T093000Z
+DTEND:20261206T123000Z
+DTSTAMP:20261202T163741Z
+UID:MS1hLWpvcm5hZGEtZG8tNDYtby1wbGFuby1kZS1wcm9tb2Nhby1kZS1hdGxldGlzbW98Mj
+ AyNi0xMS0wNCAxMjoyOToxMg==@agenda.cm-pvarzim.pt
+CATEGORIES:体育,体育赛事
+DESCRIPTION:No dia 6 de dezembro\, às 9h30\, terá lugar a 1.ª jornada d
+ o Plano de Promoção de Atletismo\, no Parque da Cidade.\n\n活动标题
+ 和说明为葡萄牙语，与市政府发布的内容一致。\n\n更多
+ 信息: https://www.cm-pvarzim.pt/eventos/1-a-jornada-do-46-o-plano-de-pro
+ mocao-de-atletismo/
+LAST-MODIFIED:20261202T163741Z
+LOCATION:Parque da Cidade
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/1-a-jornada-do-46-o-plano-de-promoca
+ o-de-atletismo/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Concerto "A Noite de Natal"
@@ -536,6 +535,25 @@ LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/cinema-the-hunger-games-amanhecer-na
  -ceifa/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:1.ª Mega Concentração de Concertinas em Argivai
+DTSTART:20261208T143000Z
+DTEND:20261208T173000Z
+DTSTAMP:20261203T174815Z
+UID:MS1hLW1lZ2EtY29uY2VudHJhY2FvLWRlLWNvbmNlcnRpbmFzLWVtLWFyZ2l2YWl8MjAyNi
+ 0xMi0wMyAxNzo0ODoxNA==@agenda.cm-pvarzim.pt
+CATEGORIES:公民生活,节庆、集市与市场
+DESCRIPTION:No dia 8 de dezembro\, a Junta de Freguesia de Argivai vai pro
+ mover a 1.ª Mega Concentração de Concertinas\, no Largo do Padrão\, em
+  Argivai.\n\n活动标题和说明为葡萄牙语，与市政府发布的
+ 内容一致。\n\n更多信息: https://www.cm-pvarzim.pt/eventos/1-a-meg
+ a-concentracao-de-concertinas-em-argivai/
+LAST-MODIFIED:20261203T174815Z
+LOCATION:Largo do Padrão\, Argivai
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/1-a-mega-concentracao-de-concertinas
+ -em-argivai/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dia da Camisola Poveira
@@ -674,6 +692,27 @@ LOCATION:Igreja São José de Ribamar
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
  ionais-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Apresentação do livro “A Descolonização e os seus Antecedent
+ es”
+DTSTART:20261211T180000Z
+DTEND:20261211T193000Z
+DTSTAMP:20261203T152337Z
+UID:YXByZXNlbnRhY2FvLWRvLWxpdnJvLWEtZGVzY29sb25pemFjYW8tZS1vcy1zZXVzLWFudG
+ VjZWRlbnRlc3wyMDI2LTEyLTAzIDEyOjU4OjU0@agenda.cm-pvarzim.pt
+CATEGORIES:文化,文学
+DESCRIPTION:No dia 11 de dezembro\, pelas 18h00\, será apresentado\, na s
+ ede da Fundação Dr. Luís Rainha\, o livro "A Descolonização e os seus
+  Antecedentes"\, de José Sá Carneiro.\n\n活动标题和说明为葡萄
+ 牙语，与市政府发布的内容一致。\n\n更多信息: https://www
+ .cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizacao-e-os-seus-an
+ tecedentes/
+LAST-MODIFIED:20261203T152337Z
+LOCATION:Sede da Fundação Dr. Luís Rainha\, Rua da Alegria\, n.º 10
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizac
+ ao-e-os-seus-antecedentes/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Oficina de Cozinha Botânica: "Preparar o Natal"
@@ -1128,7 +1167,7 @@ BEGIN:VEVENT
 SUMMARY:Fim d'Ano Póvoa de Varzim
 DTSTART:20261231T220000Z
 DTEND:20270101T040000Z
-DTSTAMP:20261130T112634Z
+DTSTAMP:20261203T155016Z
 UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
  -pvarzim.pt
 CATEGORIES:文化,节庆、集市与市场
@@ -1137,7 +1176,7 @@ DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
   de Fim d’Ano\, no Póvoa Arena\, a partir das 22h00.\n\n活动标题和
  说明为葡萄牙语，与市政府发布的内容一致。\n\n更多信
  息: https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
-LAST-MODIFIED:20261130T112634Z
+LAST-MODIFIED:20261203T155016Z
 LOCATION:Póvoa Arena
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/

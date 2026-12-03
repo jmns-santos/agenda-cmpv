@@ -13,31 +13,10 @@ X-APPLE-CALENDAR-COLOR:#c2185b
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Teatro "Quando Menos se Espera"
-DTSTART:20261201T213000Z
-DTEND:20261202T233000Z
-DTSTAMP:20261014T135909Z
-UID:dGVhdHJvLXF1YW5kby1tZW5vcy1zZS1lc3BlcmF8MjAyNi0wOS0wNCAwOTozMjowNg==@a
- genda.cm-pvarzim.pt
-CATEGORIES:文化,演劇
-DESCRIPTION:Nos dias 1 e 2 de dezembro\, pelas 21h30\, sobe ao palco do Ci
- ne-Teatro Garrett a peça "Quando Menos se Espera".\n\nチケット・申
- し込み（ポルトガル語）：\nAs entradas custam 27€ e os bilhet
- es estão na venda na BOL e no Cine-Teatro Garrett\nチケット: https://
- www.bol.pt/Comprar/Bilhetes/185536-quando_menos_se_espera-cine_teatro_garr
- ett/\n\nイベントのタイトルと説明は、市が公開している
- ポルトガル語のままです。\n\n詳細: https://www.cm-pvarzim.pt/
- eventos/teatro-quando-menos-se-espera/
-LAST-MODIFIED:20261014T135909Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-quando-menos-se-espera/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Teatro "Nós"
 DTSTART:20261204T213000Z
 DTEND:20261205T233000Z
-DTSTAMP:20261120T154203Z
+DTSTAMP:20261203T092158Z
 UID:dGVhdHJvLW5vc3wyMDI2LTExLTE3IDExOjE3OjI4@agenda.cm-pvarzim.pt
 CATEGORIES:文化,演劇
 DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
@@ -51,8 +30,8 @@ DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
   Cine-Teatro Garrett\, BOL\, CTT\, FNAC\, WORTEN.\n\nイベントのタイ
  トルと説明は、市が公開しているポルトガル語のまま
  です。\n\n詳細: https://www.cm-pvarzim.pt/eventos/teatro-nos/
-LAST-MODIFIED:20261120T154203Z
-LOCATION:Cine-Teatro
+LAST-MODIFIED:20261203T092158Z
+LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-nos/
 END:VEVENT
