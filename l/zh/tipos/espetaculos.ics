@@ -53,6 +53,27 @@ URL:https://www.cm-pvarzim.pt/eventos/musical-capuchinho-vermelho-o-musica
  l/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Musical "A Magia do Natal"
+DTSTART:20261215T213000Z
+DTEND:20261215T230000Z
+DTSTAMP:20261204T124706Z
+UID:bXVzaWNhbC1hLW1hZ2lhLWRvLW5hdGFsfDIwMjYtMTItMDQgMTI6NDc6MDU=@agenda.cm
+ -pvarzim.pt
+CATEGORIES:文化,表演
+DESCRIPTION:A Escola de Música da Póvoa de Varzim (EMPV) convida toda a 
+ comunidade a celebrar a magia da época natalícia com o espetáculo «A M
+ agia do Natal – Musical sobre o Natal no Mundo»\, da autoria de José G
+ alvão (História\, Música e Letra).\n\n门票与报名（葡萄牙语）
+ ：\nEntrada: 3 pinheiros (levantamento na Escola de Música da Póvoa de 
+ Varzim).\n\n活动标题和说明为葡萄牙语，与市政府发布的
+ 内容一致。\n\n更多信息: https://www.cm-pvarzim.pt/eventos/musical
+ -a-magia-do-natal/
+LAST-MODIFIED:20261204T124706Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/musical-a-magia-do-natal/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Espetáculo de dança “23:59 (falta um minuto para o Natal)”
 DTSTART:20261216T213000Z
 DTEND:20261216T233000Z

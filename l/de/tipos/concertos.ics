@@ -130,6 +130,49 @@ URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
  ionais-3/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Concerto "Natal num Sopro que te aCorda"
+DTSTART:20261211T180000Z
+DTEND:20261211T193000Z
+DTSTAMP:20261204T120425Z
+UID:Y29uY2VydG8tbmF0YWwtbnVtLXNvcHJvLXF1ZS10ZS1hY29yZGF8MjAyNi0xMi0wNCAxMj
+ owNDoyNQ==@agenda.cm-pvarzim.pt
+CATEGORIES:Kultur,Konzerte
+DESCRIPTION:A Escola de Música convida toda a comunidade a celebrar a ép
+ oca natalícia com o concerto «Natal num Sopro que te aCorda»\, que ter
+ á lugar no dia 11 de dezembro\, às 18h00\, no Auditório Municipal.\n\nT
+ ickets und Anmeldung (auf Portugiesisch):\nA entrada é gratuita\, mediant
+ e convite\, disponível para levantamento na EMPV até à lotação da sal
+ a.\n\nTitel und Beschreibung der Veranstaltung auf Portugiesisch\, wie von
+  der Stadt veröffentlicht.\n\nWeitere Informationen: https://www.cm-pvarz
+ im.pt/eventos/concerto-natal-num-sopro-que-te-acorda/
+LAST-MODIFIED:20261204T120425Z
+LOCATION:Auditório Municipal
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-natal-num-sopro-que-te-acor
+ da/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concerto "Magnificat"
+DTSTART:20261214T213000Z
+DTEND:20261214T233000Z
+DTSTAMP:20261204T123501Z
+UID:Y29uY2VydG8tbWFnbmlmaWNhdHwyMDI2LTEyLTA0IDEyOjM1OjAw@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Kultur,Konzerte
+DESCRIPTION:A Escola de Música da Póvoa de Varzim (EMPV) convida toda a 
+ comunidade a assistir ao concerto "Magnificat"\, da autoria do compositor 
+ norueguês Kim André Arnesen\, que terá lugar no dia 14 de dezembro\, à
+ s 21h30\, na Igreja Matriz.\n\nTickets und Anmeldung (auf Portugiesisch):
+ \nEntrada: 3 pinheiros (levantamento na EMPV)\n\nTitel und Beschreibung de
+ r Veranstaltung auf Portugiesisch\, wie von der Stadt veröffentlicht.\n\n
+ Weitere Informationen: https://www.cm-pvarzim.pt/eventos/concerto-magnific
+ at/
+LAST-MODIFIED:20261204T123501Z
+LOCATION:Igreja Matriz
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-magnificat/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Um concerto à Luz da História”
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z
