@@ -13,28 +13,6 @@ X-APPLE-CALENDAR-COLOR:#6a3fb5
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Cinema "EPiC: Elvis Presley in Concert"
-DTSTART:20261203T214500Z
-DTEND:20261203T233000Z
-DTSTAMP:20261124T092918Z
-UID:Y2luZW1hLWVwaWMtZWx2aXMtcHJlc2xleS1pbi1jb25jZXJ0fDIwMjYtMTEtMjQgMDk6Mj
- k6MTc=@agenda.cm-pvarzim.pt
-CATEGORIES:Cultuur,Film
-DESCRIPTION:No dia 3 de dezembro\, às 21h45\, será exibido\, no Cine-Tea
- tro Garrett\, o filme "EPiC: Elvis Presley in Concert".\n\nKaartjes en ins
- chrijving (in het Portugees):\nEntradas: 4\,00€ (não sócio) 0€ (sóc
- io).\nDesconto para menores de 23 anos: 2€ cada (*até à menor idade es
- tabelecida em cada filme) | Bilhetes à venda no Cine-Teatro Garrett.\n\nT
- itel en beschrijving van het evenement in het Portugees\, zoals gepublicee
- rd door de gemeente.\n\nMeer informatie: https://www.cm-pvarzim.pt/eventos
- /cinema-epic-elvis-presley-in-concert/
-LAST-MODIFIED:20261124T092918Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-epic-elvis-presley-in-concert
- /
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cinema "Viana: A Lenda dos Corações de Ouro"
 DTSTART:20261206T153000Z
 DTEND:20261206T171500Z
