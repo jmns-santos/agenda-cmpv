@@ -154,27 +154,6 @@ URL:https://www.cm-pvarzim.pt/eventos/xiii-encontro-de-musica-coral-da-pov
  oa-de-varzim/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:35 anos da Biblioteca Municipal Rocha Peixoto
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261126T121131Z
-UID:MzUtYW5vcy1kYS1iaWJsaW90ZWNhLW11bmljaXBhbC1yb2NoYS1wZWl4b3RvfDIwMjYtMT
- EtMjYgMTI6MDk6MjY=@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Celebrations and ceremonies
-DESCRIPTION:A Biblioteca Municipal Rocha Peixoto assinala\, no próximo di
- a 30 de novembro\, o 35.º aniversário do atual edifício. Para assinalar
-  a data\, foi preparado um programa que convida a comunidade a viajar\, a 
- escrever e a descobrir o que se esconde por detrás das estantes.\n\nEvent
-  title and description in Portuguese\, as published by the municipality.\n
- \nMore information: https://www.cm-pvarzim.pt/eventos/35-anos-da-bibliotec
- a-municipal-rocha-peixoto/
-LAST-MODIFIED:20261126T121131Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/35-anos-da-biblioteca-municipal-roch
- a-peixoto/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Póvoa de Varzim\, Cidade Natal
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20270110
@@ -211,62 +190,6 @@ LAST-MODIFIED:20261102T155051Z
 LOCATION:Fortaleza de Nossa Senhora da Conceição
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futebol - AD Marco 09 x Varzim
-DTSTART:20261204T200000Z
-DTEND:20261204T214500Z
-DTSTAMP:20261111T031815Z
-UID:varzim-sNrk80fZeITrFGN37LVNqd3IwL2yYPyN6f9g2T7f@maak-agenda.nl@agenda.
- cm-pvarzim.pt
-CATEGORIES:Sport,Varzim matches
-DESCRIPTION:Event title and description in Portuguese\, as published by th
- e municipality.\n\nMore information: https://www.flashscore.pt/equipa/varz
- im/K8O5Kkl7/lista/
-LAST-MODIFIED:20261111T031815Z
-TRANSP:TRANSPARENT
-URL:https://www.flashscore.pt/equipa/varzim/K8O5Kkl7/lista/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Comemorações do Dia Internacional da Pessoa com Deficiência
-DTSTART:20261204T210000Z
-DTEND:20261204T223000Z
-DTSTAMP:20261126T092820Z
-UID:Y29tZW1vcmFjb2VzLWRvLWRpYS1pbnRlcm5hY2lvbmFsLWRhLXBlc3NvYXMtY29tLWRlZm
- ljaWVuY2lhfDIwMjYtMTEtMTkgMTU6NDg6MDg=@agenda.cm-pvarzim.pt
-CATEGORIES:Citizenship,Celebrations and ceremonies
-DESCRIPTION:O Município da Póvoa de Varzim associa-se à APIC – Associ
- ação para a Promoção da Inclusão e Cultura na promoção de uma refle
- xão sobre a autonomia\, a mobilidade e a inclusão das pessoas com defici
- ência motora\, no dia 4 de dezembro\, às 21h00.\n\nEvent title and descr
- iption in Portuguese\, as published by the municipality.\n\nMore informati
- on: https://www.cm-pvarzim.pt/eventos/comemoracoes-do-dia-internacional-da
- -pessoas-com-deficiencia/
-LAST-MODIFIED:20261126T092820Z
-LOCATION:Centro Ocupacional da Lapa
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/comemoracoes-do-dia-internacional-da
- -pessoas-com-deficiencia/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"Deixem o Pimba em Paz"
-DTSTART:20261204T213000Z
-DTEND:20261204T233000Z
-DTSTAMP:20261029T101919Z
-UID:ZGVpeGVtLW8tcGltYmEtZW0tcGF6LTJ8MjAyNi0xMC0wMSAxNDo0OToxOA==@agenda.cm
- -pvarzim.pt
-CATEGORIES:Culture,Concerts
-DESCRIPTION:Esgotada a primeira data anunciada\, o espetáculo volta ao P
- óvoa Arena no dia 5 de dezembro\, às 21h30.\n\nTickets and registration 
- (in Portuguese):\nOs bilhetes estão à venda na BOL.\nTickets: https://ww
- w.bol.pt/Comprar/Bilhetes/183417-deixem_o_pimba_em_paz_povoa_de_varzim-pov
- oa_arena/\n\nEvent title and description in Portuguese\, as published by t
- he municipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/de
- ixem-o-pimba-em-paz-2/
-LAST-MODIFIED:20261029T101919Z
-LOCATION:Póvoa Arena
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/deixem-o-pimba-em-paz-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Teatro "Nós"
