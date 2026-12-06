@@ -95,25 +95,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mercado Vivo com Animadixie
-DTSTART:20261205T100000Z
-DTEND:20261205T130000Z
-DTSTAMP:20261120T124237Z
-UID:bWVyY2Fkby12aXZvLWNvbS1hbmltYWRpeGllfDIwMjYtMTEtMjAgMTI6NDI6MzY=@agend
- a.cm-pvarzim.pt
-CATEGORIES:Kultur,Feste\, Messen und Märkte
-DESCRIPTION:O Mercado Municipal da Póvoa de Varzim recebe\, na manhã de 
- 5 de dezembro\, o grupo AnimaDixie\, num espetáculo musical itinerante es
- pecialmente concebido para celebrar a época natalícia.\n\nTitel und Besc
- hreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt veröffen
- tlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/mercad
- o-vivo-com-animadixie/
-LAST-MODIFIED:20261120T124237Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadixie/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:1.ª Mega Concentração de Concertinas em Argivai
 DTSTART:20261208T143000Z
 DTEND:20261208T173000Z

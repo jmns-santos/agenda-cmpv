@@ -193,29 +193,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Teatro "Nós"
-DTSTART:20261204T213000Z
-DTEND:20261205T233000Z
-DTSTAMP:20261203T092158Z
-UID:dGVhdHJvLW5vc3wyMDI2LTExLTE3IDExOjE3OjI4@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Teatro
-DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
- o Cine-Teatro Garrett\, a peça "Nós"\, pela Companhia Certa.\n\nBigliett
- i e iscrizioni (in portoghese):\nAs entradas custam 7€\, com desconto pa
- ra estudantes\, reformados ou aposentados\, menores de 30 anos e maiores d
- e 65 anos\, desempregados\, pessoas com incapacidade ou deficiência e sur
- dos\, grupo de 8 pessoas ou mais\, famílias numerosas (5 pessoas ou mais)
- : 5€.\nPara sócios e portadores do Cartão de Amigo da Varazim e Associ
- ados da Acapo: 3\,50€.\nOs bilhetes estão à venda no Cine-Teatro Garre
- tt\, BOL\, CTT\, FNAC\, WORTEN.\n\nTitolo e descrizione dell'evento in por
- toghese\, come pubblicati dal comune.\n\nMaggiori informazioni: https://ww
- w.cm-pvarzim.pt/eventos/teatro-nos/
-LAST-MODIFIED:20261203T092158Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-nos/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Natal na Biblioteca
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261230
@@ -234,109 +211,6 @@ LAST-MODIFIED:20261117T163619Z
 LOCATION:Sala infantil e juvenil da Biblioteca Municipal
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:XII Capítulo de Entronização da Confraria dos Sabores Poveiros
-DTSTART:20261205T093000Z
-DTEND:20261205T160000Z
-DTSTAMP:20261105T114516Z
-UID:eGlpLWNhcGl0dWxvLWRlLWVudHJvbml6YWNhby1kYS1jb25mcmFyaWEtZG9zLXNhYm9yZX
- MtcG92ZWlyb3N8MjAyNi0xMS0wNSAxMTo0NDoyNg==@agenda.cm-pvarzim.pt
-CATEGORIES:Turismo,Iniziative e campagne
-DESCRIPTION:A Confraria dos Sabores Poveiros realiza\, no próximo dia 5 d
- e dezembro\, o seu XII Capítulo de Entronização\, uma edição particul
- armente especial\, que assinala também os 15 anos da fundação da instit
- uição\, dedicada à valorização\, preservação e divulgação do patr
- imónio gastronómico e cultural da Póvoa de Varzim.\n\nTitolo e descrizi
- one dell'evento in portoghese\, come pubblicati dal comune.\n\nMaggiori in
- formazioni: https://www.cm-pvarzim.pt/eventos/xii-capitulo-de-entronizacao
- -da-confraria-dos-sabores-poveiros/
-LAST-MODIFIED:20261105T114516Z
-LOCATION:Auditório Municipal | Casa da Juventude | Mapadi
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/xii-capitulo-de-entronizacao-da-conf
- raria-dos-sabores-poveiros/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mercado Vivo com Animadixie
-DTSTART:20261205T100000Z
-DTEND:20261205T130000Z
-DTSTAMP:20261120T124237Z
-UID:bWVyY2Fkby12aXZvLWNvbS1hbmltYWRpeGllfDIwMjYtMTEtMjAgMTI6NDI6MzY=@agend
- a.cm-pvarzim.pt
-CATEGORIES:Cultura,Feste\, fiere e mercati
-DESCRIPTION:O Mercado Municipal da Póvoa de Varzim recebe\, na manhã de 
- 5 de dezembro\, o grupo AnimaDixie\, num espetáculo musical itinerante es
- pecialmente concebido para celebrar a época natalícia.\n\nTitolo e descr
- izione dell'evento in portoghese\, come pubblicati dal comune.\n\nMaggiori
-  informazioni: https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadix
- ie/
-LAST-MODIFIED:20261120T124237Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadixie/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Teatro para bebés “A Árvore das Chupetas”
-DTSTART:20261205T110000Z
-DTEND:20261205T123000Z
-DTSTAMP:20261022T153318Z
-UID:dGVhdHJvLXBhcmEtYmViZXMtYS1hcnZvcmUtZGFzLWNodXBldGFzLTJ8MjAyNi0xMC0yMi
- AxNTowNjowNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Teatro
-DESCRIPTION:No dia 5 de dezembro\, às 11h00\, terá lugar\, no Cine-Teatr
- o Garrett\, teatro para toda a família.\n\nBiglietti e iscrizioni (in por
- toghese):\nBilhetes: 9€.\nBiglietti: https://www.bol.pt/Comprar/Bilhetes
- /187696-a_arvore_das_chupetas_teatro_para_bebes-cine_teatro_garrett/\n\nTi
- tolo e descrizione dell'evento in portoghese\, come pubblicati dal comune.
- \n\nMaggiori informazioni: https://www.cm-pvarzim.pt/eventos/teatro-para-b
- ebes-a-arvore-das-chupetas-2/
-LAST-MODIFIED:20261022T153318Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-para-bebes-a-arvore-das-chupe
- tas-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Histórias com Yoga
-DTSTART:20261205T153000Z
-DTEND:20261205T171500Z
-DTSTAMP:20261026T104129Z
-UID:aGlzdG9yaWFzLWNvbS15b2dhfDIwMjYtMTAtMjYgMTA6NDE6Mjg=@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Letteratura
-DESCRIPTION:O Projeto Luminisca e a Biblioteca Municipal Rocha Peixoto vol
- tam a convidar as famílias a embarcarem numa viagem pelo mundo dos livros
- \, das emoções e do yoga\, no próximo sábado\, 5 de dezembro\, às 15h
- 30.\n\nBiglietti e iscrizioni (in portoghese):\nO número máximo de parti
- cipantes é 30 pessoas\, sendo que inscrição no evento é gratuita\, mas
-  obrigatória\, através dos seguintes meios: email biblioteca@cm-pvarzim.
- pt\; telefone 252 616 000 ou presencialmente na Biblioteca Municipal.\n\nT
- itolo e descrizione dell'evento in portoghese\, come pubblicati dal comune
- .\n\nMaggiori informazioni: https://www.cm-pvarzim.pt/eventos/historias-co
- m-yoga/
-LAST-MODIFIED:20261026T104129Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/historias-com-yoga/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dia Internacional do Voluntariado
-DTSTART:20261205T183000Z
-DTEND:20261205T201500Z
-DTSTAMP:20261203T144615Z
-UID:ZGlhLWludGVybmFjaW9uYWwtZG8tdm9sdW50YXJpYWRvLTV8MjAyNi0xMS0xOCAxNDoyMD
- o1MQ==@agenda.cm-pvarzim.pt
-CATEGORIES:Cittadinanza,Ricorrenze e cerimonie
-DESCRIPTION:O Município da Póvoa de Varzim vai assinalar o Dia Internaci
- onal do Voluntariado a 5 de dezembro com uma cerimónia\, às 15h30\, no A
- uditório Municipal.\n\nTitolo e descrizione dell'evento in portoghese\, c
- ome pubblicati dal comune.\n\nMaggiori informazioni: https://www.cm-pvarzi
- m.pt/eventos/dia-internacional-do-voluntariado-5/
-LAST-MODIFIED:20261203T144615Z
-LOCATION:Auditório Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/dia-internacional-do-voluntariado-5/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:1.ª Jornada do 46.º Plano de Promoção de Atletismo

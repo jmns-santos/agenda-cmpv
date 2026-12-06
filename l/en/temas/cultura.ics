@@ -148,29 +148,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Teatro "Nós"
-DTSTART:20261204T213000Z
-DTEND:20261205T233000Z
-DTSTAMP:20261203T092158Z
-UID:dGVhdHJvLW5vc3wyMDI2LTExLTE3IDExOjE3OjI4@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Theatre
-DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
- o Cine-Teatro Garrett\, a peça "Nós"\, pela Companhia Certa.\n\nTickets 
- and registration (in Portuguese):\nAs entradas custam 7€\, com desconto 
- para estudantes\, reformados ou aposentados\, menores de 30 anos e maiores
-  de 65 anos\, desempregados\, pessoas com incapacidade ou deficiência e s
- urdos\, grupo de 8 pessoas ou mais\, famílias numerosas (5 pessoas ou mai
- s): 5€.\nPara sócios e portadores do Cartão de Amigo da Varazim e Asso
- ciados da Acapo: 3\,50€.\nOs bilhetes estão à venda no Cine-Teatro Gar
- rett\, BOL\, CTT\, FNAC\, WORTEN.\n\nEvent title and description in Portug
- uese\, as published by the municipality.\n\nMore information: https://www.
- cm-pvarzim.pt/eventos/teatro-nos/
-LAST-MODIFIED:20261203T092158Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-nos/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Natal na Biblioteca
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261230
@@ -189,68 +166,6 @@ LAST-MODIFIED:20261117T163619Z
 LOCATION:Sala infantil e juvenil da Biblioteca Municipal
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mercado Vivo com Animadixie
-DTSTART:20261205T100000Z
-DTEND:20261205T130000Z
-DTSTAMP:20261120T124237Z
-UID:bWVyY2Fkby12aXZvLWNvbS1hbmltYWRpeGllfDIwMjYtMTEtMjAgMTI6NDI6MzY=@agend
- a.cm-pvarzim.pt
-CATEGORIES:Culture,Festivals\, fairs and markets
-DESCRIPTION:O Mercado Municipal da Póvoa de Varzim recebe\, na manhã de 
- 5 de dezembro\, o grupo AnimaDixie\, num espetáculo musical itinerante es
- pecialmente concebido para celebrar a época natalícia.\n\nEvent title an
- d description in Portuguese\, as published by the municipality.\n\nMore in
- formation: https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadixie/
-LAST-MODIFIED:20261120T124237Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/mercado-vivo-com-animadixie/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Teatro para bebés “A Árvore das Chupetas”
-DTSTART:20261205T110000Z
-DTEND:20261205T123000Z
-DTSTAMP:20261022T153318Z
-UID:dGVhdHJvLXBhcmEtYmViZXMtYS1hcnZvcmUtZGFzLWNodXBldGFzLTJ8MjAyNi0xMC0yMi
- AxNTowNjowNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Theatre
-DESCRIPTION:No dia 5 de dezembro\, às 11h00\, terá lugar\, no Cine-Teatr
- o Garrett\, teatro para toda a família.\n\nTickets and registration (in P
- ortuguese):\nBilhetes: 9€.\nTickets: https://www.bol.pt/Comprar/Bilhetes
- /187696-a_arvore_das_chupetas_teatro_para_bebes-cine_teatro_garrett/\n\nEv
- ent title and description in Portuguese\, as published by the municipality
- .\n\nMore information: https://www.cm-pvarzim.pt/eventos/teatro-para-bebes
- -a-arvore-das-chupetas-2/
-LAST-MODIFIED:20261022T153318Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-para-bebes-a-arvore-das-chupe
- tas-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Histórias com Yoga
-DTSTART:20261205T153000Z
-DTEND:20261205T171500Z
-DTSTAMP:20261026T104129Z
-UID:aGlzdG9yaWFzLWNvbS15b2dhfDIwMjYtMTAtMjYgMTA6NDE6Mjg=@agenda.cm-pvarzim
- .pt
-CATEGORIES:Culture,Literature
-DESCRIPTION:O Projeto Luminisca e a Biblioteca Municipal Rocha Peixoto vol
- tam a convidar as famílias a embarcarem numa viagem pelo mundo dos livros
- \, das emoções e do yoga\, no próximo sábado\, 5 de dezembro\, às 15h
- 30.\n\nTickets and registration (in Portuguese):\nO número máximo de par
- ticipantes é 30 pessoas\, sendo que inscrição no evento é gratuita\, m
- as obrigatória\, através dos seguintes meios: email biblioteca@cm-pvarzi
- m.pt\; telefone 252 616 000 ou presencialmente na Biblioteca Municipal.\n
- \nEvent title and description in Portuguese\, as published by the municipa
- lity.\n\nMore information: https://www.cm-pvarzim.pt/eventos/historias-com
- -yoga/
-LAST-MODIFIED:20261026T104129Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/historias-com-yoga/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Concerto "A Noite de Natal"

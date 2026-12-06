@@ -13,48 +13,4 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/l/it/tipos/teat
 X-APPLE-CALENDAR-COLOR:#c2185b
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
-BEGIN:VEVENT
-SUMMARY:Teatro "Nós"
-DTSTART:20261204T213000Z
-DTEND:20261205T233000Z
-DTSTAMP:20261203T092158Z
-UID:dGVhdHJvLW5vc3wyMDI2LTExLTE3IDExOjE3OjI4@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Teatro
-DESCRIPTION:Nos dias 4 e 5 de dezembro\, às 21h30\, será apresentada\, n
- o Cine-Teatro Garrett\, a peça "Nós"\, pela Companhia Certa.\n\nBigliett
- i e iscrizioni (in portoghese):\nAs entradas custam 7€\, com desconto pa
- ra estudantes\, reformados ou aposentados\, menores de 30 anos e maiores d
- e 65 anos\, desempregados\, pessoas com incapacidade ou deficiência e sur
- dos\, grupo de 8 pessoas ou mais\, famílias numerosas (5 pessoas ou mais)
- : 5€.\nPara sócios e portadores do Cartão de Amigo da Varazim e Associ
- ados da Acapo: 3\,50€.\nOs bilhetes estão à venda no Cine-Teatro Garre
- tt\, BOL\, CTT\, FNAC\, WORTEN.\n\nTitolo e descrizione dell'evento in por
- toghese\, come pubblicati dal comune.\n\nMaggiori informazioni: https://ww
- w.cm-pvarzim.pt/eventos/teatro-nos/
-LAST-MODIFIED:20261203T092158Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-nos/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Teatro para bebés “A Árvore das Chupetas”
-DTSTART:20261205T110000Z
-DTEND:20261205T123000Z
-DTSTAMP:20261022T153318Z
-UID:dGVhdHJvLXBhcmEtYmViZXMtYS1hcnZvcmUtZGFzLWNodXBldGFzLTJ8MjAyNi0xMC0yMi
- AxNTowNjowNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Teatro
-DESCRIPTION:No dia 5 de dezembro\, às 11h00\, terá lugar\, no Cine-Teatr
- o Garrett\, teatro para toda a família.\n\nBiglietti e iscrizioni (in por
- toghese):\nBilhetes: 9€.\nBiglietti: https://www.bol.pt/Comprar/Bilhetes
- /187696-a_arvore_das_chupetas_teatro_para_bebes-cine_teatro_garrett/\n\nTi
- tolo e descrizione dell'evento in portoghese\, come pubblicati dal comune.
- \n\nMaggiori informazioni: https://www.cm-pvarzim.pt/eventos/teatro-para-b
- ebes-a-arvore-das-chupetas-2/
-LAST-MODIFIED:20261022T153318Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-para-bebes-a-arvore-das-chupe
- tas-2/
-END:VEVENT
 END:VCALENDAR

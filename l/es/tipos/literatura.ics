@@ -13,29 +13,6 @@ X-APPLE-CALENDAR-COLOR:#795548
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Histórias com Yoga
-DTSTART:20261205T153000Z
-DTEND:20261205T171500Z
-DTSTAMP:20261026T104129Z
-UID:aGlzdG9yaWFzLWNvbS15b2dhfDIwMjYtMTAtMjYgMTA6NDE6Mjg=@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Literatura
-DESCRIPTION:O Projeto Luminisca e a Biblioteca Municipal Rocha Peixoto vol
- tam a convidar as famílias a embarcarem numa viagem pelo mundo dos livros
- \, das emoções e do yoga\, no próximo sábado\, 5 de dezembro\, às 15h
- 30.\n\nEntradas e inscripciones (en portugués):\nO número máximo de par
- ticipantes é 30 pessoas\, sendo que inscrição no evento é gratuita\, m
- as obrigatória\, através dos seguintes meios: email biblioteca@cm-pvarzi
- m.pt\; telefone 252 616 000 ou presencialmente na Biblioteca Municipal.\n
- \nTítulo y descripción del evento en portugués\, tal como los publica e
- l municipio.\n\nMás información: https://www.cm-pvarzim.pt/eventos/histo
- rias-com-yoga/
-LAST-MODIFIED:20261026T104129Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/historias-com-yoga/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Apresentação do livro “A Descolonização e os seus Antecedent
  es”
 DTSTART:20261211T180000Z
