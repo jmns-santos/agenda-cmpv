@@ -13,48 +13,6 @@ X-APPLE-CALENDAR-COLOR:#6a3fb5
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Cinema "Viana: A Lenda dos Corações de Ouro"
-DTSTART:20261206T153000Z
-DTEND:20261206T171500Z
-DTSTAMP:20261124T093229Z
-UID:Y2luZW1hLXZpYW5hLWEtbGVuZGEtZG9zLWNvcmFjb2VzLWRlLW91cm98MjAyNi0xMS0yNC
- AwOTozMjoxMw==@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Cinema
-DESCRIPTION:No dia 6 de dezembro\, às 15h30\, será exibido\, no Cine-Tea
- tro Garrett\, o filme "Viana: A Lenda dos Corações de Ouro".\n\nBilhetes
-  e inscrições:\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDescont
- o para menores de 23 anos: 2€ cada (*até à menor idade estabelecida em
-  cada filme) | Bilhetes à venda no Cine-Teatro Garrett.\n\nMais informaç
- ão: https://www.cm-pvarzim.pt/eventos/cinema-viana-a-lenda-dos-coracoes-d
- e-ouro/
-LAST-MODIFIED:20261124T093229Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-viana-a-lenda-dos-coracoes-de
- -ouro/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cinema "The Hunger Games: Amanhecer na Ceifa"
-DTSTART:20261206T213000Z
-DTEND:20261206T230000Z
-DTSTAMP:20261119T095332Z
-UID:Y2luZW1hLXRoZS1odW5nZXItZ2FtZXMtYW1hbmhlY2VyLW5hLWNlaWZhfDIwMjYtMTEtMT
- YgMTQ6NDM6NDg=@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Cinema
-DESCRIPTION:No dia 6 de dezembro\, às 21h30\, será exibido\, no Cine-Tea
- tro Garrett\, o filme "The Hunger Games: Amanhecer na Ceifa".\n\nBilhetes 
- e inscrições:\nEntradas: Os bilhetes custam 3\,50€ e estão à venda n
- a BOL e no Cine-Teatro Garrett.\nBilhetes: https://www.bol.pt/Comprar/Bilh
- etes/189103-the_hunger_games_amanhecer_na_ceifa-cine_teatro_garrett/\n\nMa
- is informação: https://www.cm-pvarzim.pt/eventos/cinema-the-hunger-games
- -amanhecer-na-ceifa/
-LAST-MODIFIED:20261119T095332Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-the-hunger-games-amanhecer-na
- -ceifa/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cinema "A Bola Negra"
 DTSTART:20261210T214500Z
 DTEND:20261210T233000Z
