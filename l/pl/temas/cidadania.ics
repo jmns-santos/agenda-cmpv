@@ -58,25 +58,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/orcamento-participativo-jovem-2027/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:1.ª Mega Concentração de Concertinas em Argivai
-DTSTART:20261208T143000Z
-DTEND:20261208T173000Z
-DTSTAMP:20261203T174815Z
-UID:MS1hLW1lZ2EtY29uY2VudHJhY2FvLWRlLWNvbmNlcnRpbmFzLWVtLWFyZ2l2YWl8MjAyNi
- 0xMi0wMyAxNzo0ODoxNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Obywatelstwo,Święta\, targi i jarmarki
-DESCRIPTION:No dia 8 de dezembro\, a Junta de Freguesia de Argivai vai pro
- mover a 1.ª Mega Concentração de Concertinas\, no Largo do Padrão\, em
-  Argivai.\n\nTytuł i opis wydarzenia po portugalsku\, tak jak opublikowa
- ła je gmina.\n\nWięcej informacji: https://www.cm-pvarzim.pt/eventos/1-a
- -mega-concentracao-de-concertinas-em-argivai/
-LAST-MODIFIED:20261203T174815Z
-LOCATION:Largo do Padrão\, Argivai
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/1-a-mega-concentracao-de-concertinas
- -em-argivai/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Encontro pela Paz
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270110
