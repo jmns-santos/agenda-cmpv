@@ -197,6 +197,46 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/da-te-ferias-natal-2026/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:"Apoio a alunos com necessidades educativas especiais"
+DTSTART:20261216T090000Z
+DTEND:20261216T170000Z
+DTSTAMP:20261210T101828Z
+UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWFpc3
+ wyMDI2LTEyLTEwIDEwOjE4OjI3@agenda.cm-pvarzim.pt
+CATEGORIES:Obywatelstwo,Warsztaty i zajęcia
+DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
+ om a Escola Secundária Eça de Queirós\, duas sessões com pessoal não 
+ docente\, intitulada "Apoio a alunos com necessidades educativas especiais
+ ".\n\nTytuł i opis wydarzenia po portugalsku\, tak jak opublikowała je g
+ mina.\n\nWięcej informacji: https://www.cm-pvarzim.pt/eventos/apoio-a-alu
+ nos-com-necessidades-educativas-especiais/
+LAST-MODIFIED:20261210T101828Z
+LOCATION:Escola Secundária Eça de Queirós
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
+ ativas-especiais/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:"Introdução aos primeiros socorros na doença mental"
+DTSTART:20261216T090000Z
+DTEND:20261216T170000Z
+DTSTAMP:20261210T102718Z
+UID:aW50cm9kdWNhby1hb3MtcHJpbWVpcm9zLXNvY29ycm9zLW5hLWRvZW5jYS1tZW50YWx8Mj
+ AyNi0xMi0xMCAxMDoyNTo0OA==@agenda.cm-pvarzim.pt
+CATEGORIES:Obywatelstwo,Warsztaty i zajęcia
+DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
+ om a Escola Básica Cego do Maio\, uma sessão com pessoal não docente\, 
+ intitulada "Introdução aos primeiros socorros na doença mental".\n\nTyt
+ uł i opis wydarzenia po portugalsku\, tak jak opublikowała je gmina.\n\n
+ Więcej informacji: https://www.cm-pvarzim.pt/eventos/introducao-aos-prime
+ iros-socorros-na-doenca-mental/
+LAST-MODIFIED:20261210T102718Z
+LOCATION:Escola Básica Cego do Maio
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/introducao-aos-primeiros-socorros-na
+ -doenca-mental/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rastreios Cardiovasculares Gratuitos
 DTSTART:20261219T090000Z
 DTEND:20261219T130000Z
@@ -219,5 +259,45 @@ LOCATION:Mercado Municipal
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/rastreios-cardiovasculares-gratuitos
  -2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:"Apoio a alunos com necessidades educativas especiais"
+DTSTART:20261221T090000Z
+DTEND:20261221T170000Z
+DTSTAMP:20261210T103016Z
+UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWFpcy
+ 0yfDIwMjYtMTItMTAgMTA6Mjk6Mzg=@agenda.cm-pvarzim.pt
+CATEGORIES:Obywatelstwo,Warsztaty i zajęcia
+DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
+ om a Escola Básica de Rates\, uma sessão com pessoal não docente\, inti
+ tulada "Apoio a alunos com necessidades educativas especiais".\n\nTytuł i
+  opis wydarzenia po portugalsku\, tak jak opublikowała je gmina.\n\nWięc
+ ej informacji: https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necess
+ idades-educativas-especiais-2/
+LAST-MODIFIED:20261210T103016Z
+LOCATION:Escola Básica de Rates
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
+ ativas-especiais-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:"Apoio a alunos com necessidades educativas especiais"
+DTSTART:20261229T090000Z
+DTEND:20261229T170000Z
+DTSTAMP:20261210T103224Z
+UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWFpcy
+ 0zfDIwMjYtMTItMTAgMTA6MzI6MjQ=@agenda.cm-pvarzim.pt
+CATEGORIES:Obywatelstwo,Warsztaty i zajęcia
+DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
+ om a Escola Básica e Secundária Campo Aberto\, uma sessão com pessoal n
+ ão docente\, intitulada "Apoio a alunos com necessidades educativas espec
+ iais".\n\nTytuł i opis wydarzenia po portugalsku\, tak jak opublikowała 
+ je gmina.\n\nWięcej informacji: https://www.cm-pvarzim.pt/eventos/apoio-a
+ -alunos-com-necessidades-educativas-especiais-3/
+LAST-MODIFIED:20261210T103224Z
+LOCATION:Escola Básica e Secundária Campo Aberto
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
+ ativas-especiais-3/
 END:VEVENT
 END:VCALENDAR
