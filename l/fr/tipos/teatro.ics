@@ -13,4 +13,28 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/l/fr/tipos/teat
 X-APPLE-CALENDAR-COLOR:#c2185b
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VEVENT
+SUMMARY:Teatro de Revista "Deus nos livre das más línguas"
+DTSTART:20261219T213000Z
+DTEND:20261219T230000Z
+DTSTAMP:20261209T170005Z
+UID:dGVhdHJvLWRlLXJldmlzdGEtZGV1cy1ub3MtbGl2cmUtZGFzLW1hcy1saW5ndWFzfDIwMj
+ YtMTItMDkgMTc6MDA6MDQ=@agenda.cm-pvarzim.pt
+CATEGORIES:Culture,Théâtre
+DESCRIPTION:No dia 19 de dezembro\, às 21h30\, a Associação Cultural e 
+ Recreativa (ACR) da Matriz vai realizar\, no Cine-Teatro Garrett\, a Gala 
+ do seu 41º aniversário.\n\nBillets et inscriptions (en portugais) :\nAs 
+ entradas para sócios são 2\,5€ (limite de dois bilhetes por sócio) e 
+ 5€ para o público em geral.\nPodem efetuar reservas através do contact
+ o telefónico 252 020 119\, que devem ser levantadas em 48h na bilheteira 
+ do Cine-Teatro Garrett.\n\nTitre et description de l'événement en portug
+ ais\, tels que publiés par la municipalité.\n\nPlus d'informations: http
+ s://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das-mas-lin
+ guas/
+LAST-MODIFIED:20261209T170005Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das
+ -mas-linguas/
+END:VEVENT
 END:VCALENDAR

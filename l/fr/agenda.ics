@@ -767,6 +767,49 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-conto-a-conto-6/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Teatro de Revista "Deus nos livre das más línguas"
+DTSTART:20261219T213000Z
+DTEND:20261219T230000Z
+DTSTAMP:20261209T170005Z
+UID:dGVhdHJvLWRlLXJldmlzdGEtZGV1cy1ub3MtbGl2cmUtZGFzLW1hcy1saW5ndWFzfDIwMj
+ YtMTItMDkgMTc6MDA6MDQ=@agenda.cm-pvarzim.pt
+CATEGORIES:Culture,Théâtre
+DESCRIPTION:No dia 19 de dezembro\, às 21h30\, a Associação Cultural e 
+ Recreativa (ACR) da Matriz vai realizar\, no Cine-Teatro Garrett\, a Gala 
+ do seu 41º aniversário.\n\nBillets et inscriptions (en portugais) :\nAs 
+ entradas para sócios são 2\,5€ (limite de dois bilhetes por sócio) e 
+ 5€ para o público em geral.\nPodem efetuar reservas através do contact
+ o telefónico 252 020 119\, que devem ser levantadas em 48h na bilheteira 
+ do Cine-Teatro Garrett.\n\nTitre et description de l'événement en portug
+ ais\, tels que publiés par la municipalité.\n\nPlus d'informations: http
+ s://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das-mas-lin
+ guas/
+LAST-MODIFIED:20261209T170005Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das
+ -mas-linguas/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:3.ª Jornada do Plano de Promoção de Atletismo
+DTSTART:20261220T093000Z
+DTEND:20261220T120000Z
+DTSTAMP:20261209T144535Z
+UID:My1hLWpvcm5hZGEtZG8tcGxhbm8tZGUtcHJvbW9jYW8tZGUtYXRsZXRpc21vLTN8MjAyNi
+ 0xMi0wOSAxNDo0NToxMg==@agenda.cm-pvarzim.pt
+CATEGORIES:Sport,Épreuves sportives
+DESCRIPTION:No dia 20 de dezembro\, a partir das 9h30\, a freguesia de Rat
+ es acolhe a 3.ª jornada do Plano de Promoção de Atletismo (PPA).\n\nTit
+ re et description de l'événement en portugais\, tels que publiés par la
+  municipalité.\n\nPlus d'informations: https://www.cm-pvarzim.pt/eventos/
+ 3-a-jornada-do-plano-de-promocao-de-atletismo-3/
+LAST-MODIFIED:20261209T144535Z
+LOCATION:Rates Parque
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/3-a-jornada-do-plano-de-promocao-de-
+ atletismo-3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Futebol - Paredes x Varzim
 DTSTART:20261220T150000Z
 DTEND:20261220T164500Z
@@ -863,6 +906,25 @@ LAST-MODIFIED:20261203T155016Z
 LOCATION:Póvoa Arena
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:4.ª Jornada do Plano de Promoção de Atletismo
+DTSTART:20270103T093000Z
+DTEND:20270103T111500Z
+DTSTAMP:20261209T144412Z
+UID:NC1hLWpvcm5hZGEtZG8tcGxhbm8tZGUtcHJvbW9jYW8tZGUtYXRsZXRpc21vLTJ8MjAyNi
+ 0xMi0wOSAxNDo0MTo0Nw==@agenda.cm-pvarzim.pt
+CATEGORIES:Sport,Épreuves sportives
+DESCRIPTION:No dia 3 de janeiro de 2027\, a partir das 9h30\, a freguesia 
+ de Laúndos acolhe a 4.ª jornada do Plano de Promoção de Atletismo (PPA
+ ).\n\nTitre et description de l'événement en portugais\, tels que publi
+ és par la municipalité.\n\nPlus d'informations: https://www.cm-pvarzim.p
+ t/eventos/4-a-jornada-do-plano-de-promocao-de-atletismo-2/
+LAST-MODIFIED:20261209T144412Z
+LOCATION:Parque da Lipor
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/4-a-jornada-do-plano-de-promocao-de-
+ atletismo-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Futebol - Vianense x Varzim
@@ -963,6 +1025,48 @@ DESCRIPTION:Titre et description de l'événement en portugais\, tels que
 LAST-MODIFIED:20260810T193513Z
 TRANSP:TRANSPARENT
 URL:https://www.flashscore.pt/equipa/varzim/K8O5Kkl7/lista/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Baile de Carnaval
+DTSTART:20270206T220000Z
+DTEND:20270206T234500Z
+DTSTAMP:20261209T145634Z
+UID:YmFpbGUtZGUtY2FybmF2YWwtMnwyMDI2LTEyLTA5IDE0OjU1OjIw@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Culture,Fêtes\, foires et marchés
+DESCRIPTION:O Baile de Carnaval da Orquestra Bamba Social chega ao palco d
+ o Póvoa Arena\, no dia 6 de fevereiro\, às 22h00.\n\nTitre et descriptio
+ n de l'événement en portugais\, tels que publiés par la municipalité.
+ \n\nPlus d'informations: https://www.cm-pvarzim.pt/eventos/baile-de-carnav
+ al-2/
+LAST-MODIFIED:20261209T145634Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/baile-de-carnaval-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concerto 30 anos da Compact Records
+DTSTART:20270319T220000Z
+DTEND:20270319T234500Z
+DTSTAMP:20261209T144257Z
+UID:Y29uY2VydG8tMzAtYW5vcy1kYS1jb21wYWN0LXJlY29yZHN8MjAyNi0xMi0wOSAxNDo0Mj
+ o1Ng==@agenda.cm-pvarzim.pt
+CATEGORIES:Culture,Concerts
+DESCRIPTION:No dia 19 de março\, o Póvoa Arena acolhe um evento históri
+ co para celebrar os 30 anos da Compact Records\, reunindo em palco The Leg
+ endary Tigerman a apresentar o projeto Playback (Carlos Paião)\, e os Mã
+ o Morta num concerto inédito com Mariana Vilanova\, além de várias home
+ nagens a personalidades e discos marcantes da nossa música.\n\nBillets et
+  inscriptions (en portugais) :\nAs entradas custam 35€ e os bilhetes est
+ ão à venda na BOL.\nBillets: https://www.bol.pt/Comprar/Bilhetes/189009-
+ tubitek_apresenta_30_anos_da_compact_records-povoa_arena/\n\nTitre et desc
+ ription de l'événement en portugais\, tels que publiés par la municipal
+ ité.\n\nPlus d'informations: https://www.cm-pvarzim.pt/eventos/concerto-3
+ 0-anos-da-compact-records/
+LAST-MODIFIED:20261209T144257Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-30-anos-da-compact-records/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Festa m80

@@ -522,6 +522,30 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-conto-a-conto-6/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Teatro de Revista "Deus nos livre das más línguas"
+DTSTART:20261219T213000Z
+DTEND:20261219T230000Z
+DTSTAMP:20261209T170005Z
+UID:dGVhdHJvLWRlLXJldmlzdGEtZGV1cy1ub3MtbGl2cmUtZGFzLW1hcy1saW5ndWFzfDIwMj
+ YtMTItMDkgMTc6MDA6MDQ=@agenda.cm-pvarzim.pt
+CATEGORIES:Kultur,Theater
+DESCRIPTION:No dia 19 de dezembro\, às 21h30\, a Associação Cultural e 
+ Recreativa (ACR) da Matriz vai realizar\, no Cine-Teatro Garrett\, a Gala 
+ do seu 41º aniversário.\n\nTickets und Anmeldung (auf Portugiesisch):\nA
+ s entradas para sócios são 2\,5€ (limite de dois bilhetes por sócio) 
+ e 5€ para o público em geral.\nPodem efetuar reservas através do conta
+ cto telefónico 252 020 119\, que devem ser levantadas em 48h na bilheteir
+ a do Cine-Teatro Garrett.\n\nTitel und Beschreibung der Veranstaltung auf 
+ Portugiesisch\, wie von der Stadt veröffentlicht.\n\nWeitere Informatione
+ n: https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das-
+ mas-linguas/
+LAST-MODIFIED:20261209T170005Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das
+ -mas-linguas/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Concerto de Gala da Associação da Banda Musical da Póvoa de Var
  zim
 DTSTART:20261220T180000Z
@@ -603,6 +627,48 @@ LAST-MODIFIED:20261203T155016Z
 LOCATION:Póvoa Arena
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Baile de Carnaval
+DTSTART:20270206T220000Z
+DTEND:20270206T234500Z
+DTSTAMP:20261209T145634Z
+UID:YmFpbGUtZGUtY2FybmF2YWwtMnwyMDI2LTEyLTA5IDE0OjU1OjIw@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Kultur,Feste\, Messen und Märkte
+DESCRIPTION:O Baile de Carnaval da Orquestra Bamba Social chega ao palco d
+ o Póvoa Arena\, no dia 6 de fevereiro\, às 22h00.\n\nTitel und Beschreib
+ ung der Veranstaltung auf Portugiesisch\, wie von der Stadt veröffentlich
+ t.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/baile-de-ca
+ rnaval-2/
+LAST-MODIFIED:20261209T145634Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/baile-de-carnaval-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concerto 30 anos da Compact Records
+DTSTART:20270319T220000Z
+DTEND:20270319T234500Z
+DTSTAMP:20261209T144257Z
+UID:Y29uY2VydG8tMzAtYW5vcy1kYS1jb21wYWN0LXJlY29yZHN8MjAyNi0xMi0wOSAxNDo0Mj
+ o1Ng==@agenda.cm-pvarzim.pt
+CATEGORIES:Kultur,Konzerte
+DESCRIPTION:No dia 19 de março\, o Póvoa Arena acolhe um evento históri
+ co para celebrar os 30 anos da Compact Records\, reunindo em palco The Leg
+ endary Tigerman a apresentar o projeto Playback (Carlos Paião)\, e os Mã
+ o Morta num concerto inédito com Mariana Vilanova\, além de várias home
+ nagens a personalidades e discos marcantes da nossa música.\n\nTickets un
+ d Anmeldung (auf Portugiesisch):\nAs entradas custam 35€ e os bilhetes e
+ stão à venda na BOL.\nTickets: https://www.bol.pt/Comprar/Bilhetes/18900
+ 9-tubitek_apresenta_30_anos_da_compact_records-povoa_arena/\n\nTitel und B
+ eschreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt veröf
+ fentlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/con
+ certo-30-anos-da-compact-records/
+LAST-MODIFIED:20261209T144257Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-30-anos-da-compact-records/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Festa m80

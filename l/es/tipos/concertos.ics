@@ -116,4 +116,28 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-ba
  nda-musical-da-povoa-de-varzim/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concerto 30 anos da Compact Records
+DTSTART:20270319T220000Z
+DTEND:20270319T234500Z
+DTSTAMP:20261209T144257Z
+UID:Y29uY2VydG8tMzAtYW5vcy1kYS1jb21wYWN0LXJlY29yZHN8MjAyNi0xMi0wOSAxNDo0Mj
+ o1Ng==@agenda.cm-pvarzim.pt
+CATEGORIES:Cultura,Conciertos
+DESCRIPTION:No dia 19 de março\, o Póvoa Arena acolhe um evento históri
+ co para celebrar os 30 anos da Compact Records\, reunindo em palco The Leg
+ endary Tigerman a apresentar o projeto Playback (Carlos Paião)\, e os Mã
+ o Morta num concerto inédito com Mariana Vilanova\, além de várias home
+ nagens a personalidades e discos marcantes da nossa música.\n\nEntradas e
+  inscripciones (en portugués):\nAs entradas custam 35€ e os bilhetes es
+ tão à venda na BOL.\nEntradas: https://www.bol.pt/Comprar/Bilhetes/18900
+ 9-tubitek_apresenta_30_anos_da_compact_records-povoa_arena/\n\nTítulo y d
+ escripción del evento en portugués\, tal como los publica el municipio.
+ \n\nMás información: https://www.cm-pvarzim.pt/eventos/concerto-30-anos-
+ da-compact-records/
+LAST-MODIFIED:20261209T144257Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concerto-30-anos-da-compact-records/
+END:VEVENT
 END:VCALENDAR

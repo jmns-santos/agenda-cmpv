@@ -122,6 +122,22 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Baile de Carnaval
+DTSTART:20270206T220000Z
+DTEND:20270206T234500Z
+DTSTAMP:20261209T145634Z
+UID:YmFpbGUtZGUtY2FybmF2YWwtMnwyMDI2LTEyLTA5IDE0OjU1OjIw@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Cultura,Festas\, feiras e mercados
+DESCRIPTION:O Baile de Carnaval da Orquestra Bamba Social chega ao palco d
+ o Póvoa Arena\, no dia 6 de fevereiro\, às 22h00.\n\nMais informação: 
+ https://www.cm-pvarzim.pt/eventos/baile-de-carnaval-2/
+LAST-MODIFIED:20261209T145634Z
+LOCATION:Póvoa Arena
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/baile-de-carnaval-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Festa m80
 DTSTART:20270403T210000Z
 DTEND:20270403T223000Z
