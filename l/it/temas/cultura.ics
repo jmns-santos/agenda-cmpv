@@ -114,26 +114,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cinema "A Bola Negra"
-DTSTART:20261210T214500Z
-DTEND:20261210T233000Z
-DTSTAMP:20261124T093553Z
-UID:Y2luZW1hLWEtYm9sYS1uZWdyYXwyMDI2LTExLTI0IDA5OjM1OjMz@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Cinema
-DESCRIPTION:No dia 10 de dezembro\, às 21h45\, será exibido\, no Cine-Te
- atro Garrett\, o filme "A Bola Negra".\n\nBiglietti e iscrizioni (in porto
- ghese):\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para me
- nores de 23 anos: 2€ cada (*até à menor idade estabelecida em cada fil
- me) | Bilhetes à venda no Cine-Teatro Garrett.\n\nTitolo e descrizione de
- ll'evento in portoghese\, come pubblicati dal comune.\n\nMaggiori informaz
- ioni: https://www.cm-pvarzim.pt/eventos/cinema-a-bola-negra/
-LAST-MODIFIED:20261124T093553Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-a-bola-negra/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Concerto de Natal dos Centros Ocupacionais
 DTSTART:20261211T143000Z
 DTEND:20261211T170000Z
