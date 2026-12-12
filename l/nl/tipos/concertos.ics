@@ -13,48 +13,6 @@ X-APPLE-CALENDAR-COLOR:#d32f2f
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Concerto de Natal dos Centros Ocupacionais
-DTSTART:20261211T143000Z
-DTEND:20261211T170000Z
-DTSTAMP:20261130T123929Z
-UID:Y29uY2VydG8tZGUtbmF0YWwtZG9zLWNlbnRyb3Mtb2N1cGFjaW9uYWlzLTN8MjAyNi0xMS
- 0zMCAxMDo0MzoyNw==@agenda.cm-pvarzim.pt
-CATEGORIES:Cultuur,Concerten
-DESCRIPTION:No dia 11 de dezembro\, os utentes dos Centros Ocupacionais re
- únem-se na Igreja São José de Ribamar para um grande Concerto de Natal 
- dos Centros Ocupacionais.\n\nTitel en beschrijving van het evenement in he
- t Portugees\, zoals gepubliceerd door de gemeente.\n\nMeer informatie: htt
- ps://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupacionais-
- 3/
-LAST-MODIFIED:20261130T123929Z
-LOCATION:Igreja São José de Ribamar
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
- ionais-3/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concerto "Natal num Sopro que te aCorda"
-DTSTART:20261211T180000Z
-DTEND:20261211T193000Z
-DTSTAMP:20261204T120425Z
-UID:Y29uY2VydG8tbmF0YWwtbnVtLXNvcHJvLXF1ZS10ZS1hY29yZGF8MjAyNi0xMi0wNCAxMj
- owNDoyNQ==@agenda.cm-pvarzim.pt
-CATEGORIES:Cultuur,Concerten
-DESCRIPTION:A Escola de Música convida toda a comunidade a celebrar a ép
- oca natalícia com o concerto «Natal num Sopro que te aCorda»\, que ter
- á lugar no dia 11 de dezembro\, às 18h00\, no Auditório Municipal.\n\nK
- aartjes en inschrijving (in het Portugees):\nA entrada é gratuita\, media
- nte convite\, disponível para levantamento na EMPV até à lotação da s
- ala.\n\nTitel en beschrijving van het evenement in het Portugees\, zoals g
- epubliceerd door de gemeente.\n\nMeer informatie: https://www.cm-pvarzim.p
- t/eventos/concerto-natal-num-sopro-que-te-acorda/
-LAST-MODIFIED:20261204T120425Z
-LOCATION:Auditório Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-natal-num-sopro-que-te-acor
- da/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Concerto "Magnificat"
 DTSTART:20261214T213000Z
 DTEND:20261214T233000Z

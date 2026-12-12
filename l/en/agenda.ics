@@ -175,85 +175,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/encontro-pela-paz-4/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Corta-mato escolar
-DTSTART:20261211T093000Z
-DTEND:20261211T111500Z
-DTSTAMP:20261126T102052Z
-UID:Y29ydGEtbWF0by1lc2NvbGFyfDIwMjYtMTEtMjYgMTA6MjA6NTE=@agenda.cm-pvarzim
- .pt
-CATEGORIES:Citizenship,Sports events
-DESCRIPTION:O Parque da Cidade volta a receber o tradicional corta-mato es
- colar no dia 11 de dezembro\, a partir das 9h30.\n\nEvent title and descri
- ption in Portuguese\, as published by the municipality.\n\nMore informatio
- n: https://www.cm-pvarzim.pt/eventos/corta-mato-escolar/
-LAST-MODIFIED:20261126T102052Z
-LOCATION:Parque da Cidade
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/corta-mato-escolar/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concerto de Natal dos Centros Ocupacionais
-DTSTART:20261211T143000Z
-DTEND:20261211T170000Z
-DTSTAMP:20261130T123929Z
-UID:Y29uY2VydG8tZGUtbmF0YWwtZG9zLWNlbnRyb3Mtb2N1cGFjaW9uYWlzLTN8MjAyNi0xMS
- 0zMCAxMDo0MzoyNw==@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Concerts
-DESCRIPTION:No dia 11 de dezembro\, os utentes dos Centros Ocupacionais re
- únem-se na Igreja São José de Ribamar para um grande Concerto de Natal 
- dos Centros Ocupacionais.\n\nEvent title and description in Portuguese\, a
- s published by the municipality.\n\nMore information: https://www.cm-pvarz
- im.pt/eventos/concerto-de-natal-dos-centros-ocupacionais-3/
-LAST-MODIFIED:20261130T123929Z
-LOCATION:Igreja São José de Ribamar
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-de-natal-dos-centros-ocupac
- ionais-3/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Apresentação do livro “A Descolonização e os seus Antecedent
- es”
-DTSTART:20261211T180000Z
-DTEND:20261211T193000Z
-DTSTAMP:20261203T152337Z
-UID:YXByZXNlbnRhY2FvLWRvLWxpdnJvLWEtZGVzY29sb25pemFjYW8tZS1vcy1zZXVzLWFudG
- VjZWRlbnRlc3wyMDI2LTEyLTAzIDEyOjU4OjU0@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Literature
-DESCRIPTION:No dia 11 de dezembro\, pelas 18h00\, será apresentado\, na s
- ede da Fundação Dr. Luís Rainha\, o livro "A Descolonização e os seus
-  Antecedentes"\, de José Sá Carneiro.\n\nEvent title and description in 
- Portuguese\, as published by the municipality.\n\nMore information: https:
- //www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizacao-e-os-se
- us-antecedentes/
-LAST-MODIFIED:20261203T152337Z
-LOCATION:Sede da Fundação Dr. Luís Rainha\, Rua da Alegria\, n.º 10
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizac
- ao-e-os-seus-antecedentes/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concerto "Natal num Sopro que te aCorda"
-DTSTART:20261211T180000Z
-DTEND:20261211T193000Z
-DTSTAMP:20261204T120425Z
-UID:Y29uY2VydG8tbmF0YWwtbnVtLXNvcHJvLXF1ZS10ZS1hY29yZGF8MjAyNi0xMi0wNCAxMj
- owNDoyNQ==@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Concerts
-DESCRIPTION:A Escola de Música convida toda a comunidade a celebrar a ép
- oca natalícia com o concerto «Natal num Sopro que te aCorda»\, que ter
- á lugar no dia 11 de dezembro\, às 18h00\, no Auditório Municipal.\n\nT
- ickets and registration (in Portuguese):\nA entrada é gratuita\, mediante
-  convite\, disponível para levantamento na EMPV até à lotação da sala
- .\n\nEvent title and description in Portuguese\, as published by the munic
- ipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/concerto-n
- atal-num-sopro-que-te-acorda/
-LAST-MODIFIED:20261204T120425Z
-LOCATION:Auditório Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-natal-num-sopro-que-te-acor
- da/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Oficina de Cozinha Botânica: "Preparar o Natal"
 DTSTART:20261212T100000Z
 DTEND:20261212T120000Z
@@ -524,24 +445,24 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/exposicao-25-anos-25-documentos/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:"Apoio a alunos com necessidades educativas especiais"
+SUMMARY:"Apoio a alunos com necessidades educativas específicas"
 DTSTART:20261216T090000Z
 DTEND:20261216T170000Z
-DTSTAMP:20261210T101828Z
-UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWFpc3
- wyMDI2LTEyLTEwIDEwOjE4OjI3@agenda.cm-pvarzim.pt
+DTSTAMP:20261211T111622Z
+UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWZpY2
+ FzfDIwMjYtMTItMTAgMTA6MTg6Mjc=@agenda.cm-pvarzim.pt
 CATEGORIES:Citizenship,Workshops and activities
 DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
  om a Escola Secundária Eça de Queirós\, duas sessões com pessoal não 
- docente\, intitulada "Apoio a alunos com necessidades educativas especiais
- ".\n\nEvent title and description in Portuguese\, as published by the muni
- cipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/apoio-a-a
- lunos-com-necessidades-educativas-especiais/
-LAST-MODIFIED:20261210T101828Z
+ docente\, intitulada "Apoio a alunos com necessidades educativas específi
+ cas".\n\nEvent title and description in Portuguese\, as published by the m
+ unicipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/apoio-
+ a-alunos-com-necessidades-educativas-especificas/
+LAST-MODIFIED:20261211T111622Z
 LOCATION:Escola Secundária Eça de Queirós
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
- ativas-especiais/
+ ativas-especificas/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:"Introdução aos primeiros socorros na doença mental"
@@ -831,44 +752,44 @@ URL:https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirro
  r/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:"Apoio a alunos com necessidades educativas especiais"
+SUMMARY:"Apoio a alunos com necessidades educativas específicas"
 DTSTART:20261221T090000Z
 DTEND:20261221T170000Z
-DTSTAMP:20261210T103016Z
-UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWFpcy
- 0yfDIwMjYtMTItMTAgMTA6Mjk6Mzg=@agenda.cm-pvarzim.pt
+DTSTAMP:20261211T111615Z
+UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWZpY2
+ FzLTJ8MjAyNi0xMi0xMCAxMDoyOTozOA==@agenda.cm-pvarzim.pt
 CATEGORIES:Citizenship,Workshops and activities
 DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
  om a Escola Básica de Rates\, uma sessão com pessoal não docente\, inti
- tulada "Apoio a alunos com necessidades educativas especiais".\n\nEvent ti
- tle and description in Portuguese\, as published by the municipality.\n\nM
- ore information: https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-nece
- ssidades-educativas-especiais-2/
-LAST-MODIFIED:20261210T103016Z
+ tulada "Apoio a alunos com necessidades educativas específicas".\n\nEvent
+  title and description in Portuguese\, as published by the municipality.\n
+ \nMore information: https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-n
+ ecessidades-educativas-especificas-2/
+LAST-MODIFIED:20261211T111615Z
 LOCATION:Escola Básica de Rates
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
- ativas-especiais-2/
+ ativas-especificas-2/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:"Apoio a alunos com necessidades educativas especiais"
+SUMMARY:"Apoio a alunos com necessidades educativas específicas"
 DTSTART:20261229T090000Z
 DTEND:20261229T170000Z
-DTSTAMP:20261210T103224Z
-UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWFpcy
- 0zfDIwMjYtMTItMTAgMTA6MzI6MjQ=@agenda.cm-pvarzim.pt
+DTSTAMP:20261211T111607Z
+UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWZpY2
+ FzLTN8MjAyNi0xMi0xMCAxMDozMjoyNA==@agenda.cm-pvarzim.pt
 CATEGORIES:Citizenship,Workshops and activities
 DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
  om a Escola Básica e Secundária Campo Aberto\, uma sessão com pessoal n
  ão docente\, intitulada "Apoio a alunos com necessidades educativas espec
- iais".\n\nEvent title and description in Portuguese\, as published by the 
- municipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/apoio
- -a-alunos-com-necessidades-educativas-especiais-3/
-LAST-MODIFIED:20261210T103224Z
+ íficas".\n\nEvent title and description in Portuguese\, as published by t
+ he municipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/ap
+ oio-a-alunos-com-necessidades-educativas-especificas-3/
+LAST-MODIFIED:20261211T111607Z
 LOCATION:Escola Básica e Secundária Campo Aberto
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
- ativas-especiais-3/
+ ativas-especificas-3/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cinema "Coyote Vs. Acme"

@@ -13,27 +13,6 @@ X-APPLE-CALENDAR-COLOR:#795548
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Apresentação do livro “A Descolonização e os seus Antecedent
- es”
-DTSTART:20261211T180000Z
-DTEND:20261211T193000Z
-DTSTAMP:20261203T152337Z
-UID:YXByZXNlbnRhY2FvLWRvLWxpdnJvLWEtZGVzY29sb25pemFjYW8tZS1vcy1zZXVzLWFudG
- VjZWRlbnRlc3wyMDI2LTEyLTAzIDEyOjU4OjU0@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Letteratura
-DESCRIPTION:No dia 11 de dezembro\, pelas 18h00\, será apresentado\, na s
- ede da Fundação Dr. Luís Rainha\, o livro "A Descolonização e os seus
-  Antecedentes"\, de José Sá Carneiro.\n\nTitolo e descrizione dell'event
- o in portoghese\, come pubblicati dal comune.\n\nMaggiori informazioni: ht
- tps://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizacao-e-o
- s-seus-antecedentes/
-LAST-MODIFIED:20261203T152337Z
-LOCATION:Sede da Fundação Dr. Luís Rainha\, Rua da Alegria\, n.º 10
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/apresentacao-do-livro-a-descolonizac
- ao-e-os-seus-antecedentes/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Clube de Leituras Marítimas "Livros de Marear"
 DTSTART:20261212T150000Z
 DTEND:20261212T174500Z

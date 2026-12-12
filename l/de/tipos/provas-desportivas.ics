@@ -40,24 +40,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/projeto-escola-da-minha-vida-3/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Corta-mato escolar
-DTSTART:20261211T093000Z
-DTEND:20261211T111500Z
-DTSTAMP:20261126T102052Z
-UID:Y29ydGEtbWF0by1lc2NvbGFyfDIwMjYtMTEtMjYgMTA6MjA6NTE=@agenda.cm-pvarzim
- .pt
-CATEGORIES:Bürgerschaft,Sportveranstaltungen
-DESCRIPTION:O Parque da Cidade volta a receber o tradicional corta-mato es
- colar no dia 11 de dezembro\, a partir das 9h30.\n\nTitel und Beschreibung
-  der Veranstaltung auf Portugiesisch\, wie von der Stadt veröffentlicht.
- \n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/corta-mato-es
- colar/
-LAST-MODIFIED:20261126T102052Z
-LOCATION:Parque da Cidade
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/corta-mato-escolar/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:3.ª Jornada do Plano de Promoção de Atletismo
 DTSTART:20261220T093000Z
 DTEND:20261220T120000Z
