@@ -14,27 +14,6 @@ X-APPLE-CALENDAR-COLOR:#e07b00
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Musical "Capuchinho Vermelho - o Musical"
-DTSTART:20261212T160000Z
-DTEND:20261212T173000Z
-DTSTAMP:20261022T153239Z
-UID:bXVzaWNhbC1jYXB1Y2hpbmhvLXZlcm1lbGhvLW8tbXVzaWNhbHwyMDI2LTEwLTIyIDE1Oj
- MyOjM4@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Spettacoli
-DESCRIPTION:No dia 12 de dezembro\, o Cine-Teatro Garrett vai apresentar "
- Capuchinho Vermelho - o Musical".\n\nBiglietti e iscrizioni (in portoghese
- ):\nBilhetes: 13€ (Plateia) e 11€ (Balcão).\nBiglietti: https://www.b
- ol.pt/Comprar/Bilhetes/187698-capuchinho_vermelho_o_musical-cine_teatro_ga
- rrett/\n\nTitolo e descrizione dell'evento in portoghese\, come pubblicati
-  dal comune.\n\nMaggiori informazioni: https://www.cm-pvarzim.pt/eventos/m
- usical-capuchinho-vermelho-o-musical/
-LAST-MODIFIED:20261022T153239Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/musical-capuchinho-vermelho-o-musica
- l/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Musical "A Magia do Natal"
 DTSTART:20261215T213000Z
 DTEND:20261215T230000Z
