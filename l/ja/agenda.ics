@@ -122,25 +122,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-de-varzim-cidade-natal/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festas da Imaculada Conceição
-DTSTART:20261129T150000Z
-DTEND:20261213T130000Z
-DTSTAMP:20261102T155051Z
-UID:ZmVzdGFzLWRhLWltYWN1bGFkYS1jb25jZWljYW98MjAyNi0xMS0wMiAxNTo1MDo1MA==@a
- genda.cm-pvarzim.pt
-CATEGORIES:文化,祭り・フェア・市場
-DESCRIPTION:A Fortaleza da Póvoa de Varzim prepara-se para acolher as pre
- stigiadas Festas em Honra da Imaculada Conceição\, que decorrerão entre
-  os dias 29 de novembro e 13 de dezembro.\n\nイベントのタイトル
- と説明は、市が公開しているポルトガル語のままです
- 。\n\n詳細: https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conce
- icao/
-LAST-MODIFIED:20261102T155051Z
-LOCATION:Fortaleza de Nossa Senhora da Conceição
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/festas-da-imaculada-conceicao/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Natal na Biblioteca
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261230
@@ -177,61 +158,6 @@ LAST-MODIFIED:20261123T114239Z
 LOCATION:Pavilhão Municipal\, Museu Municipal e Cais da Paz
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/encontro-pela-paz-4/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Futebol - Varzim x Paços de Ferreira
-DTSTART:20261213T110000Z
-DTEND:20261213T124500Z
-DTSTAMP:20261114T031514Z
-UID:varzim-AT3SyP2dURjqS0sT9RwO8cahrw0TCFSG5Kwl3aU2@maak-agenda.nl@agenda.
- cm-pvarzim.pt
-CATEGORIES:スポーツ,ヴァルジンの試合
-DESCRIPTION:イベントのタイトルと説明は、市が公開して
- いるポルトガル語のままです。\n\n詳細: https://www.flashsco
- re.pt/equipa/varzim/K8O5Kkl7/lista/
-LAST-MODIFIED:20261114T031514Z
-TRANSP:TRANSPARENT
-URL:https://www.flashscore.pt/equipa/varzim/K8O5Kkl7/lista/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festa da Rabanada
-DTSTART:20261213T150000Z
-DTEND:20261213T190000Z
-DTSTAMP:20261126T130132Z
-UID:ZmVzdGEtZGEtcmFiYW5hZGF8MjAyNi0xMS0yNiAxMzowMTozMQ==@agenda.cm-pvarzim
- .pt
-CATEGORIES:文化,祭り・フェア・市場
-DESCRIPTION:A doçura tradicional da Póvoa de Varzim está de regresso co
- m a 2.ª edição da Festa da Rabanada Poveira.\n\nイベントのタイ
- トルと説明は、市が公開しているポルトガル語のまま
- です。\n\n詳細: https://www.cm-pvarzim.pt/eventos/festa-da-rabanada/
-LAST-MODIFIED:20261126T130132Z
-LOCATION:Posto de Turismo dos Torreões
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/festa-da-rabanada/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gala 40.º Aniversário da Juvenorte
-DTSTART:20261213T154500Z
-DTEND:20261213T183000Z
-DTSTAMP:20261123T121501Z
-UID:Z2FsYS00MC1vLWFuaXZlcnNhcmlvLWRhLWp1dmVub3J0ZXwyMDI2LTExLTIzIDEyOjE1Oj
- Aw@agenda.cm-pvarzim.pt
-CATEGORIES:文化,記念行事・式典
-DESCRIPTION:No dia 13 de dezembro\, a Juvenorte vai realizar uma Gala come
- morativa do seu 40.º aniversário no Cine-Teatro Garrett.\n\nチケット
- ・申し込み（ポルトガル語）：\nEntrada mediante aquisição p
- révia de bilhete que tem o custo de 10€ (adulto) e 7\,5€ (criança 
- – dos 6 aos 12 anos).\nOs interessados podem fazer reserva de bilhete at
- ravés do 252 020 119\, sendo que têm 72 horas para fazer o levantamento 
- na bilheteira do Cine-Teatro Garrett.\n\nイベントのタイトルと説
- 明は、市が公開しているポルトガル語のままです。\n\n
- 詳細: https://www.cm-pvarzim.pt/eventos/gala-40-o-aniversario-da-juvenor
- te/
-LAST-MODIFIED:20261123T121501Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/gala-40-o-aniversario-da-juvenorte/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Concerto "Magnificat"
