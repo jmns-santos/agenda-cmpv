@@ -186,6 +186,7 @@ TIPOS = [
         "tributo", "ensemble", "sons no patrimonio", r"dj\b", r"djs\b", "jazz", "blues", "fanfarra", r"tunas?\b",
         "audicao", "cantares", "cantigas", "janeiras", "pifaro", "showcase", "pimba", "fadista",
         r"festival de (?:tunas|musica|jazz|fado|bandas|coros|folclore|guitarra)", "festival de tunas",
+        r"festival internacional de musica", r"fimpv\b",
         r"gala (?:do|de) (?:fado|musica)", r"grande gala do fado",
     ], "#d32f2f", fracas=["noite de", r"live\b", "ao vivo"], tema="cultura",
         so_titulo=[r"bandas?\b", "musica", r"cantar\b", "guitarra", "trompete", "piano", "violino", "acustic",

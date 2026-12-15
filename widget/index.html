@@ -12,21 +12,26 @@
   linhas #404040, âmbar #e0a92e; letra Open Sans (autoalojada, a mesma da página da agenda).
 
   Dados: ../proximos.json, gerado pelo gerar_agenda_ics.py a cada 4 horas (GitHub Actions).
-  Ligações: "Consultar a agenda" e "Subscrever" levam à página da agenda (consulta e subscrição).
+  Ligações: "Consultar a agenda" vai para a agenda municipal no site institucional
+  (cm-pvarzim.pt/agenda); "Subscrever" vai para a página de subscrição criada neste projeto.
 
-  Os eventos passam sozinhos, um a cada 4 segundos, em contínuo (sobem uma linha de cada vez).
+  Linha do tempo: os eventos passam sozinhos por ordem cronológica, um a cada 3 segundos (sobem uma
+  linha de cada vez), sem repetidos (o mesmo evento noutras datas fica num só cartão, "também a ...").
+  No fim espera dois tempos e volta ao início; as setas andam para trás e para a frente.
   Para enquanto o rato ou o foco do teclado estão no widget, quando não está à vista e com o botão
   de pausa; quem tem "reduzir movimento" no sistema começa com a passagem em pausa.
 
   Opções no endereço (todas facultativas):
     ?n=5            eventos visíveis de cada vez na lista (1 a 12; por omissão 5)
-    ?total=15       quantos dos próximos eventos vão passando (por omissão 15; na faixa 10)
-    ?segundos=4     intervalo da passagem (2 a 30; por omissão 4)
+    ?total=40       quantos dos próximos eventos entram na linha do tempo (por omissão 40; na faixa 20)
+    ?segundos=3     intervalo da passagem (2 a 30; por omissão 3)
     ?rodar=0        sem passagem automática (fica só com as setas)
     ?modo=faixa     um evento de cada vez, com setas (‹ 1 de 10 ›), para uma faixa baixa
     ?tema=cultura   só um tema (ambiente, cidadania, cultura, desporto, economia,
                     mobilidade-transportes, turismo)
-    ?tipo=concertos só um tipo (concertos, espetaculos, exposicoes, teatro, cinema, ...)
+    ?tipo=concertos começa já filtrado por um tipo (concertos, cinema, teatro, espetaculos,
+                    exposicoes, festas-feiras, jogos-varzim, provas-desportivas, literatura, ...)
+    ?filtros=0      sem a linha de filtros por tipo (na faixa vêm desligados; ?filtros=1 liga)
     ?alvo=topo      abre as ligações na própria janela (em vez de um separador novo)
 
   Exemplo, com a altura a ajustar-se sozinha:
@@ -89,7 +94,22 @@
 
   /* Lista de eventos */
   .w-lista { list-style: none; margin: 0; padding: 6px 12px; }
-  .ev { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: start; padding: 11px 12px; border-radius: 4px; }
+  .ev { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; grid-template-areas: "data info acoes"; gap: 6px 14px; align-items: center; padding: 11px 12px; border-radius: 4px; }
+  .ev-data { grid-area: data; align-self: start; position: relative; z-index: 1; }
+  /* Linha do tempo: um fio vertical liga as datas de evento a evento */
+  .w:not(.faixa) .ev::before { content: ""; position: absolute; left: 37px; top: 0; bottom: 0; width: 2px; background: #474747; }
+  .ev-outras { color: var(--ambar); }
+  .ev-info { grid-area: info; }
+  .ev-acoes { grid-area: acoes; display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+  @media (max-width: 600px) {
+    .ev { grid-template-columns: 52px minmax(0, 1fr); grid-template-areas: "data info" "data acoes"; }
+    .ev-acoes { justify-content: flex-start; flex-wrap: wrap; }
+  }
+  /* "Adicionar": o evento vai direto para o Google Calendar (fica por cima da ligação da linha) */
+  .ev-add { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 3px 11px 3px 8px;
+    border: 1px solid #5a5a5a; border-radius: 4px; background: var(--fundo); color: var(--tinta); font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .ev-add:hover { border-color: var(--ambar); background: #303030; }
+  .ev-add svg { width: 16px; height: 16px; color: var(--ambar); }
   .ev + .ev { border-top: 1px solid #3c3c3c; }
   .ev:hover { background: var(--cartao-2); }
   .ev-data { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; border: 1px solid var(--linha-2); border-radius: 4px; background: var(--fundo); line-height: 1; }
@@ -106,8 +126,24 @@
   .ev-meta-in { display: flex; flex-wrap: wrap; align-items: center; row-gap: 2px; margin-left: -17px; }
   .ev-meta-in > span::before, .faixa .ev-tit::before { content: "|"; display: inline-block; width: 17px; text-align: center; color: #6b6b6b; font-weight: 400; }
   .ev-quando b { color: var(--ambar); font-weight: 700; }
-  .ev-tipo { display: inline-flex; align-items: center; gap: 6px; }
-  .ev-tipo i { width: 8px; height: 8px; border-radius: 50%; background: var(--cor, var(--ambar)); box-shadow: 0 0 0 1px rgba(255,255,255,.35); }
+  /* Classificação de cada evento (tipo), como etiqueta: a mesma da agenda e dos filtros */
+  .ev-tipo { display: inline-flex; align-items: center; gap: 7px; padding: 3px 11px 3px 9px; border: 1px solid #555; border-radius: 999px; background: var(--fundo);
+    font-size: 12px; font-weight: 700; line-height: 1.3; color: #e6e6e6; white-space: nowrap; }
+  .ev-tipo i, .filtro i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--cor, var(--ambar)); box-shadow: 0 0 0 1px rgba(255,255,255,.4); }
+
+  /* Filtros por tipo de evento (os mais procurados primeiro) */
+  .filtros { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 24px 4px; }
+  .filtro { flex: none; }
+  .filtro { display: inline-flex; align-items: center; gap: 7px; min-height: 32px; padding: 4px 12px; border: 1px solid #555; border-radius: 999px;
+    background: var(--fundo); color: var(--tinta); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  .filtro:hover { border-color: #8a8a8a; }
+  .filtro small { font-size: 11.5px; font-weight: 400; color: var(--tinta-3); }
+  .filtro[aria-pressed="true"] { background: var(--ambar); border-color: var(--ambar); color: #2b2b2b; }
+  .filtro[aria-pressed="true"] small { color: #2b2b2b; }
+  .filtro[aria-pressed="true"] i { box-shadow: 0 0 0 1.5px #2b2b2b; }
+  @media (max-width: 600px) {
+    .filtros { flex-wrap: nowrap; overflow-x: auto; padding: 12px 16px 6px; scrollbar-width: thin; scrollbar-color: #555 transparent; }
+  }
 
   .w-estado { margin: 0; padding: 22px 24px; color: var(--tinta-2); }
 
@@ -130,17 +166,20 @@
   .pag { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 8px 12px 0; color: var(--tinta-2); font-size: 13.5px; }
   .pag button { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--tinta-2); cursor: pointer; }
   .pag button:hover { background: var(--cartao-2); color: #fff; }
+  .pag button[aria-disabled="true"] { opacity: .35; cursor: default; }
+  .pag button[aria-disabled="true"]:hover { background: none; color: var(--tinta-2); }
   .pag svg { width: 14px; height: 14px; }
   .pag .pausa { margin-left: 6px; border: 1px solid #5a5a5a; } /* pausa/retomar distinto das setas */
   .pag .pausa svg { width: 13px; height: 13px; }
   .pag #pos { min-width: 4.5em; text-align: center; font-variant-numeric: tabular-nums; }
-  .w:not(.faixa) .pag #pos { display: none; }
+
   /* Janela da passagem: altura fixa (a maior de n eventos seguidos), para o iframe não saltar */
   .janela { position: relative; overflow: hidden; }
   .w-lista { will-change: transform; }
   .ev.sai { opacity: 0; transition: opacity .45s ease; }
+  .ev[inert] { visibility: hidden; } /* os que esperam a vez não espreitam no fundo da janela */
   .prog { height: 3px; margin: 0 24px 6px; background: #474747; border-radius: 2px; overflow: hidden; }
-  .prog i { display: block; height: 100%; background: var(--ambar); transform-origin: left center; transform: scaleX(0); animation: encher var(--seg, 4s) linear forwards; }
+  .prog i { display: block; height: 100%; background: var(--ambar); transform-origin: left center; transform: scaleX(0); animation: encher var(--seg, 3s) linear forwards; }
   .w.parado .prog i { animation-play-state: paused; }
   @keyframes encher { to { transform: scaleX(1); } }
   .faixa .w-lista { padding: 2px 12px 0; }
@@ -151,6 +190,8 @@
   .faixa .ev-info { display: flex; flex-wrap: wrap; align-items: baseline; row-gap: 2px; margin-left: -17px; font-size: 12.5px; color: var(--tinta-2); }
   .faixa .ev-tit { display: inline; font-size: 14.5px; color: var(--tinta); }
   .faixa .ev-meta, .faixa .ev-meta-in { display: contents; }
+  .faixa .ev-tipo { border: 0; background: none; padding: 0; font-weight: 400; font-size: 12.5px; color: var(--tinta-2); }
+  .faixa .ev-add { margin-left: 12px; min-height: 26px; padding: 1px 9px 1px 7px; }
   .faixa .w-fonte { padding: 6px 16px 10px; }
   .faixa .w-fonte a { font-weight: 700; text-decoration: none; }
   .faixa .w-fonte a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -169,8 +210,9 @@
         <h2 class="w-tit" id="w-tit">Próximos eventos</h2>
         <p class="w-sub">Agenda municipal da Póvoa de Varzim</p>
       </div>
-      <a class="w-mais" id="ver-todos" href="https://jmns-santos.github.io/agenda-cmpv/#t-proximos"><span>Ver agenda completa</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+      <a class="w-mais" id="ver-todos" href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal"><span>Ver agenda completa</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
     </div>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por tipo de evento" hidden></div>
     <div class="pag" id="pag" hidden>
       <button type="button" id="ant" aria-label="Evento anterior"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16 4 7 12l9 8z"/></svg></button>
       <span id="pos">1 de 1</span>
@@ -183,26 +225,26 @@
     <div class="prog" id="prog" aria-hidden="true" hidden><i></i></div>
     <p class="w-estado" id="estado">A carregar os eventos…</p>
     <div class="w-rodape">
-      <a class="atalho" id="consultar" href="https://jmns-santos.github.io/agenda-cmpv/#t-proximos">
+      <a class="atalho" id="consultar" href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M8 3v4M16 3v4M3.5 9.5h17"/><rect x="13" y="13" width="4" height="4" rx=".5"/></svg>
-        <span><b>Consultar a agenda</b><small>Todos os eventos e pesquisa</small></span>
+        <span><b>Consultar a agenda</b><small>Agenda municipal em cm-pvarzim.pt</small></span>
       </a>
       <a class="atalho" id="subscrever" href="https://jmns-santos.github.io/agenda-cmpv/#t-subscrever">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M8 3v4M16 3v4M3.5 9.5h17M12 12.5v5.5M9.25 15.25h5.5"/></svg>
         <span><b>Subscrever</b><small>A agenda no seu calendário</small></span>
       </a>
     </div>
-    <p class="w-fonte"><span class="ligacoes-faixa"><a id="consultar-f" href="https://jmns-santos.github.io/agenda-cmpv/#t-proximos">Consultar a agenda</a> · <a id="subscrever-f" href="https://jmns-santos.github.io/agenda-cmpv/#t-subscrever">Subscrever</a> · </span>Fonte: agenda de eventos de cm-pvarzim.pt</p>
+    <p class="w-fonte"><span class="ligacoes-faixa"><a id="consultar-f" href="https://www.cm-pvarzim.pt/agenda/?agenda=municipal">Consultar a agenda</a> · <a id="subscrever-f" href="https://jmns-santos.github.io/agenda-cmpv/#t-subscrever">Subscrever</a> · </span>Fonte: agenda de eventos de cm-pvarzim.pt</p>
   </section>
 </main>
 <script>
 (function(){
   "use strict";
-  var AGENDA = "https://jmns-santos.github.io/agenda-cmpv/";
+  var AGENDA = "https://www.cm-pvarzim.pt/agenda/?agenda=municipal"; // consulta: agenda municipal no site institucional
   var q = new URLSearchParams(location.search);
   var n = Math.min(12, Math.max(1, parseInt(q.get("n"), 10) || 5));
   var faixa = q.get("modo") === "faixa";
-  var totalPedido = Math.min(30, Math.max(1, parseInt(q.get("total"), 10) || (faixa ? 10 : 15)));
+  var totalPedido = Math.min(60, Math.max(1, parseInt(q.get("total"), 10) || (faixa ? 20 : 40)));
   var filtroTema = q.get("tema"), filtroTipo = q.get("tipo");
   var alvo = q.get("alvo") === "topo" ? "_top" : "_blank";
   var w = document.getElementById("w"), lista = document.getElementById("lista"), estado = document.getElementById("estado");
@@ -235,6 +277,20 @@
     return { ini:ini, dia:dia, resto: hora || "Todo o dia" };
   }
 
+  // Google Calendar: modelo de evento (título, datas, local e ligação para a página do evento)
+  function utc(d){ return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); }
+  function linkGoogle(e){
+    var ini = new Date(e.inicio), fim = new Date(e.fim), datas;
+    if(e.diaInteiro){
+      var a = lisboa(ini), b = lisboa(fim), p2 = function(x){ return (x<10?"0":"")+x; };
+      datas = a.a+p2(a.m)+p2(a.d) + "/" + b.a+p2(b.m)+p2(b.d); // fim exclusivo, como o Google espera
+    } else datas = utc(ini) + "/" + utc(fim);
+    var detalhes = (e.link ? "Mais informação: " + e.link + "\n" : "") + "Agenda municipal da Póvoa de Varzim: " + AGENDA;
+    return "https://calendar.google.com/calendar/render?" + new URLSearchParams({
+      action:"TEMPLATE", text:e.titulo, dates:datas, location:e.local || "", details:detalhes, ctz:"Europe/Lisbon"
+    }).toString();
+  }
+
   function linha(e, hoje){
     var q = quando(e, hoje);
     var li = document.createElement("li");
@@ -252,16 +308,35 @@
     var qd = document.createElement("span"); qd.className = "ev-quando";
     var b = document.createElement("b"); b.textContent = q.dia; qd.appendChild(b);
     qd.appendChild(document.createTextNode(", " + (faixa ? q.ini.d + " " + MESES[q.ini.m-1] + ", " : "") + q.resto));
+    var outrasSpan = null;
+    if(e.outras && e.outras.length){
+      var lst = e.outras.slice(0, 3);
+      // "21 e 29 dez", "29 dez e 3 jan": o mês só aparece quando muda
+      var ds = lst.map(function(o, i){ var seguinte = lst[i+1]; return o.d + (seguinte && seguinte.m === o.m ? "" : " " + MESES[o.m-1]); });
+      var txt = ds.length > 1 ? ds.slice(0, -1).join(", ") + " e " + ds[ds.length-1] : ds[0];
+      if(e.outras.length > 3) txt += " (+" + (e.outras.length - 3) + ")";
+      outrasSpan = document.createElement("span"); outrasSpan.className = "ev-outras"; outrasSpan.textContent = "também a " + txt;
+    }
     var dentro = document.createElement("span"); dentro.className = "ev-meta-in"; meta.appendChild(dentro);
     dentro.appendChild(qd);
+    if(outrasSpan) dentro.appendChild(outrasSpan);
     if(e.local){ var lo = document.createElement("span"); lo.className = "ev-local"; lo.textContent = e.local; dentro.appendChild(lo); }
+    info.appendChild(meta);
+    li.appendChild(info);
+    var acoes = faixa ? dentro : document.createElement("div");
+    if(!faixa){ acoes.className = "ev-acoes"; li.appendChild(acoes); }
     if(e.tipoNome){
       var tp = document.createElement("span"); tp.className = "ev-tipo";
       var bola = document.createElement("i"); bola.setAttribute("aria-hidden", "true"); bola.style.setProperty("--cor", e.tipoCor || "");
-      tp.appendChild(bola); tp.appendChild(document.createTextNode(e.tipoNome)); dentro.appendChild(tp);
+      tp.appendChild(bola); tp.appendChild(document.createTextNode(e.tipoNome));
+      acoes.appendChild(tp);
     }
-    info.appendChild(meta);
-    li.appendChild(info);
+    var add = document.createElement("a"); add.className = "ev-add"; add.href = linkGoogle(e);
+    add.target = "_blank"; add.rel = "noopener"; // sempre num separador novo: não tira a pessoa da página
+    add.setAttribute("aria-label", "Adicionar " + e.titulo + " ao Google Calendar");
+    add.title = "Adicionar ao Google Calendar";
+    add.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M8 3v4M16 3v4M3.5 9.5h17M12 12.5v5.5M9.25 15.25h5.5"/></svg>Adicionar';
+    acoes.appendChild(add);
     return li;
   }
 
@@ -275,17 +350,65 @@
   window.addEventListener("resize", avisarAltura);
   if(window.ResizeObserver) new ResizeObserver(avisarAltura).observe(document.body);
 
-  function mostrar(eventos){
+  // ---------- Filtros por tipo: os mais procurados primeiro; só aparecem os que têm eventos ----------
+  var ORDEM_TIPOS = ["concertos","cinema","teatro","espetaculos","exposicoes","festas-feiras","jogos-varzim",
+    "provas-desportivas","literatura","oficinas-atividades","visitas-passeios","comemoracoes","acoes-campanhas"];
+  var ulFiltros = document.getElementById("filtros");
+  var comFiltros = faixa ? q.get("filtros")==="1" : q.get("filtros")!=="0";
+  var todos = [];
+  function proximos(eventos){
     var agora = new Date(), hoje = lisboa(agora);
     // Os que começam hoje ou depois e ainda não acabaram (as exposições já a decorrer ficam de fora,
-    // senão ocupavam sempre o topo); filtro de tema/tipo se pedido
-    var lista_ = eventos.filter(function(e){
+    // senão ocupavam sempre o topo); tema, se pedido no endereço
+    var porTitulo = {}, res = [];
+    eventos.filter(function(e){
       if(new Date(e.fim) <= agora) return false;
       if(lisboa(new Date(e.inicio)).k < hoje.k) return false;
       if(filtroTema && e.temaSlug !== filtroTema) return false;
-      if(filtroTipo && e.tipoSlug !== filtroTipo) return false;
       return true;
-    }).slice(0, Math.max(visiveis, totalPedido));
+    }).sort(function(a, b){ return a.inicio < b.inicio ? -1 : a.inicio > b.inicio ? 1 : 0; }) // ordem cronológica
+    .forEach(function(e){
+      // Sem repetidos: o mesmo evento noutras datas junta-se ao 1.º cartão ("também a 21 e 29 dez")
+      var chave = e.titulo.toLowerCase().replace(/[^a-z0-9à-ÿ]+/g, " ").trim();
+      if(porTitulo[chave]){ porTitulo[chave].outras.push(lisboa(new Date(e.inicio))); return; }
+      var c = Object.assign({ outras:[] }, e); porTitulo[chave] = c; res.push(c);
+    });
+    return res;
+  }
+  function desenharFiltros(lista_){
+    if(!comFiltros){ ulFiltros.hidden = true; return; }
+    var conta = {}, nomes = {}, cores = {};
+    lista_.forEach(function(e){ conta[e.tipoSlug] = (conta[e.tipoSlug]||0) + 1; nomes[e.tipoSlug] = e.tipoNome; cores[e.tipoSlug] = e.tipoCor; });
+    var slugs = Object.keys(conta).sort(function(a,b){
+      var ia = ORDEM_TIPOS.indexOf(a), ib = ORDEM_TIPOS.indexOf(b);
+      return (ia<0?99:ia) - (ib<0?99:ib);
+    });
+    if(filtroTipo && !conta[filtroTipo]) filtroTipo = null; // tipo pedido sem eventos: mostra todos
+    var h = '<button type="button" class="filtro" data-tipo="" aria-pressed="'+(!filtroTipo)+'">Todos <small>'+lista_.length+'</small></button>';
+    slugs.forEach(function(sl){
+      h += '<button type="button" class="filtro" data-tipo="'+sl+'" aria-pressed="'+(filtroTipo===sl)+'"><i aria-hidden="true" style="--cor:'+(cores[sl]||"")+'"></i>'
+        + esc(nomes[sl])+' <small>'+conta[sl]+'</small></button>';
+    });
+    ulFiltros.innerHTML = h;
+    ulFiltros.hidden = slugs.length < 2;
+  }
+  function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  ulFiltros.addEventListener("click", function(ev){
+    var b = ev.target.closest ? ev.target.closest(".filtro") : null;
+    if(!b) return;
+    filtroTipo = b.getAttribute("data-tipo") || null;
+    ulFiltros.querySelectorAll(".filtro").forEach(function(x){ x.setAttribute("aria-pressed", String(x===b)); });
+    mostrarLista();
+  });
+
+  function mostrar(eventos){
+    todos = proximos(eventos);
+    desenharFiltros(todos);
+    mostrarLista();
+  }
+  function mostrarLista(){
+    var agora = new Date(), hoje = lisboa(agora);
+    var lista_ = todos.filter(function(e){ return !filtroTipo || e.tipoSlug === filtroTipo; }).slice(0, Math.max(visiveis, totalPedido));
     lista.innerHTML = "";
     if(!lista_.length){
       estado.textContent = "Sem eventos marcados para os próximos dias. Consulte a agenda completa.";
@@ -297,13 +420,16 @@
     avisarAltura();
   }
 
-  // ---------- Passagem dos eventos: sobem uma linha a cada X segundos, em contínuo ----------
+  // ---------- Passagem em linha do tempo ----------
+  // Os eventos sobem por ordem cronológica, um a cada X segundos. Não há ciclo (nada se repete):
+  // ao chegar ao último, fica parado dois tempos e volta ao início, de forma visível. As setas
+  // andam um evento para trás ou para a frente.
   var janela = document.getElementById("janela"), pag = document.getElementById("pag"), pos = document.getElementById("pos");
   var ant = document.getElementById("ant"), seg = document.getElementById("seg"), btnPausa = document.getElementById("pausa");
   var prog = document.getElementById("prog"), barra = prog.firstChild;
-  var segundos = Math.min(30, Math.max(2, parseFloat(q.get("segundos")) || 4));
+  var segundos = Math.min(30, Math.max(2, parseFloat(q.get("segundos")) || 3));
   var semMovimento = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-  var visiveis = faixa ? 1 : n, total = 0, topo = 0, animando = false, ativa = false;
+  var visiveis = faixa ? 1 : n, total = 0, topo = 0, maxTopo = 0, animando = false, ativa = false, esperaFim = 0;
   // Motivos para parar: qualquer um chega (pausa pedida, rato ou foco no widget, fora de vista)
   var motivos = { utilizador: q.get("rodar")==="0" || semMovimento, rato:false, foco:false, oculto:document.hidden, fora:false };
   w.style.setProperty("--seg", segundos + "s");
@@ -317,67 +443,79 @@
     btnPausa.querySelector(".i-play").style.display = motivos.utilizador ? "" : "none";
   }
   function reiniciarBarra(){ barra.style.animation = "none"; void barra.offsetWidth; barra.style.animation = ""; }
-  // Só os eventos à vista recebem foco e são lidos; os de fora esperam a vez
-  function marcarVisiveis(){
-    Array.prototype.forEach.call(lista.children, function(li, k){ li.inert = k >= visiveis; });
-    pos.textContent = (topo+1) + " de " + total;
+  // Só os eventos à vista recebem foco e são lidos; os outros esperam a vez (de/até: janela visível)
+  function marcarVisiveis(de, ate){
+    Array.prototype.forEach.call(lista.children, function(li, k){ li.inert = k < de || k > ate; });
   }
-  // Altura da janela: a maior soma de `visiveis` eventos seguidos (em ciclo), para nunca saltar
+  function atualizarControlos(){
+    var fim = Math.min(total, topo + visiveis);
+    pos.textContent = visiveis > 1 ? (topo+1) + "–" + fim + " de " + total : (topo+1) + " de " + total;
+    ant.setAttribute("aria-disabled", String(topo === 0));
+    seg.setAttribute("aria-disabled", String(topo >= maxTopo));
+  }
+  // Altura da janela: a maior soma de `visiveis` eventos seguidos, para o iframe nunca saltar
   function medirJanela(){
     var alturas = Array.prototype.map.call(lista.children, function(li){ return li.offsetHeight; });
     if(!alturas.length){ janela.style.height = ""; return; }
     var pad = parseFloat(getComputedStyle(lista).paddingTop) + parseFloat(getComputedStyle(lista).paddingBottom);
     var maior = 0;
-    for(var k=0; k<alturas.length; k++){
+    for(var k=0; k + Math.min(visiveis, alturas.length) <= alturas.length; k++){
       var soma = 0;
-      for(var i=0; i<Math.min(visiveis, alturas.length); i++) soma += alturas[(k+i) % alturas.length];
+      for(var i=0; i<Math.min(visiveis, alturas.length); i++) soma += alturas[k+i];
       maior = Math.max(maior, soma);
     }
     janela.style.height = ativa ? Math.ceil(maior + pad + 1) + "px" : "";
+    if(!filtroTipo) janela.style.minHeight = ativa ? janela.style.height : "";
+    colocar(false);
     avisarAltura();
   }
-  function depois(el, fn){
-    var feito = false;
-    function f(e){ if(feito || (e && e.target !== el)) return; feito = true; el.removeEventListener("transitionend", f); fn(); }
-    el.addEventListener("transitionend", f); setTimeout(f, 900);
-  }
-  function terminar(){ animando = false; marcarVisiveis(); }
-  function passo(dir){
-    if(!ativa || animando) return;
-    animando = true;
-    reiniciarBarra(); // o tempo do próximo conta já: um evento a cada X segundos certos
-    var linhas = lista.children;
-    topo = (topo + dir + total) % total;
-    if(dir > 0){
-      var primeiro = linhas[0], h = primeiro.offsetHeight;
-      if(linhas[visiveis]) linhas[visiveis].inert = false;
-      if(semMovimento){ lista.appendChild(primeiro); terminar(); return; }
-      primeiro.classList.add("sai");
-      lista.style.transition = "transform .6s cubic-bezier(.4,0,.2,1)";
-      lista.style.transform = "translateY(" + (-h) + "px)";
-      depois(lista, function(){
-        lista.style.transition = "none"; lista.appendChild(primeiro); primeiro.classList.remove("sai");
-        lista.style.transform = ""; void lista.offsetHeight; terminar();
-      });
-    } else {
-      var ultimo = linhas[linhas.length-1];
-      lista.insertBefore(ultimo, linhas[0]); ultimo.inert = false;
-      if(semMovimento){ terminar(); return; }
-      var h2 = ultimo.offsetHeight;
-      lista.style.transition = "none"; lista.style.transform = "translateY(" + (-h2) + "px)"; void lista.offsetHeight;
-      lista.style.transition = "transform .6s cubic-bezier(.4,0,.2,1)"; lista.style.transform = "translateY(0)";
-      depois(lista, terminar);
+  function deslocamento(k){ var l = lista.children[k]; return l ? l.offsetTop - lista.children[0].offsetTop : 0; }
+  function colocar(animar, depois){
+    var y = deslocamento(topo);
+    if(!animar || semMovimento){
+      lista.style.transition = "none"; lista.style.transform = "translateY(" + (-y) + "px)";
+      marcarVisiveis(topo, topo + visiveis - 1); animando = false; if(depois) depois(); return;
     }
+    lista.style.transition = "transform .6s cubic-bezier(.4,0,.2,1)";
+    lista.style.transform = "translateY(" + (-y) + "px)";
+    var feito = false;
+    function f(e){
+      if(feito || (e && e.target !== lista)) return; feito = true;
+      lista.removeEventListener("transitionend", f);
+      Array.prototype.forEach.call(lista.querySelectorAll(".sai"), function(li){ li.classList.remove("sai"); });
+      marcarVisiveis(topo, topo + visiveis - 1); animando = false; if(depois) depois();
+    }
+    lista.addEventListener("transitionend", f); setTimeout(f, 900);
+  }
+  function irPara(novo){
+    if(!ativa || animando) return;
+    novo = Math.max(0, Math.min(maxTopo, novo));
+    if(novo === topo) return;
+    animando = true;
+    var antigo = topo; topo = novo; esperaFim = 0;
+    // Durante a passagem ficam à vista os de antes e os de depois; os que saem esmorecem
+    marcarVisiveis(Math.min(antigo, novo), Math.max(antigo, novo) + visiveis - 1);
+    for(var k = antigo; k < antigo + visiveis; k++){
+      if(lista.children[k] && (k < novo || k >= novo + visiveis)) lista.children[k].classList.add("sai");
+    }
+    atualizarControlos();
+    colocar(true);
   }
   function prepararPassagem(t){
-    total = t; topo = 0; ativa = t > visiveis; animando = false;
+    total = t; topo = 0; esperaFim = 0; maxTopo = Math.max(0, t - visiveis); ativa = t > visiveis; animando = false;
     pag.hidden = !ativa; prog.hidden = !ativa || motivos.utilizador && q.get("rodar")==="0";
     lista.style.transform = ""; lista.style.transition = "none";
-    marcarVisiveis(); medirJanela(); aplicarPausa(); reiniciarBarra();
+    marcarVisiveis(0, visiveis - 1); medirJanela(); atualizarControlos(); aplicarPausa(); reiniciarBarra();
   }
-  barra.addEventListener("animationend", function(){ if(!w.classList.contains("parado")) passo(1); });
-  ant.addEventListener("click", function(){ passo(-1); });
-  seg.addEventListener("click", function(){ passo(1); });
+  // Relógio: a barra âmbar enche em X segundos; ao encher, avança um evento (no fim, volta ao início)
+  barra.addEventListener("animationend", function(){
+    if(w.classList.contains("parado")) return;
+    if(topo < maxTopo) irPara(topo + 1);
+    else if(++esperaFim > 2) irPara(0);
+    reiniciarBarra();
+  });
+  ant.addEventListener("click", function(){ if(topo > 0){ irPara(topo - 1); reiniciarBarra(); } });
+  seg.addEventListener("click", function(){ if(topo < maxTopo){ irPara(topo + 1); reiniciarBarra(); } });
   btnPausa.addEventListener("click", function(){ motivos.utilizador = !motivos.utilizador; prog.hidden = !ativa; aplicarPausa(); });
   w.addEventListener("mouseenter", function(){ motivos.rato = true; aplicarPausa(); });
   w.addEventListener("mouseleave", function(){ motivos.rato = false; aplicarPausa(); });
@@ -392,7 +530,7 @@
     .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(d){ mostrar(d.eventos || []); })
     .catch(function(){
-      estado.innerHTML = 'Não foi possível carregar os eventos. <a href="'+AGENDA+'#t-proximos">Abrir a agenda municipal</a>.';
+      estado.innerHTML = 'Não foi possível carregar os eventos. <a href="'+AGENDA+'">Abrir a agenda municipal</a>.';
       prepararLigacao(estado.querySelector("a")); estado.hidden = false; avisarAltura();
     });
   // À meia-noite (ou se a página ficar aberta horas a fio) a lista atualiza-se sozinha
