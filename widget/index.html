@@ -14,9 +14,16 @@
   Dados: ../proximos.json, gerado pelo gerar_agenda_ics.py a cada 4 horas (GitHub Actions).
   Ligações: "Consultar a agenda" e "Subscrever" levam à página da agenda (consulta e subscrição).
 
+  Os eventos passam sozinhos, um a cada 4 segundos, em contínuo (sobem uma linha de cada vez).
+  Para enquanto o rato ou o foco do teclado estão no widget, quando não está à vista e com o botão
+  de pausa; quem tem "reduzir movimento" no sistema começa com a passagem em pausa.
+
   Opções no endereço (todas facultativas):
-    ?n=5            número de eventos (1 a 12; por omissão 5)
-    ?modo=faixa     um evento de cada vez, com setas (‹ 1 de 5 ›), para uma faixa baixa
+    ?n=5            eventos visíveis de cada vez na lista (1 a 12; por omissão 5)
+    ?total=15       quantos dos próximos eventos vão passando (por omissão 15; na faixa 10)
+    ?segundos=4     intervalo da passagem (2 a 30; por omissão 4)
+    ?rodar=0        sem passagem automática (fica só com as setas)
+    ?modo=faixa     um evento de cada vez, com setas (‹ 1 de 10 ›), para uma faixa baixa
     ?tema=cultura   só um tema (ambiente, cidadania, cultura, desporto, economia,
                     mobilidade-transportes, turismo)
     ?tipo=concertos só um tipo (concertos, espetaculos, exposicoes, teatro, cinema, ...)
@@ -119,12 +126,25 @@
   .faixa .w-ico { padding: 10px 0; }
   .faixa .ico-circ { width: 40px; height: 40px; background: none; color: var(--ambar); }
   .faixa .ico-circ svg { width: 30px; height: 30px; }
-  .pag { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 10px 12px 2px; color: var(--tinta-2); font-size: 13.5px; }
+  /* Controlos da passagem (‹ 1 de 10 › e pausa), ao centro como o "1 de 3" do NEXO */
+  .pag { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 8px 12px 0; color: var(--tinta-2); font-size: 13.5px; }
   .pag button { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--tinta-2); cursor: pointer; }
-  .pag button:hover:not(:disabled) { background: var(--cartao-2); color: #fff; }
-  .pag button:disabled { opacity: .35; cursor: default; }
+  .pag button:hover { background: var(--cartao-2); color: #fff; }
   .pag svg { width: 14px; height: 14px; }
-  .faixa .w-lista { padding: 4px 12px 0; }
+  .pag .pausa { margin-left: 6px; border: 1px solid #5a5a5a; } /* pausa/retomar distinto das setas */
+  .pag .pausa svg { width: 13px; height: 13px; }
+  .pag #pos { min-width: 4.5em; text-align: center; font-variant-numeric: tabular-nums; }
+  .w:not(.faixa) .pag #pos { display: none; }
+  /* Janela da passagem: altura fixa (a maior de n eventos seguidos), para o iframe não saltar */
+  .janela { position: relative; overflow: hidden; }
+  .w-lista { will-change: transform; }
+  .ev.sai { opacity: 0; transition: opacity .45s ease; }
+  .prog { height: 3px; margin: 0 24px 6px; background: #474747; border-radius: 2px; overflow: hidden; }
+  .prog i { display: block; height: 100%; background: var(--ambar); transform-origin: left center; transform: scaleX(0); animation: encher var(--seg, 4s) linear forwards; }
+  .w.parado .prog i { animation-play-state: paused; }
+  @keyframes encher { to { transform: scaleX(1); } }
+  .faixa .w-lista { padding: 2px 12px 0; }
+  .faixa .prog { margin: 0 24px 2px; }
   .faixa .ev { grid-template-columns: minmax(0, 1fr); overflow: hidden; margin-left: 12px; padding: 8px 12px 10px 0; }
   .faixa .ev:hover { background: none; }
   .faixa .ev-data { display: none; }
@@ -153,10 +173,14 @@
     </div>
     <div class="pag" id="pag" hidden>
       <button type="button" id="ant" aria-label="Evento anterior"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16 4 7 12l9 8z"/></svg></button>
-      <span id="pos" aria-live="polite">1 de 1</span>
+      <span id="pos">1 de 1</span>
       <button type="button" id="seg" aria-label="Evento seguinte"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 4l9 8-9 8z"/></svg></button>
+      <button type="button" id="pausa" class="pausa" aria-label="Pausar a passagem dos eventos"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect class="i-pausa" x="6" y="5" width="4" height="14" rx="1"/><rect class="i-pausa" x="14" y="5" width="4" height="14" rx="1"/><path class="i-play" d="M8 5l11 7-11 7z" style="display:none"/></svg></button>
     </div>
-    <ol class="w-lista" id="lista" aria-labelledby="w-tit"></ol>
+    <div class="janela" id="janela" aria-live="off">
+      <ol class="w-lista" id="lista" aria-labelledby="w-tit"></ol>
+    </div>
+    <div class="prog" id="prog" aria-hidden="true" hidden><i></i></div>
     <p class="w-estado" id="estado">A carregar os eventos…</p>
     <div class="w-rodape">
       <a class="atalho" id="consultar" href="https://jmns-santos.github.io/agenda-cmpv/#t-proximos">
@@ -178,6 +202,7 @@
   var q = new URLSearchParams(location.search);
   var n = Math.min(12, Math.max(1, parseInt(q.get("n"), 10) || 5));
   var faixa = q.get("modo") === "faixa";
+  var totalPedido = Math.min(30, Math.max(1, parseInt(q.get("total"), 10) || (faixa ? 10 : 15)));
   var filtroTema = q.get("tema"), filtroTipo = q.get("tipo");
   var alvo = q.get("alvo") === "topo" ? "_top" : "_blank";
   var w = document.getElementById("w"), lista = document.getElementById("lista"), estado = document.getElementById("estado");
@@ -260,31 +285,108 @@
       if(filtroTema && e.temaSlug !== filtroTema) return false;
       if(filtroTipo && e.tipoSlug !== filtroTipo) return false;
       return true;
-    }).slice(0, n);
+    }).slice(0, Math.max(visiveis, totalPedido));
     lista.innerHTML = "";
     if(!lista_.length){
       estado.textContent = "Sem eventos marcados para os próximos dias. Consulte a agenda completa.";
-      estado.hidden = false; avisarAltura(); return;
+      estado.hidden = false; prepararPassagem(0); avisarAltura(); return;
     }
     estado.hidden = true;
     lista_.forEach(function(e){ lista.appendChild(linha(e, hoje)); });
-    if(faixa) paginar(lista_.length);
+    prepararPassagem(lista_.length);
     avisarAltura();
   }
 
-  // Modo faixa: um evento visível de cada vez
-  var atual = 0, total = 0;
-  var pag = document.getElementById("pag"), pos = document.getElementById("pos"), ant = document.getElementById("ant"), seg = document.getElementById("seg");
-  function irPara(i){
-    atual = Math.max(0, Math.min(total-1, i));
-    Array.prototype.forEach.call(lista.children, function(li, k){ li.hidden = k !== atual; });
-    pos.textContent = (atual+1) + " de " + total;
-    ant.disabled = atual === 0; seg.disabled = atual === total-1;
+  // ---------- Passagem dos eventos: sobem uma linha a cada X segundos, em contínuo ----------
+  var janela = document.getElementById("janela"), pag = document.getElementById("pag"), pos = document.getElementById("pos");
+  var ant = document.getElementById("ant"), seg = document.getElementById("seg"), btnPausa = document.getElementById("pausa");
+  var prog = document.getElementById("prog"), barra = prog.firstChild;
+  var segundos = Math.min(30, Math.max(2, parseFloat(q.get("segundos")) || 4));
+  var semMovimento = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var visiveis = faixa ? 1 : n, total = 0, topo = 0, animando = false, ativa = false;
+  // Motivos para parar: qualquer um chega (pausa pedida, rato ou foco no widget, fora de vista)
+  var motivos = { utilizador: q.get("rodar")==="0" || semMovimento, rato:false, foco:false, oculto:document.hidden, fora:false };
+  w.style.setProperty("--seg", segundos + "s");
+
+  function aplicarPausa(){
+    var parado = !ativa || Object.keys(motivos).some(function(k){ return motivos[k]; });
+    w.classList.toggle("parado", parado);
+    janela.setAttribute("aria-live", parado ? "polite" : "off"); // não anunciar cada passagem automática
+    btnPausa.setAttribute("aria-label", motivos.utilizador ? "Retomar a passagem dos eventos" : "Pausar a passagem dos eventos");
+    btnPausa.querySelectorAll(".i-pausa").forEach(function(r){ r.style.display = motivos.utilizador ? "none" : ""; });
+    btnPausa.querySelector(".i-play").style.display = motivos.utilizador ? "" : "none";
+  }
+  function reiniciarBarra(){ barra.style.animation = "none"; void barra.offsetWidth; barra.style.animation = ""; }
+  // Só os eventos à vista recebem foco e são lidos; os de fora esperam a vez
+  function marcarVisiveis(){
+    Array.prototype.forEach.call(lista.children, function(li, k){ li.inert = k >= visiveis; });
+    pos.textContent = (topo+1) + " de " + total;
+  }
+  // Altura da janela: a maior soma de `visiveis` eventos seguidos (em ciclo), para nunca saltar
+  function medirJanela(){
+    var alturas = Array.prototype.map.call(lista.children, function(li){ return li.offsetHeight; });
+    if(!alturas.length){ janela.style.height = ""; return; }
+    var pad = parseFloat(getComputedStyle(lista).paddingTop) + parseFloat(getComputedStyle(lista).paddingBottom);
+    var maior = 0;
+    for(var k=0; k<alturas.length; k++){
+      var soma = 0;
+      for(var i=0; i<Math.min(visiveis, alturas.length); i++) soma += alturas[(k+i) % alturas.length];
+      maior = Math.max(maior, soma);
+    }
+    janela.style.height = ativa ? Math.ceil(maior + pad + 1) + "px" : "";
     avisarAltura();
   }
-  function paginar(t){ total = t; pag.hidden = t < 2; irPara(0); }
-  ant.addEventListener("click", function(){ irPara(atual-1); });
-  seg.addEventListener("click", function(){ irPara(atual+1); });
+  function depois(el, fn){
+    var feito = false;
+    function f(e){ if(feito || (e && e.target !== el)) return; feito = true; el.removeEventListener("transitionend", f); fn(); }
+    el.addEventListener("transitionend", f); setTimeout(f, 900);
+  }
+  function terminar(){ animando = false; marcarVisiveis(); }
+  function passo(dir){
+    if(!ativa || animando) return;
+    animando = true;
+    reiniciarBarra(); // o tempo do próximo conta já: um evento a cada X segundos certos
+    var linhas = lista.children;
+    topo = (topo + dir + total) % total;
+    if(dir > 0){
+      var primeiro = linhas[0], h = primeiro.offsetHeight;
+      if(linhas[visiveis]) linhas[visiveis].inert = false;
+      if(semMovimento){ lista.appendChild(primeiro); terminar(); return; }
+      primeiro.classList.add("sai");
+      lista.style.transition = "transform .6s cubic-bezier(.4,0,.2,1)";
+      lista.style.transform = "translateY(" + (-h) + "px)";
+      depois(lista, function(){
+        lista.style.transition = "none"; lista.appendChild(primeiro); primeiro.classList.remove("sai");
+        lista.style.transform = ""; void lista.offsetHeight; terminar();
+      });
+    } else {
+      var ultimo = linhas[linhas.length-1];
+      lista.insertBefore(ultimo, linhas[0]); ultimo.inert = false;
+      if(semMovimento){ terminar(); return; }
+      var h2 = ultimo.offsetHeight;
+      lista.style.transition = "none"; lista.style.transform = "translateY(" + (-h2) + "px)"; void lista.offsetHeight;
+      lista.style.transition = "transform .6s cubic-bezier(.4,0,.2,1)"; lista.style.transform = "translateY(0)";
+      depois(lista, terminar);
+    }
+  }
+  function prepararPassagem(t){
+    total = t; topo = 0; ativa = t > visiveis; animando = false;
+    pag.hidden = !ativa; prog.hidden = !ativa || motivos.utilizador && q.get("rodar")==="0";
+    lista.style.transform = ""; lista.style.transition = "none";
+    marcarVisiveis(); medirJanela(); aplicarPausa(); reiniciarBarra();
+  }
+  barra.addEventListener("animationend", function(){ if(!w.classList.contains("parado")) passo(1); });
+  ant.addEventListener("click", function(){ passo(-1); });
+  seg.addEventListener("click", function(){ passo(1); });
+  btnPausa.addEventListener("click", function(){ motivos.utilizador = !motivos.utilizador; prog.hidden = !ativa; aplicarPausa(); });
+  w.addEventListener("mouseenter", function(){ motivos.rato = true; aplicarPausa(); });
+  w.addEventListener("mouseleave", function(){ motivos.rato = false; aplicarPausa(); });
+  w.addEventListener("focusin", function(){ motivos.foco = true; aplicarPausa(); });
+  w.addEventListener("focusout", function(e){ if(!w.contains(e.relatedTarget)){ motivos.foco = false; aplicarPausa(); } });
+  document.addEventListener("visibilitychange", function(){ motivos.oculto = document.hidden; aplicarPausa(); });
+  if(window.IntersectionObserver) new IntersectionObserver(function(es){ motivos.fora = !es[0].isIntersecting; aplicarPausa(); }).observe(janela);
+  if(window.ResizeObserver){ var larg = 0; new ResizeObserver(function(es){ var l = Math.round(es[0].contentRect.width); if(l !== larg){ larg = l; medirJanela(); } }).observe(janela); }
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(medirJanela);
 
   fetch("../proximos.json", { cache:"no-cache" })
     .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
