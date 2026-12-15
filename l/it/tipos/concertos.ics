@@ -13,6 +13,29 @@ X-APPLE-CALENDAR-COLOR:#d32f2f
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
+SUMMARY:FIMPV+
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270531
+DTSTAMP:20261013T151317Z
+UID:ZmltcHZ8MjAyNi0xMC0xMyAxMzoyMzozMA==@agenda.cm-pvarzim.pt
+CATEGORIES:Cultura,Concerti
+DESCRIPTION:Ao longo de décadas\, o Festival Internacional de Música da 
+ Póvoa de Varzim afirmou-se como uma das referências maiores da programa
+ ção musical em Portugal\, trazendo à cidade intérpretes de excelência
+  e criando\, edição após edição\, uma relação profunda com o seu p
+ úblico. Essa relação tem crescido de ano para ano: os poveiros enchem a
+ s salas\, procuram a música\, querem ouvir mais e mais vezes.\n\nBigliett
+ i e iscrizioni (in portoghese):\nA entrada para os espetáculos deste ano 
+ é gratuita mediante convite\, levantado no local\, até à lotação da s
+ ala.\n\nTitolo e descrizione dell'evento in portoghese\, come pubblicati d
+ al comune.\n\nMaggiori informazioni: https://www.cm-pvarzim.pt/eventos/fim
+ pv/
+LAST-MODIFIED:20261013T151317Z
+LOCATION:Cine-Teatro Garrett\, Auditório Municipal e Diana Bar
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/fimpv/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Um concerto à Luz da História”
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z
