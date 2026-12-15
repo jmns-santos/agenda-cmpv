@@ -1414,6 +1414,21 @@ def gerar_pagina(contagem, total, url_base, lingua="pt", trad=None, proximos=Non
 # Escrita
 # ---------------------------------------------------------------------------
 
+# Campos dos "próximos eventos" que o widget (widget/index.html) usa. Nada que dependa da hora a
+# que o script corre (dias que faltam, "em curso"...): o widget calcula isso no browser, e assim o
+# proximos.json só muda quando a agenda muda, sem um commit novo a cada execução.
+CAMPOS_WIDGET = ("titulo", "inicio", "fim", "diaInteiro", "local", "link",
+                 "temaSlug", "temaNome", "temaCor", "tipoSlug", "tipoNome", "tipoCor")
+
+
+def json_proximos(proximos):
+    """proximos.json: eventos ainda por acabar, por ordem de início (inicio/fim em UTC, ISO 8601)."""
+    eventos = sorted(({c: p.get(c) for c in CAMPOS_WIDGET} for p in proximos),
+                     key=lambda e: (e["inicio"], e["titulo"]))
+    dados = {"agenda": URL_PUBLICA, "eventos": eventos}
+    return (json.dumps(dados, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+
+
 def escrever_atomico(conteudo, destino: Path):
     destino.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(prefix=".tmp_", dir=str(destino.parent))
@@ -1451,6 +1466,8 @@ def gerar_saidas(itens, pasta, url_base):
         ficheiros, contagem, proximos = construir_calendarios(
             itens, url_base, lingua, t if lingua != "pt" else None, classificados, agora)
         ficheiros[prefixo_lingua(lingua) + "index.html"] = gerar_pagina(contagem, total, url_base, lingua, trad, proximos, agora)
+        if lingua == "pt":
+            ficheiros["proximos.json"] = json_proximos(proximos)  # dados do widget de próximos eventos
         for caminho, conteudo in ficheiros.items():
             escrever_atomico(conteudo, pasta / caminho)
         for sub in ("temas", "tipos"):
