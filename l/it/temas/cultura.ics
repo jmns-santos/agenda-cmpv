@@ -96,26 +96,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concerto "Magnificat"
-DTSTART:20261214T213000Z
-DTEND:20261214T233000Z
-DTSTAMP:20261204T123501Z
-UID:Y29uY2VydG8tbWFnbmlmaWNhdHwyMDI2LTEyLTA0IDEyOjM1OjAw@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Concerti
-DESCRIPTION:A Escola de Música da Póvoa de Varzim (EMPV) convida toda a 
- comunidade a assistir ao concerto "Magnificat"\, da autoria do compositor 
- norueguês Kim André Arnesen\, que terá lugar no dia 14 de dezembro\, à
- s 21h30\, na Igreja Matriz.\n\nBiglietti e iscrizioni (in portoghese):\nEn
- trada: 3 pinheiros (levantamento na EMPV)\n\nTitolo e descrizione dell'eve
- nto in portoghese\, come pubblicati dal comune.\n\nMaggiori informazioni: 
- https://www.cm-pvarzim.pt/eventos/concerto-magnificat/
-LAST-MODIFIED:20261204T123501Z
-LOCATION:Igreja Matriz
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-magnificat/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cais de Leitura
 DTSTART:20261215T210000Z
 DTEND:20261215T233000Z
@@ -315,6 +295,25 @@ LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das
  -mas-linguas/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concertos de Natal
+DTSTART:20261220T173000Z
+DTEND:20261226T233000Z
+DTSTAMP:20261214T162715Z
+UID:Y29uY2VydG9zLWRlLW5hdGFsLTZ8MjAyNi0xMi0xNCAxNjoyNzoxNA==@agenda.cm-pva
+ rzim.pt
+CATEGORIES:Cultura,Concerti
+DESCRIPTION:A Associação Pró-Música da Póvoa de Varzim promove\, em d
+ ezembro\, dois Concertos de Natal\, proporcionando momentos de celebraçã
+ o musical e partilha nesta época festiva.\n\nBiglietti e iscrizioni (in p
+ ortoghese):\nA entrada é livre.\n\nTitolo e descrizione dell'evento in po
+ rtoghese\, come pubblicati dal comune.\n\nMaggiori informazioni: https://w
+ ww.cm-pvarzim.pt/eventos/concertos-de-natal-6/
+LAST-MODIFIED:20261214T162715Z
+LOCATION:Igreja São José de Ribamar e Santuário Nossa Senhora da Saúde
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Concerto de Gala da Associação da Banda Musical da Póvoa de Var
