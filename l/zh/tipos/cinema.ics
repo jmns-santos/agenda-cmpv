@@ -53,6 +53,27 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/cinema-natal-amargo/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Antestreia do documentário "Deus não Falta"
+DTSTART:20261226T180000Z
+DTEND:20261226T193000Z
+DTSTAMP:20261216T094753Z
+UID:YW50ZXN0cmVpYS1kby1kb2N1bWVudGFyaW8tZGV1cy1uYW8tZmFsdGF8MjAyNi0xMi0xNi
+ AwOTo0Nzo1Mw==@agenda.cm-pvarzim.pt
+CATEGORIES:文化,电影
+DESCRIPTION:No dia 26 de dezembro\, às 18h00\, no Cine-Teatro Garrett\, a
+ ssista à antestreia do documentário “Deus não Falta”\, realizado po
+ r Helder Luís.\n\n门票与报名（葡萄牙语）：\nA entrada é livr
+ e\, mediante levantamento de bilhete\, até lotação da sala.\n\n活动
+ 标题和说明为葡萄牙语，与市政府发布的内容一致。\n\n
+ 更多信息: https://www.cm-pvarzim.pt/eventos/antestreia-do-documentario
+ -deus-nao-falta/
+LAST-MODIFIED:20261216T094753Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/antestreia-do-documentario-deus-nao-
+ falta/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cinema "Coyote Vs. Acme"
 DTSTART:20261230T180000Z
 DTEND:20261230T224500Z

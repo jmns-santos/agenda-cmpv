@@ -36,4 +36,24 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das
  -mas-linguas/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:"José de Azevedo - Vida e Obra pela Póvoa de Varzim"
+DTSTART:20261221T213000Z
+DTEND:20261221T233000Z
+DTSTAMP:20261216T125631Z
+UID:am9zZS1kZS1hemV2ZWRvLXZpZGEtZS1vYnJhLXBlbGEtcG92b2EtZGUtdmFyemltfDIwMj
+ YtMTItMTYgMTI6NTY6MzA=@agenda.cm-pvarzim.pt
+CATEGORIES:文化,演劇
+DESCRIPTION:No dia 21 de dezembro\, às 21h30\, será apresentado\, no Cin
+ e-Teatro Garrett\, o livro "José de Azevedo - Vida e Obra pela Póvoa de 
+ Varzim" da autoria de Pedro Azevedo.\n\nイベントのタイトルと説
+ 明は、市が公開しているポルトガル語のままです。\n\n
+ 詳細: https://www.cm-pvarzim.pt/eventos/jose-de-azevedo-vida-e-obra-pela
+ -povoa-de-varzim/
+LAST-MODIFIED:20261216T125631Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/jose-de-azevedo-vida-e-obra-pela-pov
+ oa-de-varzim/
+END:VEVENT
 END:VCALENDAR
