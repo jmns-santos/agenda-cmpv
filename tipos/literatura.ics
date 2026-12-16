@@ -13,23 +13,6 @@ X-APPLE-CALENDAR-COLOR:#795548
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Cais de Leitura
-DTSTART:20261215T210000Z
-DTEND:20261215T233000Z
-DTSTAMP:20261021T140206Z
-UID:Y2Fpcy1kZS1sZWl0dXJhLTIyfDIwMjYtMTAtMjEgMTQ6MDE6MDY=@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Literatura
-DESCRIPTION:No âmbito da sua programação em ambiente digital\, a Biblio
- teca Municipal Rocha Peixoto volta a marcar encontro online para falar sob
- re livros\, no dia 15 de dezembro\, às 21h00.\n\nMais informação: https
- ://www.cm-pvarzim.pt/eventos/cais-de-leitura-22/
-LAST-MODIFIED:20261021T140206Z
-LOCATION:online
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cais-de-leitura-22/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"No meu tempo dou-te um conto"
 DTSTART:20261216T100000Z
 DTEND:20261216T120000Z
