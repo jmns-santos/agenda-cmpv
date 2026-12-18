@@ -106,44 +106,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/exposicao-25-anos-25-documentos/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cinema "O Gato do Chapéu"
-DTSTART:20261217T143000Z
-DTEND:20261217T163000Z
-DTSTAMP:20261116T153632Z
-UID:Y2luZW1hLW8tZ2F0by1kby1jaGFwZXV8MjAyNi0xMS0xNiAxNTozNTo0OQ==@agenda.cm
- -pvarzim.pt
-CATEGORIES:Cultura,Cinema
-DESCRIPTION:No dia 17 de dezembro\, às 14h30\, será exibido\, no Cine-Te
- atro Garrett\, o filme "O Gato do Chapéu" (versão portuguesa).\n\nBilhet
- es e inscrições:\nEntradas: Os bilhetes custam 3\,50€ e estão à vend
- a na BOL e no Cine-Teatro Garrett.\nBilhetes: https://www.bol.pt/Comprar/B
- ilhetes/189106-o_gato_do_chapeu-cine_teatro_garrett/\n\nMais informação:
-  https://www.cm-pvarzim.pt/eventos/cinema-o-gato-do-chapeu/
-LAST-MODIFIED:20261116T153632Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-o-gato-do-chapeu/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cinema "Natal Amargo"
-DTSTART:20261217T214500Z
-DTEND:20261217T233000Z
-DTSTAMP:20261125T102859Z
-UID:Y2luZW1hLW5hdGFsLWFtYXJnb3wyMDI2LTExLTI0IDA5OjM4OjMw@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Cinema
-DESCRIPTION:No dia 17 de dezembro\, às 21h45\, será exibido\, no Cine-Te
- atro Garrett\, o filme "Natal Amargo".\n\nBilhetes e inscrições:\nEntrad
- as: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para menores de 23 ano
- s: 2€ cada (*até à menor idade estabelecida em cada filme) | Bilhetes 
- à venda no Cine-Teatro Garrett.\n\nMais informação: https://www.cm-pvar
- zim.pt/eventos/cinema-natal-amargo/
-LAST-MODIFIED:20261125T102859Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-natal-amargo/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Póvoa Conto a Conto
 DTSTART:20261219T153000Z
 DTEND:20261219T173000Z

@@ -13,46 +13,6 @@ X-APPLE-CALENDAR-COLOR:#6a3fb5
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Cinema "O Gato do Chapéu"
-DTSTART:20261217T143000Z
-DTEND:20261217T163000Z
-DTSTAMP:20261116T153632Z
-UID:Y2luZW1hLW8tZ2F0by1kby1jaGFwZXV8MjAyNi0xMS0xNiAxNTozNTo0OQ==@agenda.cm
- -pvarzim.pt
-CATEGORIES:文化,电影
-DESCRIPTION:No dia 17 de dezembro\, às 14h30\, será exibido\, no Cine-Te
- atro Garrett\, o filme "O Gato do Chapéu" (versão portuguesa).\n\n门票
- 与报名（葡萄牙语）：\nEntradas: Os bilhetes custam 3\,50€ e es
- tão à venda na BOL e no Cine-Teatro Garrett.\n门票: https://www.bol.pt
- /Comprar/Bilhetes/189106-o_gato_do_chapeu-cine_teatro_garrett/\n\n活动
- 标题和说明为葡萄牙语，与市政府发布的内容一致。\n\n
- 更多信息: https://www.cm-pvarzim.pt/eventos/cinema-o-gato-do-chapeu/
-LAST-MODIFIED:20261116T153632Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-o-gato-do-chapeu/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cinema "Natal Amargo"
-DTSTART:20261217T214500Z
-DTEND:20261217T233000Z
-DTSTAMP:20261125T102859Z
-UID:Y2luZW1hLW5hdGFsLWFtYXJnb3wyMDI2LTExLTI0IDA5OjM4OjMw@agenda.cm-pvarzim
- .pt
-CATEGORIES:文化,电影
-DESCRIPTION:No dia 17 de dezembro\, às 21h45\, será exibido\, no Cine-Te
- atro Garrett\, o filme "Natal Amargo".\n\n门票与报名（葡萄牙语
- ）：\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para men
- ores de 23 anos: 2€ cada (*até à menor idade estabelecida em cada film
- e) | Bilhetes à venda no Cine-Teatro Garrett.\n\n活动标题和说明为
- 葡萄牙语，与市政府发布的内容一致。\n\n更多信息: https
- ://www.cm-pvarzim.pt/eventos/cinema-natal-amargo/
-LAST-MODIFIED:20261125T102859Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/cinema-natal-amargo/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Antestreia do documentário "Deus não Falta"
 DTSTART:20261226T180000Z
 DTEND:20261226T193000Z
