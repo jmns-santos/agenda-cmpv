@@ -212,6 +212,31 @@ URL:https://www.cm-pvarzim.pt/eventos/educacao-para-a-cidadania-direitos-h
  umanos-participacao-interculturalidade-e-comunicacao-empatica-3/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Rastreios Cardiovasculares Gratuitos
+DTSTART:20261226T090000Z
+DTEND:20261226T131500Z
+DTSTAMP:20261218T140500Z
+UID:cmFzdHJlaW9zLWNhcmRpb3Zhc2N1bGFyZXMtZ3JhdHVpdG9zLTN8MjAyNi0xMi0xOCAxND
+ owNDo1OQ==@agenda.cm-pvarzim.pt
+CATEGORIES:Burgerschap,Acties en campagnes
+DESCRIPTION:O Município da Póvoa de Varzim\, em parceria com os Novos Fi
+ tados de Medicina da Universidade de Coimbra\, irá dinamizar nova sessão
+  de rastreios cardiovasculares aberta a toda a comunidade\, no dia 26 de d
+ ezembro\, entre as 9h00 e as 13h00\, no Mercado Municipal.\n\nKaartjes en 
+ inschrijving (in het Portugees):\nTrata-se de uma ação gratuita de preve
+ nção e educação para a saúde\, dirigida a visitantes\, comerciantes e
+  população em geral\, que irá promover a medição da pressão arterial
+ \, avaliação da glicemia e cálculo do índice de massa corporal (IMC).
+ \n\nTitel en beschrijving van het evenement in het Portugees\, zoals gepub
+ liceerd door de gemeente.\n\nMeer informatie: https://www.cm-pvarzim.pt/ev
+ entos/rastreios-cardiovasculares-gratuitos-3/
+LAST-MODIFIED:20261218T140500Z
+LOCATION:Mercado Municipal
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/rastreios-cardiovasculares-gratuitos
+ -3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:"Apoio a alunos com necessidades educativas específicas"
 DTSTART:20261229T090000Z
 DTEND:20261229T170000Z
