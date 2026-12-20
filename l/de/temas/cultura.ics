@@ -114,53 +114,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/exposicao-25-anos-25-documentos/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Póvoa Conto a Conto
-DTSTART:20261219T153000Z
-DTEND:20261219T173000Z
-DTSTAMP:20261207T173852Z
-UID:cG92b2EtY29udG8tYS1jb250by02fDIwMjYtMTItMDcgMTc6Mzg6NTE=@agenda.cm-pva
- rzim.pt
-CATEGORIES:Kultur,Literatur
-DESCRIPTION:A Ethos\, Pathos\, Logos — Associação e a Biblioteca Munic
- ipal Rocha Peixoto colaboram novamente em momentos de leitura seguidos de 
- atividades didáticas\, desta vez numa exploração do património poveiro
-  enquanto força motriz.\n\nTickets und Anmeldung (auf Portugiesisch):\nAs
-  sessões da Póvoa Conto a Conto são destinadas a crianças entre os 5 e
-  os 12 anos de idade\, e sujeitas a inscrição em biblioteca@cm-pvarzim.p
- t\, 252 616 000 ou presencialmente\, na Biblioteca Municipal.\n\nTitel und
-  Beschreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt ver
- öffentlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/
- povoa-conto-a-conto-6/
-LAST-MODIFIED:20261207T173852Z
-LOCATION:Biblioteca Municipal Rocha Peixoto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/povoa-conto-a-conto-6/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Teatro de Revista "Deus nos livre das más línguas"
-DTSTART:20261219T213000Z
-DTEND:20261219T230000Z
-DTSTAMP:20261209T170005Z
-UID:dGVhdHJvLWRlLXJldmlzdGEtZGV1cy1ub3MtbGl2cmUtZGFzLW1hcy1saW5ndWFzfDIwMj
- YtMTItMDkgMTc6MDA6MDQ=@agenda.cm-pvarzim.pt
-CATEGORIES:Kultur,Theater
-DESCRIPTION:No dia 19 de dezembro\, às 21h30\, a Associação Cultural e 
- Recreativa (ACR) da Matriz vai realizar\, no Cine-Teatro Garrett\, a Gala 
- do seu 41º aniversário.\n\nTickets und Anmeldung (auf Portugiesisch):\nA
- s entradas para sócios são 2\,5€ (limite de dois bilhetes por sócio) 
- e 5€ para o público em geral.\nPodem efetuar reservas através do conta
- cto telefónico 252 020 119\, que devem ser levantadas em 48h na bilheteir
- a do Cine-Teatro Garrett.\n\nTitel und Beschreibung der Veranstaltung auf 
- Portugiesisch\, wie von der Stadt veröffentlicht.\n\nWeitere Informatione
- n: https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das-
- mas-linguas/
-LAST-MODIFIED:20261209T170005Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/teatro-de-revista-deus-nos-livre-das
- -mas-linguas/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Concertos de Natal
 DTSTART:20261220T173000Z
 DTEND:20261226T233000Z

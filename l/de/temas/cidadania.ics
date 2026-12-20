@@ -115,31 +115,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/da-te-ferias-natal-2026/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Rastreios Cardiovasculares Gratuitos
-DTSTART:20261219T090000Z
-DTEND:20261219T130000Z
-DTSTAMP:20261028T093519Z
-UID:cmFzdHJlaW9zLWNhcmRpb3Zhc2N1bGFyZXMtZ3JhdHVpdG9zLTJ8MjAyNi0xMC0yOCAwOT
- ozNToxOA==@agenda.cm-pvarzim.pt
-CATEGORIES:Bürgerschaft,Aktionen und Kampagnen
-DESCRIPTION:O Município da Póvoa de Varzim\, em parceria com os Novos Fi
- tados de Medicina da Universidade de Coimbra\, irá dinamizar rastreios ca
- rdiovasculares abertos a toda a comunidade\, no dia 19 de dezembro\, entre
-  as 9h00 e as 13h00\, no Mercado Municipal.\n\nTickets und Anmeldung (auf 
- Portugiesisch):\nTrata-se de uma ação gratuita de prevenção e educaç
- ão para a saúde\, dirigida a visitantes\, comerciantes e população em 
- geral\, que irá promover a medição da pressão arterial\, avaliação d
- a glicemia e cálculo do índice de massa corporal (IMC).\n\nTitel und Bes
- chreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt veröffe
- ntlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/rastr
- eios-cardiovasculares-gratuitos-2/
-LAST-MODIFIED:20261028T093519Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/rastreios-cardiovasculares-gratuitos
- -2/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"Apoio a alunos com necessidades educativas específicas"
 DTSTART:20261221T090000Z
 DTEND:20261221T170000Z
