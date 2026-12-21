@@ -12,22 +12,4 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/l/en/tipos/espe
 X-APPLE-CALENDAR-COLOR:#e07b00
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
-BEGIN:VEVENT
-SUMMARY:Espetáculo de dança "Behind the Mirror"
-DTSTART:20261220T210000Z
-DTEND:20261220T224500Z
-DTSTAMP:20261117T110047Z
-UID:ZXNwZXRhY3Vsby1kZS1kYW5jYS1iZWhpbmQtdGhlLW1pcnJvcnwyMDI2LTExLTE3IDExOj
- AwOjE4@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Shows
-DESCRIPTION:A AM Dance Studio leva a cena "Behind the Mirror"\, no dia 20 
- dezembro\, às 21h00\, no Pavilhão Municipal.\n\nEvent title and descript
- ion in Portuguese\, as published by the municipality.\n\nMore information:
-  https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirror/
-LAST-MODIFIED:20261117T110047Z
-LOCATION:Pavilhão Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirro
- r/
-END:VEVENT
 END:VCALENDAR

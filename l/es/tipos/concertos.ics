@@ -55,30 +55,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concerto de Gala da Associação da Banda Musical da Póvoa de Var
- zim
-DTSTART:20261220T180000Z
-DTEND:20261220T194500Z
-DTSTAMP:20261120T123624Z
-UID:Y29uY2VydG8tZGUtZ2FsYS1kYS1hc3NvY2lhY2FvLWRhLWJhbmRhLW11c2ljYWwtZGEtcG
- 92b2EtZGUtdmFyemltfDIwMjYtMTEtMjAgMTI6MzY6MjM=@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Conciertos
-DESCRIPTION:A magia do Natal ganha som ao final da tarde de domingo\, 20 d
- e dezembro\, a partir das 18h00\, com um grandioso Concerto de Gala da Ass
- ociação da Banda Musical da Póvoa de Varzim.\n\nEntradas e inscripcione
- s (en portugués):\nOs bilhetes têm o custo de 5\,00€ para público em 
- geral e 3\,50 para sócios da Banda Musical\, e devem ser adquiridos na bi
- lheteira do Cine-Teatro Garrett.\n\nTítulo y descripción del evento en p
- ortugués\, tal como los publica el municipio.\n\nMás información: https
- ://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-banda-music
- al-da-povoa-de-varzim/
-LAST-MODIFIED:20261120T123624Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-ba
- nda-musical-da-povoa-de-varzim/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Concerto 30 anos da Compact Records
 DTSTART:20270319T220000Z
 DTEND:20270319T234500Z

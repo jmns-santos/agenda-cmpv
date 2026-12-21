@@ -134,49 +134,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concerto de Gala da Associação da Banda Musical da Póvoa de Var
- zim
-DTSTART:20261220T180000Z
-DTEND:20261220T194500Z
-DTSTAMP:20261120T123624Z
-UID:Y29uY2VydG8tZGUtZ2FsYS1kYS1hc3NvY2lhY2FvLWRhLWJhbmRhLW11c2ljYWwtZGEtcG
- 92b2EtZGUtdmFyemltfDIwMjYtMTEtMjAgMTI6MzY6MjM=@agenda.cm-pvarzim.pt
-CATEGORIES:文化,コンサート
-DESCRIPTION:A magia do Natal ganha som ao final da tarde de domingo\, 20 d
- e dezembro\, a partir das 18h00\, com um grandioso Concerto de Gala da Ass
- ociação da Banda Musical da Póvoa de Varzim.\n\nチケット・申し
- 込み（ポルトガル語）：\nOs bilhetes têm o custo de 5\,00€ pa
- ra público em geral e 3\,50 para sócios da Banda Musical\, e devem ser a
- dquiridos na bilheteira do Cine-Teatro Garrett.\n\nイベントのタイ
- トルと説明は、市が公開しているポルトガル語のまま
- です。\n\n詳細: https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da
- -associacao-da-banda-musical-da-povoa-de-varzim/
-LAST-MODIFIED:20261120T123624Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-ba
- nda-musical-da-povoa-de-varzim/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Espetáculo de dança "Behind the Mirror"
-DTSTART:20261220T210000Z
-DTEND:20261220T224500Z
-DTSTAMP:20261117T110047Z
-UID:ZXNwZXRhY3Vsby1kZS1kYW5jYS1iZWhpbmQtdGhlLW1pcnJvcnwyMDI2LTExLTE3IDExOj
- AwOjE4@agenda.cm-pvarzim.pt
-CATEGORIES:文化,ショー
-DESCRIPTION:A AM Dance Studio leva a cena "Behind the Mirror"\, no dia 20 
- dezembro\, às 21h00\, no Pavilhão Municipal.\n\nイベントのタイト
- ルと説明は、市が公開しているポルトガル語のままで
- す。\n\n詳細: https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-be
- hind-the-mirror/
-LAST-MODIFIED:20261117T110047Z
-LOCATION:Pavilhão Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirro
- r/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"José de Azevedo - Vida e Obra pela Póvoa de Varzim"
 DTSTART:20261221T213000Z
 DTEND:20261221T233000Z

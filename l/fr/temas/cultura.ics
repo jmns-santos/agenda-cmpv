@@ -134,49 +134,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concerto de Gala da Associação da Banda Musical da Póvoa de Var
- zim
-DTSTART:20261220T180000Z
-DTEND:20261220T194500Z
-DTSTAMP:20261120T123624Z
-UID:Y29uY2VydG8tZGUtZ2FsYS1kYS1hc3NvY2lhY2FvLWRhLWJhbmRhLW11c2ljYWwtZGEtcG
- 92b2EtZGUtdmFyemltfDIwMjYtMTEtMjAgMTI6MzY6MjM=@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Concerts
-DESCRIPTION:A magia do Natal ganha som ao final da tarde de domingo\, 20 d
- e dezembro\, a partir das 18h00\, com um grandioso Concerto de Gala da Ass
- ociação da Banda Musical da Póvoa de Varzim.\n\nBillets et inscriptions
-  (en portugais) :\nOs bilhetes têm o custo de 5\,00€ para público em g
- eral e 3\,50 para sócios da Banda Musical\, e devem ser adquiridos na bil
- heteira do Cine-Teatro Garrett.\n\nTitre et description de l'événement e
- n portugais\, tels que publiés par la municipalité.\n\nPlus d'informatio
- ns: https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-ba
- nda-musical-da-povoa-de-varzim/
-LAST-MODIFIED:20261120T123624Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concerto-de-gala-da-associacao-da-ba
- nda-musical-da-povoa-de-varzim/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Espetáculo de dança "Behind the Mirror"
-DTSTART:20261220T210000Z
-DTEND:20261220T224500Z
-DTSTAMP:20261117T110047Z
-UID:ZXNwZXRhY3Vsby1kZS1kYW5jYS1iZWhpbmQtdGhlLW1pcnJvcnwyMDI2LTExLTE3IDExOj
- AwOjE4@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Spectacles
-DESCRIPTION:A AM Dance Studio leva a cena "Behind the Mirror"\, no dia 20 
- dezembro\, às 21h00\, no Pavilhão Municipal.\n\nTitre et description de 
- l'événement en portugais\, tels que publiés par la municipalité.\n\nPl
- us d'informations: https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-b
- ehind-the-mirror/
-LAST-MODIFIED:20261117T110047Z
-LOCATION:Pavilhão Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/espetaculo-de-danca-behind-the-mirro
- r/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"José de Azevedo - Vida e Obra pela Póvoa de Varzim"
 DTSTART:20261221T213000Z
 DTEND:20261221T233000Z
