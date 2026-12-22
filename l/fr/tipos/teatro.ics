@@ -13,24 +13,4 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/l/fr/tipos/teat
 X-APPLE-CALENDAR-COLOR:#c2185b
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
-BEGIN:VEVENT
-SUMMARY:"José de Azevedo - Vida e Obra pela Póvoa de Varzim"
-DTSTART:20261221T213000Z
-DTEND:20261221T233000Z
-DTSTAMP:20261216T125631Z
-UID:am9zZS1kZS1hemV2ZWRvLXZpZGEtZS1vYnJhLXBlbGEtcG92b2EtZGUtdmFyemltfDIwMj
- YtMTItMTYgMTI6NTY6MzA=@agenda.cm-pvarzim.pt
-CATEGORIES:Culture,Théâtre
-DESCRIPTION:No dia 21 de dezembro\, às 21h30\, será apresentado\, no Cin
- e-Teatro Garrett\, o livro "José de Azevedo - Vida e Obra pela Póvoa de 
- Varzim" da autoria de Pedro Azevedo.\n\nTitre et description de l'événem
- ent en portugais\, tels que publiés par la municipalité.\n\nPlus d'infor
- mations: https://www.cm-pvarzim.pt/eventos/jose-de-azevedo-vida-e-obra-pel
- a-povoa-de-varzim/
-LAST-MODIFIED:20261216T125631Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/jose-de-azevedo-vida-e-obra-pela-pov
- oa-de-varzim/
-END:VEVENT
 END:VCALENDAR
