@@ -13,4 +13,26 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/tipos/teatro.ic
 X-APPLE-CALENDAR-COLOR:#c2185b
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
+BEGIN:VEVENT
+SUMMARY:Teatro "Matadouro"
+DTSTART:20270109T213000Z
+DTEND:20270109T233000Z
+DTSTAMP:20261222T163624Z
+UID:dGVhdHJvLW1hdGFkb3Vyb3wyMDI2LTEyLTIyIDE2OjM1OjMw@agenda.cm-pvarzim.pt
+CATEGORIES:Cultura,Teatro
+DESCRIPTION:No âmbito da Temporada Teatral\, a Varazim Teatro apresenta\,
+  a 9 de janeiro\, pelas 21h30\, a peça "Matadouro" pela Companhia Teatrom
+ osca\, no Cine-Teatro Garrett.\n\nBilhetes e inscrições:\nAs entradas cu
+ stam 7€\, com desconto para estudantes\, reformados ou aposentados\, men
+ ores de 30 anos e maiores de 65 anos\, desempregados\, pessoas com incapac
+ idade ou deficiência e surdos\, grupo de 8 pessoas ou mais\, famílias nu
+ merosas (5 pessoas ou mais): 5€.\nPara sócios e portadores do Cartão d
+ e Amigo da Varazim e Associados da Acapo: 3\,50€.\nOs bilhetes estão à
+  venda no Cine-Teatro Garrett\, BOL\, CTT\, FNAC\, WORTEN.\n\nMais informa
+ ção: https://www.cm-pvarzim.pt/eventos/teatro-matadouro/
+LAST-MODIFIED:20261222T163624Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/teatro-matadouro/
+END:VEVENT
 END:VCALENDAR

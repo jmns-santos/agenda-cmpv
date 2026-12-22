@@ -13,28 +13,4 @@ SOURCE;VALUE=URI:https://jmns-santos.github.io/agenda-cmpv/tipos/acoes-cam
 X-APPLE-CALENDAR-COLOR:#546e7a
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
-BEGIN:VEVENT
-SUMMARY:Rastreios Cardiovasculares Gratuitos
-DTSTART:20261226T090000Z
-DTEND:20261226T131500Z
-DTSTAMP:20261218T140500Z
-UID:cmFzdHJlaW9zLWNhcmRpb3Zhc2N1bGFyZXMtZ3JhdHVpdG9zLTN8MjAyNi0xMi0xOCAxND
- owNDo1OQ==@agenda.cm-pvarzim.pt
-CATEGORIES:Cidadania,Ações e campanhas
-DESCRIPTION:O Município da Póvoa de Varzim\, em parceria com os Novos Fi
- tados de Medicina da Universidade de Coimbra\, irá dinamizar nova sessão
-  de rastreios cardiovasculares aberta a toda a comunidade\, no dia 26 de d
- ezembro\, entre as 9h00 e as 13h00\, no Mercado Municipal.\n\nBilhetes e i
- nscrições:\nTrata-se de uma ação gratuita de prevenção e educação 
- para a saúde\, dirigida a visitantes\, comerciantes e população em gera
- l\, que irá promover a medição da pressão arterial\, avaliação da gl
- icemia e cálculo do índice de massa corporal (IMC).\n\nMais informação
- : https://www.cm-pvarzim.pt/eventos/rastreios-cardiovasculares-gratuitos-3
- /
-LAST-MODIFIED:20261218T140500Z
-LOCATION:Mercado Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/rastreios-cardiovasculares-gratuitos
- -3/
-END:VEVENT
 END:VCALENDAR

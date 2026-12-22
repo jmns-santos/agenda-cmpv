@@ -191,6 +191,30 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Teatro "Matadouro"
+DTSTART:20270109T213000Z
+DTEND:20270109T233000Z
+DTSTAMP:20261222T163624Z
+UID:dGVhdHJvLW1hdGFkb3Vyb3wyMDI2LTEyLTIyIDE2OjM1OjMw@agenda.cm-pvarzim.pt
+CATEGORIES:Culture,Theatre
+DESCRIPTION:No âmbito da Temporada Teatral\, a Varazim Teatro apresenta\,
+  a 9 de janeiro\, pelas 21h30\, a peça "Matadouro" pela Companhia Teatrom
+ osca\, no Cine-Teatro Garrett.\n\nTickets and registration (in Portuguese)
+ :\nAs entradas custam 7€\, com desconto para estudantes\, reformados ou 
+ aposentados\, menores de 30 anos e maiores de 65 anos\, desempregados\, pe
+ ssoas com incapacidade ou deficiência e surdos\, grupo de 8 pessoas ou ma
+ is\, famílias numerosas (5 pessoas ou mais): 5€.\nPara sócios e portad
+ ores do Cartão de Amigo da Varazim e Associados da Acapo: 3\,50€.\nOs b
+ ilhetes estão à venda no Cine-Teatro Garrett\, BOL\, CTT\, FNAC\, WORTEN
+ .\n\nEvent title and description in Portuguese\, as published by the munic
+ ipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos/teatro-mat
+ adouro/
+LAST-MODIFIED:20261222T163624Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/teatro-matadouro/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Baile de Carnaval
 DTSTART:20270206T220000Z
 DTEND:20270206T234500Z
