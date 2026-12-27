@@ -36,25 +36,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/fimpv/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concertos de Natal
-DTSTART:20261220T173000Z
-DTEND:20261226T233000Z
-DTSTAMP:20261214T162715Z
-UID:Y29uY2VydG9zLWRlLW5hdGFsLTZ8MjAyNi0xMi0xNCAxNjoyNzoxNA==@agenda.cm-pva
- rzim.pt
-CATEGORIES:Cultura,Conciertos
-DESCRIPTION:A Associação Pró-Música da Póvoa de Varzim promove\, em d
- ezembro\, dois Concertos de Natal\, proporcionando momentos de celebraçã
- o musical e partilha nesta época festiva.\n\nEntradas e inscripciones (en
-  portugués):\nA entrada é livre.\n\nTítulo y descripción del evento en
-  portugués\, tal como los publica el municipio.\n\nMás información: htt
- ps://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
-LAST-MODIFIED:20261214T162715Z
-LOCATION:Igreja São José de Ribamar e Santuário Nossa Senhora da Saúde
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Concerto 30 anos da Compact Records
 DTSTART:20270319T220000Z
 DTEND:20270319T234500Z

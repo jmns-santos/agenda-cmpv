@@ -164,44 +164,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/exposicao-25-anos-25-documentos/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concertos de Natal
-DTSTART:20261220T173000Z
-DTEND:20261226T233000Z
-DTSTAMP:20261214T162715Z
-UID:Y29uY2VydG9zLWRlLW5hdGFsLTZ8MjAyNi0xMi0xNCAxNjoyNzoxNA==@agenda.cm-pva
- rzim.pt
-CATEGORIES:Cultura,Concertos
-DESCRIPTION:A Associação Pró-Música da Póvoa de Varzim promove\, em d
- ezembro\, dois Concertos de Natal\, proporcionando momentos de celebraçã
- o musical e partilha nesta época festiva.\n\nBilhetes e inscrições:\nA 
- entrada é livre.\n\nMais informação: https://www.cm-pvarzim.pt/eventos/
- concertos-de-natal-6/
-LAST-MODIFIED:20261214T162715Z
-LOCATION:Igreja São José de Ribamar e Santuário Nossa Senhora da Saúde
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/concertos-de-natal-6/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Antestreia do documentário "Deus não Falta"
-DTSTART:20261226T180000Z
-DTEND:20261226T193000Z
-DTSTAMP:20261216T094753Z
-UID:YW50ZXN0cmVpYS1kby1kb2N1bWVudGFyaW8tZGV1cy1uYW8tZmFsdGF8MjAyNi0xMi0xNi
- AwOTo0Nzo1Mw==@agenda.cm-pvarzim.pt
-CATEGORIES:Cultura,Cinema
-DESCRIPTION:No dia 26 de dezembro\, às 18h00\, no Cine-Teatro Garrett\, a
- ssista à antestreia do documentário “Deus não Falta”\, realizado po
- r Helder Luís.\n\nBilhetes e inscrições:\nA entrada é livre\, mediante
-  levantamento de bilhete\, até lotação da sala.\n\nMais informação: h
- ttps://www.cm-pvarzim.pt/eventos/antestreia-do-documentario-deus-nao-falta
- /
-LAST-MODIFIED:20261216T094753Z
-LOCATION:Cine-Teatro Garrett
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/antestreia-do-documentario-deus-nao-
- falta/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:"Apoio a alunos com necessidades educativas específicas"
 DTSTART:20261229T090000Z
 DTEND:20261229T170000Z
