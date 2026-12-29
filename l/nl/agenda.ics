@@ -271,6 +271,25 @@ TRANSP:TRANSPARENT
 URL:https://www.flashscore.pt/equipa/varzim/K8O5Kkl7/lista/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cinema "Club Kid"
+DTSTART:20270107T214500Z
+DTEND:20270107T234500Z
+DTSTAMP:20261229T122157Z
+UID:Y2luZW1hLWNsdWIta2lkfDIwMjYtMTItMjkgMTI6MjE6NTY=@agenda.cm-pvarzim.pt
+CATEGORIES:Cultuur,Film
+DESCRIPTION:No dia 7 de janeiro\, às 21h45\, será exibido\, no Cine-Teat
+ ro Garrett\, o filme "Club Kid".\n\nKaartjes en inschrijving (in het Portu
+ gees):\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para men
+ ores de 23 anos: 2€ cada (*até à menor idade estabelecida em cada film
+ e) | Bilhetes à venda no Cine-Teatro Garrett.\n\nTitel en beschrijving va
+ n het evenement in het Portugees\, zoals gepubliceerd door de gemeente.\n
+ \nMeer informatie: https://www.cm-pvarzim.pt/eventos/cinema-club-kid/
+LAST-MODIFIED:20261229T122157Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-club-kid/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Futebol - Varzim x São João Ver
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
