@@ -52,4 +52,86 @@ LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/cinema-club-kid/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Astérix – O Reino da Núbia"
+DTSTART:20270110T153000Z
+DTEND:20270110T173000Z
+DTSTAMP:20261229T124603Z
+UID:Y2luZW1hLWFzdGVyaXgtby1yZWluby1kYS1udWJpYXwyMDI2LTEyLTI5IDEyOjQ2OjAy@a
+ genda.cm-pvarzim.pt
+CATEGORIES:Culture,Cinema
+DESCRIPTION:No dia 10 de janeiro\, às 15h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Astérix - O Reino da Núbia" (versão portuguesa).
+ \n\nTickets and registration (in Portuguese):\nEntradas: Os bilhetes custa
+ m 3\,50€ e estão à venda na BOL e no Cine-Teatro Garrett.\nTickets: ht
+ tps://www.bol.pt/Comprar/Bilhetes/191449-asterix_o_reino_da_nubia-cine_tea
+ tro_garrett/\n\nEvent title and description in Portuguese\, as published b
+ y the municipality.\n\nMore information: https://www.cm-pvarzim.pt/eventos
+ /cinema-asterix-o-reino-da-nubia/
+LAST-MODIFIED:20261229T124603Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-asterix-o-reino-da-nubia/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Jumanji – Mundo Aberto"
+DTSTART:20270110T213000Z
+DTEND:20270110T233000Z
+DTSTAMP:20261229T152133Z
+UID:Y2luZW1hLWp1bWFuamktbXVuZG8tYWJlcnRvfDIwMjYtMTItMjkgMTU6MjE6MzI=@agend
+ a.cm-pvarzim.pt
+CATEGORIES:Culture,Cinema
+DESCRIPTION:No dia 10 de janeiro\, às 21h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Jumanji - Mundo Aberto".\n\nTickets and registratio
+ n (in Portuguese):\nEntradas: Os bilhetes custam 3\,50€ e estão à vend
+ a na BOL e no Cine-Teatro Garrett.\nTickets: https://www.bol.pt/Comprar/Bi
+ lhetes/191450-jumanji_mundo_aberto-cine_teatro_garrett/\n\nEvent title and
+  description in Portuguese\, as published by the municipality.\n\nMore inf
+ ormation: https://www.cm-pvarzim.pt/eventos/cinema-jumanji-mundo-aberto/
+LAST-MODIFIED:20261229T152133Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-jumanji-mundo-aberto/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "You Can See Everything"
+DTSTART:20270114T214500Z
+DTEND:20270114T234500Z
+DTSTAMP:20261229T152825Z
+UID:Y2luZW1hLXlvdS1jYW4tc2VlLWV2ZXJ5dGhpbmd8MjAyNi0xMi0yOSAxNToyODoyNA==@a
+ genda.cm-pvarzim.pt
+CATEGORIES:Culture,Cinema
+DESCRIPTION:No dia 14 de janeiro\, às 21h45\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "You Can See Everything".\n\nTickets and registratio
+ n (in Portuguese):\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesco
+ nto para menores de 23 anos: 2€ cada (*até à menor idade estabelecida 
+ em cada filme) | Bilhetes à venda no Cine-Teatro Garrett.\n\nEvent title 
+ and description in Portuguese\, as published by the municipality.\n\nMore 
+ information: https://www.cm-pvarzim.pt/eventos/cinema-you-can-see-everythi
+ ng/
+LAST-MODIFIED:20261229T152825Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Fatherland"
+DTSTART:20270121T214500Z
+DTEND:20270121T234500Z
+DTSTAMP:20261229T171819Z
+UID:Y2luZW1hLWZhdGhlcmxhbmR8MjAyNi0xMi0yOSAxNzoxODoxOQ==@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Culture,Cinema
+DESCRIPTION:No dia 21 de janeiro\, às 21h45\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Fatherland".\n\nTickets and registration (in Portug
+ uese):\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para men
+ ores de 23 anos: 2€ cada (*até à menor idade estabelecida em cada film
+ e) | Bilhetes à venda no Cine-Teatro Garrett.\n\nEvent title and descript
+ ion in Portuguese\, as published by the municipality.\n\nMore information:
+  https://www.cm-pvarzim.pt/eventos/cinema-fatherland/
+LAST-MODIFIED:20261229T171819Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-fatherland/
+END:VEVENT
 END:VCALENDAR

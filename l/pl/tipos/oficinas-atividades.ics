@@ -31,24 +31,4 @@ LOCATION:online
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/orcamento-participativo-jovem-2027/
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"Apoio a alunos com necessidades educativas específicas"
-DTSTART:20261229T090000Z
-DTEND:20261229T170000Z
-DTSTAMP:20261211T111607Z
-UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWZpY2
- FzLTN8MjAyNi0xMi0xMCAxMDozMjoyNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Obywatelstwo,Warsztaty i zajęcia
-DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
- om a Escola Básica e Secundária Campo Aberto\, uma sessão com pessoal n
- ão docente\, intitulada "Apoio a alunos com necessidades educativas espec
- íficas".\n\nTytuł i opis wydarzenia po portugalsku\, tak jak opublikowa
- ła je gmina.\n\nWięcej informacji: https://www.cm-pvarzim.pt/eventos/apo
- io-a-alunos-com-necessidades-educativas-especificas-3/
-LAST-MODIFIED:20261211T111607Z
-LOCATION:Escola Básica e Secundária Campo Aberto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
- ativas-especificas-3/
-END:VEVENT
 END:VCALENDAR

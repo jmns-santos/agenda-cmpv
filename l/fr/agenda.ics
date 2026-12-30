@@ -121,26 +121,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-de-varzim-cidade-natal/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Natal na Biblioteca
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261117T163619Z
-UID:bmF0YWwtbmEtYmlibGlvdGVjYXwyMDI2LTEwLTMwIDEyOjA3OjM0@agenda.cm-pvarzim
- .pt
-CATEGORIES:Culture,Fêtes\, foires et marchés
-DESCRIPTION:A Magia do Natal chega à Biblioteca Municipal Rocha Peixoto c
- om um conjunto de atividades pensadas para encantar\, estimular e criar me
- mórias que ficam para sempre.\n\nBillets et inscriptions (en portugais) :
- \nInscrições através do email biblioteca@cm-pvarzim.pt ou\, em alternat
- iva\, do telefone 252 616 000.\n\nTitre et description de l'événement en
-  portugais\, tels que publiés par la municipalité.\n\nPlus d'information
- s: https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-LAST-MODIFIED:20261117T163619Z
-LOCATION:Sala infantil e juvenil da Biblioteca Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Encontro pela Paz
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270110
@@ -175,26 +155,6 @@ LAST-MODIFIED:20261120T145313Z
 LOCATION:Arquivo Municipal
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/exposicao-25-anos-25-documentos/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"Apoio a alunos com necessidades educativas específicas"
-DTSTART:20261229T090000Z
-DTEND:20261229T170000Z
-DTSTAMP:20261211T111607Z
-UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWZpY2
- FzLTN8MjAyNi0xMi0xMCAxMDozMjoyNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Citoyenneté,Ateliers et activités
-DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
- om a Escola Básica e Secundária Campo Aberto\, uma sessão com pessoal n
- ão docente\, intitulada "Apoio a alunos com necessidades educativas espec
- íficas".\n\nTitre et description de l'événement en portugais\, tels que
-  publiés par la municipalité.\n\nPlus d'informations: https://www.cm-pva
- rzim.pt/eventos/apoio-a-alunos-com-necessidades-educativas-especificas-3/
-LAST-MODIFIED:20261211T111607Z
-LOCATION:Escola Básica e Secundária Campo Aberto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
- ativas-especificas-3/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cinema "Coyote Vs. Acme"
@@ -354,6 +314,69 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-matadouro/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cinema "Astérix – O Reino da Núbia"
+DTSTART:20270110T153000Z
+DTEND:20270110T173000Z
+DTSTAMP:20261229T124603Z
+UID:Y2luZW1hLWFzdGVyaXgtby1yZWluby1kYS1udWJpYXwyMDI2LTEyLTI5IDEyOjQ2OjAy@a
+ genda.cm-pvarzim.pt
+CATEGORIES:Culture,Cinéma
+DESCRIPTION:No dia 10 de janeiro\, às 15h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Astérix - O Reino da Núbia" (versão portuguesa).
+ \n\nBillets et inscriptions (en portugais) :\nEntradas: Os bilhetes custam
+  3\,50€ e estão à venda na BOL e no Cine-Teatro Garrett.\nBillets: htt
+ ps://www.bol.pt/Comprar/Bilhetes/191449-asterix_o_reino_da_nubia-cine_teat
+ ro_garrett/\n\nTitre et description de l'événement en portugais\, tels q
+ ue publiés par la municipalité.\n\nPlus d'informations: https://www.cm-p
+ varzim.pt/eventos/cinema-asterix-o-reino-da-nubia/
+LAST-MODIFIED:20261229T124603Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-asterix-o-reino-da-nubia/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Jumanji – Mundo Aberto"
+DTSTART:20270110T213000Z
+DTEND:20270110T233000Z
+DTSTAMP:20261229T152133Z
+UID:Y2luZW1hLWp1bWFuamktbXVuZG8tYWJlcnRvfDIwMjYtMTItMjkgMTU6MjE6MzI=@agend
+ a.cm-pvarzim.pt
+CATEGORIES:Culture,Cinéma
+DESCRIPTION:No dia 10 de janeiro\, às 21h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Jumanji - Mundo Aberto".\n\nBillets et inscriptions
+  (en portugais) :\nEntradas: Os bilhetes custam 3\,50€ e estão à venda
+  na BOL e no Cine-Teatro Garrett.\nBillets: https://www.bol.pt/Comprar/Bil
+ hetes/191450-jumanji_mundo_aberto-cine_teatro_garrett/\n\nTitre et descrip
+ tion de l'événement en portugais\, tels que publiés par la municipalit
+ é.\n\nPlus d'informations: https://www.cm-pvarzim.pt/eventos/cinema-juman
+ ji-mundo-aberto/
+LAST-MODIFIED:20261229T152133Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-jumanji-mundo-aberto/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "You Can See Everything"
+DTSTART:20270114T214500Z
+DTEND:20270114T234500Z
+DTSTAMP:20261229T152825Z
+UID:Y2luZW1hLXlvdS1jYW4tc2VlLWV2ZXJ5dGhpbmd8MjAyNi0xMi0yOSAxNToyODoyNA==@a
+ genda.cm-pvarzim.pt
+CATEGORIES:Culture,Cinéma
+DESCRIPTION:No dia 14 de janeiro\, às 21h45\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "You Can See Everything".\n\nBillets et inscriptions
+  (en portugais) :\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDescon
+ to para menores de 23 anos: 2€ cada (*até à menor idade estabelecida e
+ m cada filme) | Bilhetes à venda no Cine-Teatro Garrett.\n\nTitre et desc
+ ription de l'événement en portugais\, tels que publiés par la municipal
+ ité.\n\nPlus d'informations: https://www.cm-pvarzim.pt/eventos/cinema-you
+ -can-see-everything/
+LAST-MODIFIED:20261229T152825Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Futebol - Vitória Guimarães II x Varzim
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
@@ -367,6 +390,26 @@ DESCRIPTION:Titre et description de l'événement en portugais\, tels que
 LAST-MODIFIED:20261224T031518Z
 TRANSP:TRANSPARENT
 URL:https://www.flashscore.pt/equipa/varzim/K8O5Kkl7/lista/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Fatherland"
+DTSTART:20270121T214500Z
+DTEND:20270121T234500Z
+DTSTAMP:20261229T171819Z
+UID:Y2luZW1hLWZhdGhlcmxhbmR8MjAyNi0xMi0yOSAxNzoxODoxOQ==@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Culture,Cinéma
+DESCRIPTION:No dia 21 de janeiro\, às 21h45\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Fatherland".\n\nBillets et inscriptions (en portuga
+ is) :\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para meno
+ res de 23 anos: 2€ cada (*até à menor idade estabelecida em cada filme
+ ) | Bilhetes à venda no Cine-Teatro Garrett.\n\nTitre et description de l
+ 'événement en portugais\, tels que publiés par la municipalité.\n\nPlu
+ s d'informations: https://www.cm-pvarzim.pt/eventos/cinema-fatherland/
+LAST-MODIFIED:20261229T171819Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-fatherland/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Futebol - Varzim x Leça

@@ -76,24 +76,4 @@ LOCATION:Pavilhão Municipal\, Museu Municipal e Cais da Paz
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/encontro-pela-paz-4/
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:"Apoio a alunos com necessidades educativas específicas"
-DTSTART:20261229T090000Z
-DTEND:20261229T170000Z
-DTSTAMP:20261211T111607Z
-UID:YXBvaW8tYS1hbHVub3MtY29tLW5lY2Vzc2lkYWRlcy1lZHVjYXRpdmFzLWVzcGVjaWZpY2
- FzLTN8MjAyNi0xMi0xMCAxMDozMjoyNA==@agenda.cm-pvarzim.pt
-CATEGORIES:Cittadinanza,Laboratori e attività
-DESCRIPTION:O Município da Póvoa de Varzim irá promover\, em parceria c
- om a Escola Básica e Secundária Campo Aberto\, uma sessão com pessoal n
- ão docente\, intitulada "Apoio a alunos com necessidades educativas espec
- íficas".\n\nTitolo e descrizione dell'evento in portoghese\, come pubblic
- ati dal comune.\n\nMaggiori informazioni: https://www.cm-pvarzim.pt/evento
- s/apoio-a-alunos-com-necessidades-educativas-especificas-3/
-LAST-MODIFIED:20261211T111607Z
-LOCATION:Escola Básica e Secundária Campo Aberto
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/apoio-a-alunos-com-necessidades-educ
- ativas-especificas-3/
-END:VEVENT
 END:VCALENDAR

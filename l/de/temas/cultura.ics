@@ -76,26 +76,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-de-varzim-cidade-natal/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Natal na Biblioteca
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261117T163619Z
-UID:bmF0YWwtbmEtYmlibGlvdGVjYXwyMDI2LTEwLTMwIDEyOjA3OjM0@agenda.cm-pvarzim
- .pt
-CATEGORIES:Kultur,Feste\, Messen und Märkte
-DESCRIPTION:A Magia do Natal chega à Biblioteca Municipal Rocha Peixoto c
- om um conjunto de atividades pensadas para encantar\, estimular e criar me
- mórias que ficam para sempre.\n\nTickets und Anmeldung (auf Portugiesisch
- ):\nInscrições através do email biblioteca@cm-pvarzim.pt ou\, em altern
- ativa\, do telefone 252 616 000.\n\nTitel und Beschreibung der Veranstaltu
- ng auf Portugiesisch\, wie von der Stadt veröffentlicht.\n\nWeitere Infor
- mationen: https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-LAST-MODIFIED:20261117T163619Z
-LOCATION:Sala infantil e juvenil da Biblioteca Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Exposição “25 anos & 25 documentos”
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270130
@@ -195,6 +175,90 @@ LAST-MODIFIED:20261222T163624Z
 LOCATION:Cine-Teatro Garrett
 TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/teatro-matadouro/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Astérix – O Reino da Núbia"
+DTSTART:20270110T153000Z
+DTEND:20270110T173000Z
+DTSTAMP:20261229T124603Z
+UID:Y2luZW1hLWFzdGVyaXgtby1yZWluby1kYS1udWJpYXwyMDI2LTEyLTI5IDEyOjQ2OjAy@a
+ genda.cm-pvarzim.pt
+CATEGORIES:Kultur,Kino
+DESCRIPTION:No dia 10 de janeiro\, às 15h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Astérix - O Reino da Núbia" (versão portuguesa).
+ \n\nTickets und Anmeldung (auf Portugiesisch):\nEntradas: Os bilhetes cust
+ am 3\,50€ e estão à venda na BOL e no Cine-Teatro Garrett.\nTickets: h
+ ttps://www.bol.pt/Comprar/Bilhetes/191449-asterix_o_reino_da_nubia-cine_te
+ atro_garrett/\n\nTitel und Beschreibung der Veranstaltung auf Portugiesisc
+ h\, wie von der Stadt veröffentlicht.\n\nWeitere Informationen: https://w
+ ww.cm-pvarzim.pt/eventos/cinema-asterix-o-reino-da-nubia/
+LAST-MODIFIED:20261229T124603Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-asterix-o-reino-da-nubia/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Jumanji – Mundo Aberto"
+DTSTART:20270110T213000Z
+DTEND:20270110T233000Z
+DTSTAMP:20261229T152133Z
+UID:Y2luZW1hLWp1bWFuamktbXVuZG8tYWJlcnRvfDIwMjYtMTItMjkgMTU6MjE6MzI=@agend
+ a.cm-pvarzim.pt
+CATEGORIES:Kultur,Kino
+DESCRIPTION:No dia 10 de janeiro\, às 21h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Jumanji - Mundo Aberto".\n\nTickets und Anmeldung (
+ auf Portugiesisch):\nEntradas: Os bilhetes custam 3\,50€ e estão à ven
+ da na BOL e no Cine-Teatro Garrett.\nTickets: https://www.bol.pt/Comprar/B
+ ilhetes/191450-jumanji_mundo_aberto-cine_teatro_garrett/\n\nTitel und Besc
+ hreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt veröffen
+ tlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/cinema
+ -jumanji-mundo-aberto/
+LAST-MODIFIED:20261229T152133Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-jumanji-mundo-aberto/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "You Can See Everything"
+DTSTART:20270114T214500Z
+DTEND:20270114T234500Z
+DTSTAMP:20261229T152825Z
+UID:Y2luZW1hLXlvdS1jYW4tc2VlLWV2ZXJ5dGhpbmd8MjAyNi0xMi0yOSAxNToyODoyNA==@a
+ genda.cm-pvarzim.pt
+CATEGORIES:Kultur,Kino
+DESCRIPTION:No dia 14 de janeiro\, às 21h45\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "You Can See Everything".\n\nTickets und Anmeldung (
+ auf Portugiesisch):\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesc
+ onto para menores de 23 anos: 2€ cada (*até à menor idade estabelecida
+  em cada filme) | Bilhetes à venda no Cine-Teatro Garrett.\n\nTitel und B
+ eschreibung der Veranstaltung auf Portugiesisch\, wie von der Stadt veröf
+ fentlicht.\n\nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/cin
+ ema-you-can-see-everything/
+LAST-MODIFIED:20261229T152825Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema "Fatherland"
+DTSTART:20270121T214500Z
+DTEND:20270121T234500Z
+DTSTAMP:20261229T171819Z
+UID:Y2luZW1hLWZhdGhlcmxhbmR8MjAyNi0xMi0yOSAxNzoxODoxOQ==@agenda.cm-pvarzim
+ .pt
+CATEGORIES:Kultur,Kino
+DESCRIPTION:No dia 21 de janeiro\, às 21h45\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme "Fatherland".\n\nTickets und Anmeldung (auf Portugie
+ sisch):\nEntradas: 4\,00€ (não sócio) 0€ (sócio).\nDesconto para me
+ nores de 23 anos: 2€ cada (*até à menor idade estabelecida em cada fil
+ me) | Bilhetes à venda no Cine-Teatro Garrett.\n\nTitel und Beschreibung 
+ der Veranstaltung auf Portugiesisch\, wie von der Stadt veröffentlicht.\n
+ \nWeitere Informationen: https://www.cm-pvarzim.pt/eventos/cinema-fatherla
+ nd/
+LAST-MODIFIED:20261229T171819Z
+LOCATION:Cine-Teatro Garrett
+TRANSP:TRANSPARENT
+URL:https://www.cm-pvarzim.pt/eventos/cinema-fatherland/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baile de Carnaval

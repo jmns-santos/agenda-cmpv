@@ -32,25 +32,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-de-varzim-cidade-natal/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Natal na Biblioteca
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261230
-DTSTAMP:20261117T163619Z
-UID:bmF0YWwtbmEtYmlibGlvdGVjYXwyMDI2LTEwLTMwIDEyOjA3OjM0@agenda.cm-pvarzim
- .pt
-CATEGORIES:Cultura,Festas\, feiras e mercados
-DESCRIPTION:A Magia do Natal chega à Biblioteca Municipal Rocha Peixoto c
- om um conjunto de atividades pensadas para encantar\, estimular e criar me
- mórias que ficam para sempre.\n\nBilhetes e inscrições:\nInscrições a
- través do email biblioteca@cm-pvarzim.pt ou\, em alternativa\, do telefon
- e 252 616 000.\n\nMais informação: https://www.cm-pvarzim.pt/eventos/nat
- al-na-biblioteca/
-LAST-MODIFIED:20261117T163619Z
-LOCATION:Sala infantil e juvenil da Biblioteca Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/natal-na-biblioteca/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fim d'Ano Póvoa de Varzim
 DTSTART:20261231T220000Z
 DTEND:20270101T040000Z
