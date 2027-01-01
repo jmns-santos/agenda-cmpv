@@ -13,25 +13,6 @@ X-APPLE-CALENDAR-COLOR:#8a7300
 X-PUBLISHED-TTL:PT4H
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-SUMMARY:Mostra de Fotografia da Biblioteca Municipal "ACERVO II"
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261109T145604Z
-UID:bW9zdHJhLWRlLWZvdG9ncmFmaWEtZGEtYmlibGlvdGVjYS1tdW5pY2lwYWwtYWNlcnZvLW
- lpfDIwMjYtMTEtMDkgMTQ6NTY6MDM=@agenda.cm-pvarzim.pt
-CATEGORIES:文化,展览
-DESCRIPTION:Nos meses de novembro e dezembro\, o auditório da Biblioteca 
- Municipal Rocha Peixoto acolhe a segunda mostra do Ciclo "ACERVO" da Bibli
- oteca Municipal Rocha Peixoto.\n\n活动标题和说明为葡萄牙语，
- 与市政府发布的内容一致。\n\n更多信息: https://www.cm-pvarz
- im.pt/eventos/mostra-de-fotografia-da-biblioteca-municipal-acervo-ii/
-LAST-MODIFIED:20261109T145604Z
-LOCATION:Auditório da Biblioteca Municipal
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/mostra-de-fotografia-da-biblioteca-m
- unicipal-acervo-ii/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Encontro pela Paz
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20270110
