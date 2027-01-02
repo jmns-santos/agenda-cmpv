@@ -33,25 +33,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/povoa-de-varzim-cidade-natal/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fim d'Ano Póvoa de Varzim
-DTSTART:20261231T220000Z
-DTEND:20270101T040000Z
-DTSTAMP:20261203T155016Z
-UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
- -pvarzim.pt
-CATEGORIES:Cultuur,Feesten\, beurzen en markten
-DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
- itantes a despedirem-se de 2026 e acolherem 2027\, com a tradicional festa
-  de Fim d’Ano\, no Póvoa Arena\, a partir das 22h00.\n\nTitel en beschr
- ijving van het evenement in het Portugees\, zoals gepubliceerd door de gem
- eente.\n\nMeer informatie: https://www.cm-pvarzim.pt/eventos/fim-dano-povo
- a-de-varzim/
-LAST-MODIFIED:20261203T155016Z
-LOCATION:Póvoa Arena
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Baile de Carnaval
 DTSTART:20270206T220000Z
 DTEND:20270206T234500Z

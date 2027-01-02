@@ -133,24 +133,6 @@ TRANSP:TRANSPARENT
 URL:https://www.cm-pvarzim.pt/eventos/exposicao-25-anos-25-documentos/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fim d'Ano Póvoa de Varzim
-DTSTART:20261231T220000Z
-DTEND:20270101T040000Z
-DTSTAMP:20261203T155016Z
-UID:ZmltLWRhbm8tcG92b2EtZGUtdmFyemltfDIwMjYtMTEtMzAgMTE6MjY6MzQ=@agenda.cm
- -pvarzim.pt
-CATEGORIES:文化,节庆、集市与市场
-DESCRIPTION:A Câmara Municipal da Póvoa de Varzim convida poveiros e vis
- itantes a despedirem-se de 2026 e acolherem 2027\, com a tradicional festa
-  de Fim d’Ano\, no Póvoa Arena\, a partir das 22h00.\n\n活动标题和
- 说明为葡萄牙语，与市政府发布的内容一致。\n\n更多信
- 息: https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
-LAST-MODIFIED:20261203T155016Z
-LOCATION:Póvoa Arena
-TRANSP:TRANSPARENT
-URL:https://www.cm-pvarzim.pt/eventos/fim-dano-povoa-de-varzim/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:4.ª Jornada do Plano de Promoção de Atletismo
 DTSTART:20270103T093000Z
 DTEND:20270103T111500Z
